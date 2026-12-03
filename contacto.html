@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto: páginas web y citas automáticas en Tenerife</title>
+  <meta name="description" content="Contacta con Marcos Rodríguez, en Tenerife, para una página web, el mantenimiento mensual o un asistente de citas automáticas para tu negocio. Demo gratis.">
+  <meta name="theme-color" content="#f3efe6">
+  <meta property="og:title" content="Contacto: páginas web y citas automáticas en Tenerife">
+  <meta property="og:description" content="Contacta con Marcos Rodríguez, en Tenerife, para una página web, el mantenimiento mensual o un asistente de citas automáticas para tu negocio. Demo gratis.">
+  <meta property="og:locale" content="es_ES">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="envoltorio cabecera-interna">
+      <a class="marca" href="index.html">Marcos Rodríguez</a>
+      <a class="btn btn-principal btn-pequeno cta-corto" href="demo.html"><span class="txt-largo">Pide tu demo gratis</span><span class="txt-corto">Demo</span></a>
+      <input class="nav-check" type="checkbox" id="nav-check">
+      <label class="nav-interruptor" for="nav-check">
+        <span class="sr-only">Abrir el menú</span>
+        <span class="hamburguesa" aria-hidden="true"></span>
+      </label>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="demo.html">Demo</a>
+        <a href="ejemplos.html">Ejemplos</a>
+        <a href="contacto.html" class="es-actual" aria-current="page">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="envoltorio">
+        <p class="kicker">Contacto</p>
+        <h1>Escríbeme y lo vemos.</h1>
+        <p class="entradilla">Soy Marcos Rodríguez. Estoy en Tenerife, Canarias. Te respondo yo, al correo.</p>
+        <div class="acciones">
+          <a class="btn btn-principal" href="demo.html">Pedir la demo gratis</a>
+          <a class="btn btn-secundario" href="mailto:marcos.botorb@gmail.com">Escribir al correo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion banda" aria-labelledby="datos">
+      <div class="envoltorio">
+        <h2 id="datos">Datos</h2>
+        <div class="dato">
+          <strong>Correo</strong>
+          <p><a class="correo" href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a></p>
+        </div>
+        <div class="dato">
+          <strong>Dónde estoy</strong>
+          <p>Tenerife, Canarias.</p>
+        </div>
+        <p class="intro">Si tu negocio está en la isla, perfecto. Si estás en otro sitio y quieres hablar, escríbeme igual.</p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="form-contacto">
+      <div class="envoltorio">
+        <h2 id="form-contacto">Escríbeme</h2>
+        <form class="formulario" data-correo="contacto" data-asunto="Consulta desde la web" action="mailto:marcos.botorb@gmail.com" method="post" enctype="text/plain">
+          <div class="campo">
+            <label for="con-nombre">Nombre</label>
+            <input id="con-nombre" name="nombre" type="text" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="con-negocio">Nombre del negocio</label>
+            <input id="con-negocio" name="negocio" type="text" autocomplete="organization">
+          </div>
+          <div class="campo">
+            <label for="con-correo">Correo</label>
+            <input id="con-correo" name="correo" type="email" autocomplete="email" required>
+          </div>
+          <div class="campo">
+            <label for="con-tel">Teléfono <span class="opcional">(opcional)</span></label>
+            <input id="con-tel" name="telefono" type="tel" autocomplete="tel">
+          </div>
+          <div class="campo">
+            <label for="con-interes">Qué te interesa</label>
+            <select id="con-interes" name="interes" required>
+              <option value="">Elige una opción</option>
+              <option>Web</option>
+              <option>Mantenimiento</option>
+              <option>Asistente</option>
+              <option>Todo junto</option>
+              <option>Solo una duda</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="con-mensaje">Mensaje</label>
+            <textarea id="con-mensaje" name="mensaje" required></textarea>
+          </div>
+          <button class="btn btn-principal" type="submit">Enviar</button>
+          <p class="nota">Te contesto a tu correo. Si lo que quieres es ver el asistente, también puedes <a href="demo.html">pedir la demo gratis</a>.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="seccion banda" aria-labelledby="puedes-pedir">
+      <div class="envoltorio">
+        <h2 id="puedes-pedir">Qué me puedes pedir</h2>
+        <ul class="lista">
+          <li>Una web nueva para tu negocio</li>
+          <li>El mantenimiento mensual de tu web</li>
+          <li>Un asistente que conteste por escrito y coja citas y reservas solo</li>
+          <li>Las tres cosas juntas</li>
+          <li>Solo una duda, sin compromiso</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion seccion-oscura cierre" aria-labelledby="cierre">
+      <div class="envoltorio">
+        <h2 id="cierre">marcos.botorb@gmail.com</h2>
+        <p><a href="mailto:marcos.botorb@gmail.com">Escribir al correo</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="js/correo.js"></script>
+  <footer class="pie">
+    <div class="envoltorio">
+      <p class="pie-marca">Marcos Rodríguez</p>
+      <p>Tenerife, Canarias</p>
+      <p>Páginas web, mantenimiento y asistente de citas</p>
+      <p><a class="correo" href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a></p>
+      <ul class="pie-nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="demo.html">Demo</a></li>
+        <li><a href="ejemplos.html">Ejemplos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

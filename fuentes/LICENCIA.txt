@@ -1,0 +1,4 @@
+Instrument Sans e Instrument Serif
+Copyright The Instrument Sans Project Authors y The Instrument Serif Project Authors.
+Licencia: SIL Open Font License 1.1 (https://scripts.sil.org/OFL)
+Incluidas aquí para que la web no dependa de ningún servicio externo.

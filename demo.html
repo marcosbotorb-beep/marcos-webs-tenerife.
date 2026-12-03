@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo gratis de citas automáticas para negocios en Tenerife</title>
+  <meta name="description" content="Prueba gratis el asistente de citas automáticas para tu negocio. Contesta por escrito y reserva solo, también fuera de horario. Te lo enseño sin compromiso. Tenerife.">
+  <meta name="theme-color" content="#f3efe6">
+  <meta property="og:title" content="Demo gratis de citas automáticas para negocios en Tenerife">
+  <meta property="og:description" content="Prueba gratis el asistente de citas automáticas para tu negocio. Contesta por escrito y reserva solo, también fuera de horario. Te lo enseño sin compromiso. Tenerife.">
+  <meta property="og:locale" content="es_ES">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="envoltorio cabecera-interna">
+      <a class="marca" href="index.html">Marcos Rodríguez</a>
+      <a class="btn btn-principal btn-pequeno cta-corto" href="demo.html"><span class="txt-largo">Pide tu demo gratis</span><span class="txt-corto">Demo</span></a>
+      <input class="nav-check" type="checkbox" id="nav-check">
+      <label class="nav-interruptor" for="nav-check">
+        <span class="sr-only">Abrir el menú</span>
+        <span class="hamburguesa" aria-hidden="true"></span>
+      </label>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="demo.html" class="es-actual" aria-current="page">Demo</a>
+        <a href="ejemplos.html">Ejemplos</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="envoltorio">
+        <p class="kicker">Demo gratis</p>
+        <h1>Te lo enseño sin compromiso.</h1>
+        <p class="entradilla">Pide tu demo gratis y ves cómo el asistente contesta por escrito y coge una cita o una reserva. También fuera de horario. No pagas nada por verlo.</p>
+        <div class="acciones">
+          <a class="btn btn-principal" href="#pedir-demo">Pedir la demo</a>
+          <a class="btn btn-secundario" href="mailto:marcos.botorb@gmail.com">Escríbeme al correo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion banda" aria-labelledby="que-vas-a-ver">
+      <div class="envoltorio">
+        <h2 id="que-vas-a-ver">Qué vas a ver</h2>
+        <p class="intro">En la demo te muestro, con calma:</p>
+        <ul class="lista">
+          <li>Cómo contesta el asistente a un cliente por escrito</li>
+          <li>Cómo deja cogida una cita o una reserva</li>
+          <li>Qué pasa si el mensaje llega cuando el negocio está cerrado</li>
+        </ul>
+        <p class="intro" style="margin-top:1rem">No hay truco ni cifra inventada. Lo ves funcionar y decides.</p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="como-se-pide">
+      <div class="envoltorio">
+        <h2 id="como-se-pide">Cómo se pide</h2>
+        <div class="pasos">
+          <article class="paso">
+            <h3>Me escribes</h3>
+            <p>Con el formulario de abajo o a <a href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a>.</p>
+          </article>
+          <article class="paso">
+            <h3>Quedamos</h3>
+            <p>Me cuentas tu negocio y te enseño la demo.</p>
+          </article>
+          <article class="paso">
+            <h3>Tú decides</h3>
+            <p>Si te encaja, hablamos del montaje. Si no, no pasa nada.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion banda" aria-labelledby="precio-demo">
+      <div class="envoltorio">
+        <h2 id="precio-demo">Precio, para que no haya sorpresas</h2>
+        <p class="intro">Ver la demo es gratis.</p>
+        <p class="precio">300 € de montaje <span>Si luego lo quieres en tu negocio: 30 € al mes</span></p>
+      </div>
+    </section>
+
+    <section class="seccion" id="pedir-demo" aria-labelledby="form-demo">
+      <div class="envoltorio">
+        <h2 id="form-demo">Pide tu demo gratis</h2>
+        <form class="formulario" data-correo="demo" data-asunto="Pedir la demo gratis" action="mailto:marcos.botorb@gmail.com" method="post" enctype="text/plain">
+          <div class="campo">
+            <label for="demo-nombre">Nombre</label>
+            <input id="demo-nombre" name="nombre" type="text" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="demo-negocio">Nombre del negocio</label>
+            <input id="demo-negocio" name="negocio" type="text" autocomplete="organization" required>
+          </div>
+          <div class="campo">
+            <label for="demo-tipo">Qué tipo de negocio es</label>
+            <input id="demo-tipo" name="tipo" type="text" required>
+          </div>
+          <div class="campo">
+            <label for="demo-correo">Correo</label>
+            <input id="demo-correo" name="correo" type="email" autocomplete="email" required>
+          </div>
+          <div class="campo">
+            <label for="demo-tel">Teléfono <span class="opcional">(opcional)</span></label>
+            <input id="demo-tel" name="telefono" type="tel" autocomplete="tel">
+          </div>
+          <div class="campo">
+            <label for="demo-citas">Cómo coges ahora las citas o las reservas</label>
+            <textarea id="demo-citas" name="citas" required></textarea>
+          </div>
+          <div class="campo">
+            <label for="demo-mensaje">Mensaje <span class="opcional">(opcional)</span></label>
+            <textarea id="demo-mensaje" name="mensaje"></textarea>
+          </div>
+          <button class="btn btn-principal" type="submit">Pedir la demo gratis</button>
+          <p class="nota">Te contesto yo, Marcos. El correo es <a href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a>.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="seccion seccion-oscura cierre" aria-labelledby="cierre">
+      <div class="envoltorio">
+        <h2 id="cierre">Si lo tienes más claro por escrito, mándame un correo y te respondo.</h2>
+        <p><a href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="js/correo.js"></script>
+  <footer class="pie">
+    <div class="envoltorio">
+      <p class="pie-marca">Marcos Rodríguez</p>
+      <p>Tenerife, Canarias</p>
+      <p>Páginas web, mantenimiento y asistente de citas</p>
+      <p><a class="correo" href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a></p>
+      <ul class="pie-nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="demo.html">Demo</a></li>
+        <li><a href="ejemplos.html">Ejemplos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
