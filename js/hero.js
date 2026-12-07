@@ -354,6 +354,10 @@
   try {
     negocioUrl = (new URLSearchParams(location.search).get("negocio") || "").replace(/[<>]/g, "").trim().slice(0, 40);
   } catch (e) { negocioUrl = ""; }
+  if (negocioUrl) {
+    location.replace("probar/?negocio=" + encodeURIComponent(negocioUrl));
+    return;
+  }
   var sector = "clinica";
   var idioma = "es";
   var pausado = false;

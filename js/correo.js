@@ -20,6 +20,26 @@
         formulario.reportValidity();
         return;
       }
+      if (formulario.getAttribute("data-envio") === "formsubmit") {
+        var aviso = formulario.querySelector("[data-envio-msg]");
+        var destinoAjax = (window.SITIO && SITIO.EMAIL) || DESTINO;
+        if (aviso) { aviso.hidden = false; aviso.textContent = "Espera un fisco…"; }
+        var datos = { _subject: formulario.getAttribute("data-asunto") || "Mensaje desde la web", _captcha: "false", _template: "table" };
+        Array.prototype.forEach.call(formulario.elements, function (el) {
+          if (!el.name || el.type === "submit") return;
+          datos[el.name] = el.type === "checkbox" ? (el.checked ? "si" : "") : el.value;
+        });
+        fetch("https://formsubmit.co/ajax/" + encodeURIComponent(destinoAjax), {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(datos)
+        }).then(function (res) {
+          if (aviso) aviso.textContent = res.ok ? "Recibido, te escribo yo." : "No ha salido el envío. Escríbeme por WhatsApp.";
+        }).catch(function () {
+          if (aviso) aviso.textContent = "No ha salido el envío. Escríbeme por WhatsApp.";
+        });
+        return;
+      }
       var asunto = formulario.getAttribute("data-asunto") || "Consulta desde la web";
       var cuerpo = "";
 

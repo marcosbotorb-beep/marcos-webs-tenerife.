@@ -1541,7 +1541,6 @@ body.con-wa { padding-bottom: 5.2rem; }
   background: #07080c;
   padding: .6rem .6rem 1rem;
   color: #f4f5f8;
-  content-visibility: auto;
   contain-intrinsic-size: auto 52rem;
 }
 .oficina-marco {
@@ -1838,7 +1837,8 @@ body.con-wa { padding-bottom: 5.2rem; }
   }
 }
 @keyframes bandera-pasa { to { transform: translateX(120%); } }
-.interruptor-canario[aria-pressed="true"] .interruptor-bola {
+.interruptor-canario[aria-pressed="true"] .interruptor-bola,
+.interruptor-canario[aria-checked="true"] .interruptor-bola {
   transform: translateX(2.55rem);
   background: linear-gradient(90deg, #fff 0 33%, #0768A9 33% 66%, #FFCC00 66%);
 }
@@ -1853,7 +1853,8 @@ body.con-wa { padding-bottom: 5.2rem; }
 .interruptor-canario-mini .interruptor-canario-texto { font-size: .78rem; text-align: left; }
 .interruptor-canario-mini .interruptor-pista { width: 3.3rem; height: 1.65rem; flex: none; }
 .interruptor-canario-mini .interruptor-bola { width: 1.22rem; height: 1.22rem; }
-.interruptor-canario-mini[aria-pressed="true"] .interruptor-bola { transform: translateX(1.6rem); }
+.interruptor-canario-mini[aria-pressed="true"] .interruptor-bola,
+.interruptor-canario-mini[aria-checked="true"] .interruptor-bola { transform: translateX(1.6rem); }
 
 .banda-canario { background: var(--paper); padding: 1rem 0 .2rem; }
 .banda-canario-inner {
@@ -1862,7 +1863,8 @@ body.con-wa { padding-bottom: 5.2rem; }
   align-items: center;
   gap: 1rem 1.4rem;
 }
-.sello-grupo { display: flex; align-items: center; gap: .8rem; }
+.sello-grupo { display: flex; align-items: center; gap: .7rem; flex-wrap: nowrap; max-width: 100%; }
+.sello-grupo .traje-canario { width: 7.4rem; height: 5.6rem; flex: none; }
 .bandera-ola { width: 4.2rem; height: auto; display: block; }
 @media (prefers-reduced-motion: no-preference) {
   .bandera-paño { transform-origin: 4px 50%; animation: ondear 2.8s ease-in-out infinite; }
@@ -1964,11 +1966,13 @@ body.con-wa { padding-bottom: 5.2rem; }
 .hero-venta::after {
   background: linear-gradient(180deg, rgba(12, 10, 8, .35) 0%, rgba(12, 10, 8, .12) 100%);
 }
-.rejilla-hero > :first-child {
+.rejilla-hero > .hero-texto {
   background: rgba(12, 10, 8, .86);
   border-radius: 20px;
   padding: 1rem 1rem 1.15rem;
 }
+.teide-franja { height: 9.5rem; margin: 0 0 .6rem; }
+.teide-franja svg { width: 100%; height: 100%; display: block; }
 @media (min-width: 980px) {
   .hero-venta::after { background: linear-gradient(90deg, rgba(12, 10, 8, .2), transparent 48%); }
 }
@@ -2015,10 +2019,10 @@ main > section:not(.hero)::before {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 8 Q15 0 30 8 T60 8 T90 8 T120 8 V14 H0 Z' fill='%230768A9' fill-opacity='.45'/%3E%3C/svg%3E");
 }
 main > section:not(.hero):nth-child(3n+2)::before {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 10 L18 6 L28 11 L46 3 L62 10 L80 5 L98 11 L120 4 V14 H0 Z' fill='%236b3e2e'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 9 Q20 2 40 9 T80 9 T120 7 V14 H0 Z' fill='%236b3e2e'/%3E%3C/svg%3E");
 }
 main > section:not(.hero):nth-child(3n)::before {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 9 L10 6 L22 10 L40 4 L55 9 L74 5 L92 10 L120 6 V14 H0 Z' fill='%231c1917'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 8 Q30 2 60 8 T120 6 V14 H0 Z' fill='%231c1917'/%3E%3C/svg%3E");
 }
 
 .lista li:nth-child(8n+1)::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 22V13' stroke='%236b3e2e' stroke-width='2'/%3E%3Cellipse cx='12' cy='9' rx='7' ry='5' fill='%231f6b45'/%3E%3C/svg%3E"); }
@@ -2104,19 +2108,58 @@ main > section:not(.hero):nth-child(3n)::before {
   .mapa-lienzo { order: -1; width: 100%; }
   .fichas { order: 2; width: 100%; }
 }
+.costa { cursor: pointer; }
+#isla-tenerife:checked ~ .mapa-lienzo .costa-tenerife,
+#isla-grancanaria:checked ~ .mapa-lienzo .costa-grancanaria,
+#isla-lanzarote:checked ~ .mapa-lienzo .costa-lanzarote,
+#isla-fuerteventura:checked ~ .mapa-lienzo .costa-fuerteventura,
+#isla-lapalma:checked ~ .mapa-lienzo .costa-lapalma,
+#isla-lagomera:checked ~ .mapa-lienzo .costa-lagomera,
+#isla-elhierro:checked ~ .mapa-lienzo .costa-elhierro,
+#isla-lagraciosa:checked ~ .mapa-lienzo .costa-lagraciosa { stroke: #16120f; stroke-width: 2.5; }
+.simbolo-isla { width: 4.5rem; height: 3.2rem; margin: 0 0 .4rem; }
+.simbolo-isla svg { width: 100%; height: 100%; }
+.baila, .falda { transform-box: fill-box; }
+@media (prefers-reduced-motion: no-preference) {
+  .baila { transform-origin: center bottom; animation: isa-balanceo 2.8s ease-in-out infinite; }
+  .baila-el { transform-box: fill-box; transform-origin: center bottom; animation: isa-el 2.8s ease-in-out infinite; }
+  .falda { transform-origin: center top; animation: isa-falda 2.8s ease-in-out infinite; }
+}
+@keyframes isa-balanceo {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+@keyframes isa-el {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+}
+@keyframes isa-falda {
+  0%, 100% { transform: rotate(-8deg) scaleX(1); }
+  50% { transform: rotate(9deg) scaleX(1.12); }
+}
+@media (max-width: 420px) {
+  .sello-grupo { gap: .4rem; }
+  .sello-grupo .bandera-ola { width: 2.4rem; }
+  .sello-grupo .sello-tf { width: 6.1rem; height: 6.1rem; font-size: .58rem; box-shadow: 0 0 0 4px #FFCC00; }
+  .sello-grupo .traje-canario { width: 5.4rem; height: 4.1rem; }
+}
+.via-lactea { opacity: 0; }
+.paisaje[data-cielo="noche"] .via-lactea,
+.paisaje[data-cielo="noche"] ~ .envoltorio .via-lactea,
+body[data-cielo="noche"] .teide-franja .via-lactea { opacity: 1; }
+.estrella-titila { transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: no-preference) {
+  .estrella-titila { animation: titila 3.2s ease-in-out infinite; }
+  .estrella-titila:nth-child(3n) { animation-duration: 4.1s; }
+  .estrella-titila:nth-child(3n+1) { animation-duration: 2.6s; }
+}
+@keyframes titila { 50% { opacity: .25; } }
+.paisaje .islas-lejos { left: 0; width: 100%; bottom: 6%; height: 34%; }
+.paisaje .teide { left: 0; width: 100%; bottom: 0; height: 62%; }
 @media (min-width: 860px) {
-  .mapa-marco { display: grid; grid-template-columns: 1.15fr .85fr; gap: 1rem; align-items: center; }
-  .mapa-lienzo { grid-column: 1; grid-row: 1 / span 3; height: 22rem; }
-  .mapa-marco label { position: absolute; margin: 0; z-index: 2; }
-  .mapa-marco label[for="isla-elhierro"] { left: 2%; top: 64%; }
-  .mapa-marco label[for="isla-lapalma"] { left: 8%; top: 30%; }
-  .mapa-marco label[for="isla-lagomera"] { left: 16%; top: 60%; }
-  .mapa-marco label[for="isla-tenerife"] { left: 22%; top: 40%; }
-  .mapa-marco label[for="isla-grancanaria"] { left: 34%; top: 52%; }
-  .mapa-marco label[for="isla-fuerteventura"] { left: 40%; top: 68%; }
-  .mapa-marco label[for="isla-lanzarote"] { left: 38%; top: 16%; }
-  .mapa-marco label[for="isla-lagraciosa"] { left: 46%; top: 6%; }
-  .fichas { grid-column: 2; grid-row: 2; }
+  .mapa-marco { display: grid; grid-template-columns: 1.25fr .75fr; gap: 1rem; align-items: start; }
+  .mapa-lienzo { grid-column: 1; grid-row: 1 / span 2; height: 24rem; }
+  .fichas { grid-column: 2; grid-row: 1; }
 }
 
 .vacio-canario { text-align: center; padding: 1rem 0 0; }
@@ -2138,3 +2181,5 @@ main > section:not(.hero):nth-child(3n)::before {
   a, button, label, summary, select { cursor: pointer; }
   input, textarea { cursor: text; }
 }
+
+.tarjeta-ok{align-self:flex-end;background:#fff;border-radius:14px;padding:.7rem .8rem;border-top:4px solid #1f6b45;max-width:92%;}

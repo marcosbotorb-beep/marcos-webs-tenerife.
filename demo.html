@@ -109,30 +109,19 @@
     <section class="seccion" id="pedir-demo" aria-labelledby="form-demo">
       <div class="envoltorio">
         <h2 id="form-demo">Pide tu demo gratis</h2>
-        <form class="formulario" data-correo="demo" data-asunto="Pedir la demo gratis" action="mailto:marcos.botorb@gmail.com" method="post" enctype="text/plain">
+        <p><a class="btn btn-principal" data-whatsapp data-wa-texto="Hola Marcos, quiero ver la demo del asistente para mi negocio." href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20quiero%20ver%20la%20demo%20del%20asistente%20para%20mi%20negocio.">Pedirla por WhatsApp</a></p>
+        <form class="formulario" data-correo="demo" data-envio="formsubmit" data-asunto="Pedir la demo gratis">
           <div class="campo">
             <label for="demo-nombre">Nombre</label>
             <input id="demo-nombre" name="nombre" type="text" autocomplete="name" required>
           </div>
           <div class="campo">
-            <label for="demo-negocio">Nombre del negocio</label>
-            <input id="demo-negocio" name="negocio" type="text" autocomplete="organization" required>
+            <label for="demo-contacto">WhatsApp o correo</label>
+            <input id="demo-contacto" name="contacto" type="text" autocomplete="email" required>
           </div>
           <div class="campo">
             <label for="demo-tipo">Qué tipo de negocio es</label>
             <input id="demo-tipo" name="tipo" type="text" required>
-          </div>
-          <div class="campo">
-            <label for="demo-correo">Correo</label>
-            <input id="demo-correo" name="correo" type="email" autocomplete="email" required>
-          </div>
-          <div class="campo">
-            <label for="demo-tel">Teléfono <span class="opcional">(opcional)</span></label>
-            <input id="demo-tel" name="telefono" type="tel" autocomplete="tel">
-          </div>
-          <div class="campo">
-            <label for="demo-citas">Cómo coges ahora las citas o las reservas</label>
-            <textarea id="demo-citas" name="citas" required></textarea>
           </div>
           <div class="campo">
             <label for="demo-mensaje">Mensaje <span class="opcional">(opcional)</span></label>
@@ -144,7 +133,8 @@
           </label>
           <p class="capa-datos">Responsable: Marcos Rodríguez. Finalidad: responder tu petición de demo. Base legal: tu consentimiento. Derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad, en marcos.botorb@gmail.com.</p>
           <button class="btn btn-principal" type="submit">Pedir la demo gratis</button>
-          <p class="nota">Te contesto yo, Marcos. Si te encaja, lo hablamos. El correo es <a href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a>.</p>
+          <p class="nota" data-envio-msg hidden></p>
+          <p class="nota">Te contesto yo, Marcos. Si te encaja, lo hablamos.</p>
         </form>
       </div>
     </section>

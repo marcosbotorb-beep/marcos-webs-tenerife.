@@ -101,7 +101,7 @@
         })
       }).then(function (res) {
         msg.textContent = res.ok
-          ? "Listo. Si es el primer envío, FormSubmit pide a Marcos que confirme un correo."
+          ? "Listo, recibido. Si quieres, escríbeme también por WhatsApp."
           : "No ha salido el aviso automático. Escríbeme a " + destino + ".";
       }).catch(function () {
         msg.textContent = "No ha salido el aviso automático. Escríbeme a " + destino + ".";

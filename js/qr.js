@@ -16,7 +16,10 @@
     return String(nombre || "").replace(/[<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 40);
   }
   function urlNegocio(nombre) {
-    return base() + "/?negocio=" + encodeURIComponent(nombre) + "#telefono";
+    var sector = "restaurante";
+    var sel = document.getElementById("qr-sector");
+    if (sel && sel.value) sector = sel.value;
+    return base() + "/probar/?negocio=" + encodeURIComponent(nombre) + "&sector=" + encodeURIComponent(sector);
   }
   function urlWhatsapp() {
     var S = window.SITIO || {};
