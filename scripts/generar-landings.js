@@ -208,10 +208,10 @@ const paginas = [
     zona: "Canarias",
     kicker: "Clínicas · Canarias",
     title: "Asistente de citas para clínicas en Canarias | WhatsApp",
-    description: "Un asistente coge citas de clínica por WhatsApp también de noche, en español, inglés o alemán. Sin diagnosticar. 300 € y 30 € al mes, sin permanencia.",
+    description: "Un asistente coge citas de clínica por WhatsApp también de noche, en español, inglés, alemán, francés, italiano, neerlandés, sueco o noruego. Sin diagnosticar. 300 € y 30 € al mes, sin permanencia.",
     h1: "Citas de clínica por WhatsApp, también cuando ya has cerrado",
     entradilla: "En Canarias la consulta cierra y el teléfono no. Quien sale de trabajar, o quien está de viaje, pide hora a deshora. El asistente la deja apuntada. No dice qué le pasa al paciente.",
-    cuerpo: "<p>Una clínica pequeña —dental, fisio, médico, psicología— vive de la agenda. El hueco de mañana por la mañana se pide muchas veces la noche anterior. Si ese mensaje se queda en visto, a las ocho ya no queda sitio y el paciente ha llamado a otro sitio.</p><p>En las islas se mezcla el vecino de siempre con quien está una semana y necesita un médico, un dentista o un fisio antes de volar. No es el mismo mensaje. Uno pide «la revisión de siempre». El otro escribe en inglés o alemán y no sabe cómo llegar.</p><p>El asistente separa las dos cosas: ofrece un hueco, pide nombre y una frase de motivo, y dice cómo llegar si tú se lo has escrito. Si el texto suena a urgencia, la respuesta es fija: urgencias o 112, no una cita para el jueves.</p>",
+    cuerpo: "<p>Una clínica pequeña —dental, fisio, médico, psicología— vive de la agenda. El hueco de mañana por la mañana se pide muchas veces la noche anterior. Si ese mensaje se queda en visto, a las ocho ya no queda sitio y el paciente ha llamado a otro sitio.</p><p>En las islas se mezcla el vecino de siempre con quien está una semana y necesita un médico, un dentista o un fisio antes de volar. No es el mismo mensaje. Uno pide «la revisión de siempre». El otro escribe en inglés, alemán, francés, italiano, neerlandés, sueco o noruego y no sabe cómo llegar.</p><p>El asistente separa las dos cosas: ofrece un hueco, pide nombre y una frase de motivo, y dice cómo llegar si tú se lo has escrito. Si el texto suena a urgencia, la respuesta es fija: urgencias o 112, no una cita para el jueves.</p>",
     chat: [
       "Hola, ¿tenéis hueco mañana? Estoy en el sur y el jueves vuelo.",
       "La consulta está cerrada, pero puedo anotar la cita. ¿Mañana por la mañana? Dime el nombre y, en una frase, el motivo. Si es algo que no puede esperar, ve a urgencias o llama al 112.",
@@ -259,7 +259,7 @@ const paginas = [
     no: ["No valora un empaste, una radiografía ni una urgencia. Eso lo ves tú, o lo ven en urgencias."],
     faqs: [
       { q: "¿Cubre el norte y el sur?", a: "Cubre tu consulta, esté donde esté. Si solo abres en un sitio, el texto lo dice. No promete una sede que no tienes." },
-      { q: "¿Y si el paciente escribe en alemán?", a: "La cita se puede dejar pedida en alemán, como en el ejemplo. El criterio clínico sigue siendo tuyo, en la consulta." },
+      { q: "¿Y si el paciente escribe en otro idioma?", a: "La cita se puede dejar pedida en su idioma: inglés, alemán, francés, italiano, neerlandés, sueco o noruego, y se puede añadir otro. El criterio clínico sigue siendo tuyo, en la consulta." },
       { q: "¿Hay permanencia?", a: "No. 300 € de montaje y 30 € al mes. Lo dejas cuando quieras." }
     ],
     links: [L("../chatbot-clinicas-canarias/", "Clínicas en todas las islas"), L("../asistente-whatsapp-tenerife/", "WhatsApp en Tenerife"), L("../radar/?sector=clinica&municipio=Adeje", "Radar con Adeje de ejemplo")]
@@ -300,10 +300,10 @@ const paginas = [
     zona: "Canarias",
     kicker: "Restaurantes · Canarias",
     title: "Bot de reservas para restaurantes en Canarias",
-    description: "Reservas de mesa por WhatsApp cuando la cocina ya cerró, en español, inglés o alemán. Alergias y terraza incluidas. 300 € y 30 € al mes.",
+    description: "Reservas de mesa por WhatsApp cuando la cocina ya cerró, en español, inglés, alemán, francés, italiano, neerlandés, sueco o noruego. Alergias y terraza incluidas. 300 € y 30 € al mes.",
     h1: "La mesa se pide cuando la cocina ya ha cerrado",
     entradilla: "En Canarias se cena tarde y se escribe más tarde. El «¿tenéis mesa mañana?» llega con el local cerrado. Si nadie anota personas, hora y terraza, esa mesa se va a otro sitio.",
-    cuerpo: "<p>En servicio nadie coge el teléfono. De noche, tampoco. El mensaje que sí convierte es corto: hora, número, dentro o fuera, nombre, y si hay una alergia. Con eso, por la mañana la reserva está hecha.</p><p>En zona turística el mismo mensaje llega en inglés o alemán, desde el hotel. Un saludo sin hora no les vale: están de paso y abren otro restaurante en el mapa.</p><p>Si cierras un día a la semana, ese día también escriben para el siguiente. El asistente puede dejar la fecha pedida en vez de un silencio hasta que abras.</p>",
+    cuerpo: "<p>En servicio nadie coge el teléfono. De noche, tampoco. El mensaje que sí convierte es corto: hora, número, dentro o fuera, nombre, y si hay una alergia. Con eso, por la mañana la reserva está hecha.</p><p>En zona turística el mismo mensaje llega en inglés, alemán, francés, italiano, neerlandés, sueco o noruego, desde el hotel. Un saludo sin hora no les vale: están de paso y abren otro restaurante en el mapa.</p><p>Si cierras un día a la semana, ese día también escriben para el siguiente. El asistente puede dejar la fecha pedida en vez de un silencio hasta que abras.</p>",
     chat: [
       "Hi, table for 4 tomorrow around 9? Any terrace?",
       "Hi. The kitchen is closed, but I can book it. Tomorrow 21:00, 4 people, terrace. What name, and any allergy?",
@@ -332,7 +332,7 @@ const paginas = [
     title: "Reservas por WhatsApp para restaurantes en Tenerife",
     description: "Mesas por WhatsApp en el sur, en Puerto de la Cruz o en Santa Cruz. También de noche y en otros idiomas. 300 € y 30 € al mes.",
     h1: "En Tenerife, la mesa de mañana se pide esta noche",
-    entradilla: "El sur se llena de mensajes en inglés y alemán al volver del paseo. En Puerto de la Cruz se mezcla el turista con la cena del vecino. En Santa Cruz, quien reserva sale de trabajar. El asistente no usa el mismo tono para los tres.",
+    entradilla: "El sur se llena de mensajes en inglés, alemán, francés, italiano, neerlandés, sueco y noruego al volver del paseo. En Puerto de la Cruz se mezcla el turista con la cena del vecino. En Santa Cruz, quien reserva sale de trabajar. El asistente no usa el mismo tono para los tres.",
     cuerpo: "<p>En Adeje, Arona o Costa Adeje la terraza se pide cuando tú ya has bajado la persiana, y muchas veces en otro idioma. Si la respuesta solo dice «estamos cerrados», has contestado y no has reservado.</p><p>En el norte la gente también llama en español para el sábado. El asistente puede ofrecer la misma mecánica —hora, personas, alergia— sin hablarle a todo el mundo como si estuviera en un hotel.</p><p>Los cruceros en Santa Cruz cambian el mediodía: de repente hay un grupo que quiere mesa y tú estás en cocina. Un mensaje que pida número y hora evita el teléfono en pleno servicio.</p>",
     chat: [
       "Buenas, ¿os queda terraza el sábado para seis? Es un cumpleaños.",
@@ -363,7 +363,7 @@ const paginas = [
     description: "Citas de revisión y arreglos de gafas por WhatsApp, también de noche y para quien está de viaje. Sin inventar stock. 300 € y 30 € al mes.",
     h1: "La patilla se rompe de noche. La óptica, no está",
     entradilla: "Quien se queda sin gafas en un viaje no espera al lunes para preguntar. Quiere saber si mañana puede pasar. El asistente le da hora de taller. No le dice que tienes la montura si no lo sabes.",
-    cuerpo: "<p>En una óptica hay tres trabajos que no se parecen: un arreglo, una graduación y un «¿tenéis este modelo?». Si el mensaje no los separa, mañana te llega alguien para una revisión y tú pensabas que era una patilla de cinco minutos.</p><p>El viajero, en el sur de cualquier isla, escribe en inglés o alemán. Le vale una hora y la dirección. El cliente de siempre quiere saber si su encargo ha llegado. Si no lo has mirado, la respuesta honesta es un recado, no un sí.</p><p>El aviso de «tus gafas están» por el mismo chat ahorra la ronda de llamadas a quien no descuelga a mediodía.</p>",
+    cuerpo: "<p>En una óptica hay tres trabajos que no se parecen: un arreglo, una graduación y un «¿tenéis este modelo?». Si el mensaje no los separa, mañana te llega alguien para una revisión y tú pensabas que era una patilla de cinco minutos.</p><p>El viajero, en el sur de cualquier isla, escribe en inglés, alemán, francés, italiano, neerlandés, sueco o noruego. Le vale una hora y la dirección. El cliente de siempre quiere saber si su encargo ha llegado. Si no lo has mirado, la respuesta honesta es un recado, no un sí.</p><p>El aviso de «tus gafas están» por el mismo chat ahorra la ronda de llamadas a quien no descuelga a mediodía.</p>",
     chat: [
       "Se me ha roto una patilla en la playa. ¿Puedo pasar mañana?",
       "Hola. La óptica está cerrada. Mañana a las 11:30 te dejo hueco de taller. ¿Nombre? Trae las gafas. No te confirmo una montura nueva hasta verlas.",
@@ -393,7 +393,7 @@ const paginas = [
     description: "El sábado se llena entre semana, de noche, por WhatsApp. Corte, color o barba, con hora y nombre. 300 € y 30 € al mes, sin permanencia.",
     h1: "El sábado por la mañana se pide el jueves a las diez de la noche",
     entradilla: "En una peluquería o barbería de Canarias el hueco bueno no se pide en horario de silla: se pide cuando ya has cerrado. Si no queda apuntado el servicio, el sábado descubres que eran mechas y no un corte de media hora.",
-    cuerpo: "<p>La primera pregunta tiene que ser el servicio: corte, color, barba, o las dos cosas. La segunda, el día y la hora. La tercera, el nombre. Con eso la silla queda bloqueada en tu cabeza, o en tu agenda, al día siguiente.</p><p>Quien está de vacaciones pide un corte en inglés y no vuelve a la isla. O le das hora esa noche o se queda sin ella. No hace falta traducir toda la carta de tintes: sí el precio de los servicios que tú hayas querido publicar, y la duración.</p><p>Una cancelación por el mismo WhatsApp te deja tiempo de ofrecer el hueco. Un recordatorio el día antes baja las sillas que se quedan vacías sin avisar.</p>",
+    cuerpo: "<p>La primera pregunta tiene que ser el servicio: corte, color, barba, o las dos cosas. La segunda, el día y la hora. La tercera, el nombre. Con eso la silla queda bloqueada en tu cabeza, o en tu agenda, al día siguiente.</p><p>Quien está de vacaciones pide un corte en su idioma y no vuelve a la isla. O le das hora esa noche o se queda sin ella. No hace falta traducir toda la carta de tintes: sí el precio de los servicios que tú hayas querido publicar, y la duración.</p><p>Una cancelación por el mismo WhatsApp te deja tiempo de ofrecer el hueco. Un recordatorio el día antes baja las sillas que se quedan vacías sin avisar.</p>",
     chat: [
       "¿Me apuntas el sábado para corte y color? Por la mañana.",
       "Hola, ya hemos cerrado. Sábado a las 10:30, corte y color. ¿Te encaja y a qué nombre?",
@@ -450,10 +450,10 @@ const paginas = [
     zona: "Lanzarote",
     kicker: "Alquiler · Lanzarote",
     title: "Asistente para alquiler vacacional en Lanzarote",
-    description: "Llegadas tarde a Lanzarote, en inglés o alemán, con las instrucciones de tu vivienda. WhatsApp. 300 € y 30 € al mes, sin permanencia.",
+    description: "Llegadas tarde a Lanzarote, en inglés, alemán, francés, italiano, neerlandés, sueco o noruego, con las instrucciones de tu vivienda. WhatsApp. 300 € y 30 € al mes, sin permanencia.",
     h1: "En Lanzarote la estancia se organiza antes de aterrizar",
     entradilla: "Quien vuela a Lanzarote pregunta de noche, desde otro país, si la casa de Tías, Yaiza o Haría está libre y cómo entra. Si contestas a la mañana, a veces ya ha reservado otra.",
-    cuerpo: "<p>No es lo mismo un apartamento en Puerto del Carmen que una casa en Famara o en Playa Blanca. El texto de llegada —pista, parking, viento, dónde dejar el coche— tiene que ser el de esa vivienda, no un texto genérico de «Canarias».</p><p>El idioma habitual del mensaje es inglés o alemán. Las normas (ruido, basura, piscina si la hay) van en ese idioma, escritas por ti una vez. El asistente no improvisa una norma nueva.</p><p>La disponibilidad la confirmas tú. El asistente deja fechas y nombre apuntados para que al abrir no reconstruyas el hilo.</p>",
+    cuerpo: "<p>No es lo mismo un apartamento en Puerto del Carmen que una casa en Famara o en Playa Blanca. El texto de llegada —pista, parking, viento, dónde dejar el coche— tiene que ser el de esa vivienda, no un texto genérico de «Canarias».</p><p>El mensaje puede llegar en inglés, alemán, francés, italiano, neerlandés, sueco o noruego. Las normas (ruido, basura, piscina si la hay) van en ese idioma, escritas por ti una vez. El asistente no improvisa una norma nueva.</p><p>La disponibilidad la confirmas tú. El asistente deja fechas y nombre apuntados para que al abrir no reconstruyas el hilo.</p>",
     chat: [
       "Hallo, ist das Haus in Yaiza vom 12. bis 19. frei? Wir landen gegen 21 Uhr.",
       "Guten Abend. Ich notiere 12. bis 19., Ankunft gegen 21 Uhr. Wie viele Personen und welcher Name? Die Verfügbarkeit bestätigt der Eigentümer morgen. Den Schlüssel verspreche ich heute Nacht nicht.",
@@ -483,7 +483,7 @@ const paginas = [
     description: "Estancias largas en Corralejo, Costa Calma o Morro Jable: las mismas preguntas, contestadas por WhatsApp. 300 € y 30 € al mes.",
     h1: "En Fuerteventura la estancia es larga y las preguntas, las mismas",
     entradilla: "Quien pasa semanas en Corralejo, El Cotillo, Costa Calma o Morro Jable no pregunta solo la noche de llegada. Pregunta el viento, el parking, la compra y si puede extender. El asistente contesta lo que tú hayas escrito, también a las once.",
-    cuerpo: "<p>La llegada suele ser por el aeropuerto de Puerto del Rosario, a veces tarde. El mensaje de «aterrizamos a las diez» tiene que quedar anotado con el nombre y las fechas, y con la forma real de entrar en esa vivienda: no es igual un edificio en Corralejo que una casa en un pueblo de Pájara.</p><p>Como la estancia es larga, las preguntas se repiten a mitad de semana. Tenerlas escritas en inglés o alemán evita contestar lo mismo cada anochecer.</p><p>Si quieren alargar, el asistente toma las fechas nuevas y tú dices si se puede. No alarga solo.</p>",
+    cuerpo: "<p>La llegada suele ser por el aeropuerto de Puerto del Rosario, a veces tarde. El mensaje de «aterrizamos a las diez» tiene que quedar anotado con el nombre y las fechas, y con la forma real de entrar en esa vivienda: no es igual un edificio en Corralejo que una casa en un pueblo de Pájara.</p><p>Como la estancia es larga, las preguntas se repiten a mitad de semana. Tenerlas escritas en inglés, alemán, francés, italiano, neerlandés, sueco o noruego evita contestar lo mismo cada anochecer.</p><p>Si quieren alargar, el asistente toma las fechas nuevas y tú dices si se puede. No alarga solo.</p>",
     chat: [
       "We land at 22:40 in Puerto del Rosario. Can we check in that late in Corralejo? Friday to the 20th.",
       "Hi. I can note Friday to the 20th, landing 22:40, Corralejo. How many people and what name? The owner confirms entry tomorrow. Late arrival is common; the key instructions come with the confirmation.",
@@ -499,7 +499,7 @@ const paginas = [
     no: ["No promete calma de viento ni una cuna que no tengas. Solo dice lo que tú has escrito."],
     faqs: [
       { q: "¿Sirve si alquilo por meses?", a: "Sí para las preguntas y la llegada. El contrato largo lo ves tú; el chat no lo firma." },
-      { q: "¿Idiomas?", a: "Español, y los que acordemos. En la isla se escribe mucho en inglés y alemán." },
+      { q: "¿Idiomas?", a: "Español, y los que acordemos. En la isla se escribe mucho en inglés, alemán, francés, italiano, neerlandés, sueco y noruego." },
       { q: "¿Precio?", a: "300 € de montaje y 30 € al mes, sin permanencia." }
     ],
     links: [L("../bot-alquiler-vacacional-canarias/", "Alquiler en Canarias"), L("../asistente-whatsapp-fuerteventura/", "WhatsApp en Fuerteventura"), L("../radar/?sector=apartamento&municipio=La%20Oliva", "Radar con La Oliva")]
@@ -791,7 +791,7 @@ paginas.push(
     "Tenerife",
     "asistente-whatsapp-tenerife",
     "Dos aeropuertos, el puerto de Santa Cruz y un sur que no duerme a la misma hora que el norte. El asistente no usa un horario único de Tenerife: usa el tuyo.",
-    "<p>En el sur (Adeje, Arona, Guía de Isora, San Miguel, Granadilla) el mensaje de las 23:47 suele ser de quien acaba de aterrizar o de volver de la playa, muchas veces en inglés o alemán. Quiere una mesa, una cita, un coche o la llave. Si contestas a la mañana, ya buscó otra opción.</p><p>En Santa Cruz y La Laguna el ritmo es de ciudad: se escribe al salir de trabajar. En Puerto de la Cruz y La Orotava se mezcla el turismo con el vecino. El mismo asistente vale, con el texto de tu municipio, no con el de un hotel de la otra costa.</p><p>Los cruceros cambian un mediodía en la capital. Un mensaje que pida número de personas y hora evita el teléfono en pleno servicio.</p>",
+    "<p>En el sur (Adeje, Arona, Guía de Isora, San Miguel, Granadilla) el mensaje de las 23:47 suele ser de quien acaba de aterrizar o de volver de la playa, muchas veces en inglés, alemán, francés, italiano, neerlandés, sueco o noruego. Quiere una mesa, una cita, un coche o la llave. Si contestas a la mañana, ya buscó otra opción.</p><p>En Santa Cruz y La Laguna el ritmo es de ciudad: se escribe al salir de trabajar. En Puerto de la Cruz y La Orotava se mezcla el turismo con el vecino. El mismo asistente vale, con el texto de tu municipio, no con el de un hotel de la otra costa.</p><p>Los cruceros cambian un mediodía en la capital. Un mensaje que pida número de personas y hora evita el teléfono en pleno servicio.</p>",
     [
       "Hi, we just landed in the south. Can we get a table tomorrow or a visit in the morning?",
       "Hi. We are closed now. I can note tomorrow morning: what do you need, for how many, and what name? I will confirm with the business opening hours of this town, not a generic Tenerife schedule.",
@@ -827,7 +827,7 @@ paginas.push(
     ],
     [
       "Coger el mensaje de después de la oficina en la ciudad.",
-      "Coger el de después de la playa en el sur, también en inglés o alemán.",
+      "Coger el de después de la playa en el sur, también en inglés, alemán, francés, italiano, neerlandés, sueco o noruego.",
       "No usar el mismo texto para Las Palmas y para Mogán si tu negocio es solo de un sitio.",
       "Dejar grupos anotados cuando no puedes descolgar."
     ],
@@ -845,7 +845,7 @@ paginas.push(
     "Lanzarote",
     "asistente-whatsapp-lanzarote",
     "Quien escribe desde Lanzarote, o de camino a Lanzarote, está de viaje. Si esa noche no queda la reserva hecha, al día siguiente puede estar en otra punta de la isla.",
-    "<p>Arrecife no es Playa Blanca, y Famara no es Puerto del Carmen. El asistente tiene que decir tu sitio y tu hora, sobre todo si la recogida es en el aeropuerto y el vuelo entra tarde.</p><p>El idioma del mensaje suele ser inglés o alemán. Una respuesta que solo saluda no reserva el coche, la casa, la mesa ni la excursión. Tiene que pedir nombre, fecha y personas.</p><p>Si tu negocio está en La Graciosa, el cliente además depende del barco de Órzola. Eso va en la página de La Graciosa: no es el mismo plazo que cruzar Lanzarote en coche.</p>",
+    "<p>Arrecife no es Playa Blanca, y Famara no es Puerto del Carmen. El asistente tiene que decir tu sitio y tu hora, sobre todo si la recogida es en el aeropuerto y el vuelo entra tarde.</p><p>El idioma del mensaje puede ser inglés, alemán, francés, italiano, neerlandés, sueco o noruego. Una respuesta que solo saluda no reserva el coche, la casa, la mesa ni la excursión. Tiene que pedir nombre, fecha y personas.</p><p>Si tu negocio está en La Graciosa, el cliente además depende del barco de Órzola. Eso va en la página de La Graciosa: no es el mismo plazo que cruzar Lanzarote en coche.</p>",
     [
       "Hello, we land tonight. Can we pick up the car or the keys tomorrow at 9?",
       "Hello. We are closed. I can note tomorrow at 9: what is it for, and what name? The office confirms in the morning. I will not promise a car or a key tonight.",

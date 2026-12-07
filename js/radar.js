@@ -247,7 +247,7 @@
       return "En " + c.donde + " gran parte de quien escribe está de viaje y no vuelve mañana a «pasar luego»." + extra + " Si no contestas esa noche, al día siguiente puede estar ya en otra punta de la isla o de camino al aeropuerto.";
     }
     if (c.isla === "Fuerteventura") {
-      return "En " + c.donde + " hay estancias largas, viento y mucha gente que organiza el día desde el apartamento, no desde la recepción de un hotel." + extra + " Las mismas preguntas (hora, plaza, cómo llegar) se repiten en inglés y en alemán.";
+      return "En " + c.donde + " hay estancias largas, viento y mucha gente que organiza el día desde el apartamento, no desde la recepción de un hotel." + extra + " Las mismas preguntas (hora, plaza, cómo llegar) se repiten en el idioma del huésped.";
     }
     if (c.isla === "Gran Canaria") {
       if (SUR_GC.indexOf(c.municipio) !== -1) {
@@ -259,7 +259,7 @@
       return "Gran Canaria junta una ciudad grande y un sur turístico. En " + c.donde + " el asistente tiene que hablar con TU horario, no con el de la otra costa." + extra;
     }
     if (SUR_TF.indexOf(c.municipio) !== -1) {
-      return "En " + c.donde + ", sur de Tenerife, pesan el aeropuerto del sur, el hotel y el idioma (inglés y alemán se oyen todo el año)." + extra + " La reserva de las 23:47 es de alguien que acaba de aterrizar o de volver de la playa.";
+      return "En " + c.donde + ", sur de Tenerife, pesan el aeropuerto del sur, el hotel y el idioma del visitante." + extra + " La reserva de las 23:47 es de alguien que acaba de aterrizar o de volver de la playa.";
     }
     if (c.municipio === "Santa Cruz de Tenerife") {
       return "En Santa Cruz se cruzan la oficina, el puerto y los cruceros. No es el mismo ritmo que Adeje." + extra + " El mensaje de después de las siete es de quien ya salió de trabajar.";
@@ -295,13 +295,13 @@
       lista.push({
         titulo: "Otro idioma",
         dato: fmt1(c.mensajesIdioma) + " al mes",
-        texto: "Es el " + fmt1(c.extranjeros) + " % que has marcado, aplicado a los mensajes de los días de apertura. No significa que los pierdas todos: significa que pueden llegar en inglés, alemán u otro idioma. " + fmt1(c.mensajesIdiomaFuera) + " de ellos caen además fuera de hora. Si nadie contesta en ese idioma, se quedan sin respuesta útil."
+        texto: "Es el " + fmt1(c.extranjeros) + " % que has marcado, aplicado a los mensajes de los días de apertura. No significa que los pierdas todos: significa que pueden llegar en otro idioma. " + fmt1(c.mensajesIdiomaFuera) + " de ellos caen además fuera de hora. Si nadie contesta en ese idioma, se quedan sin respuesta útil."
       });
     } else {
       lista.push({
         titulo: "Idioma",
         dato: "0 %",
-        texto: "Has marcado que casi nadie es de fuera. El cálculo no añade un hueco de idioma. Si en realidad sí te escriben en inglés o alemán, mueve el porcentaje: cambiará la radiografía."
+        texto: "Has marcado que casi nadie es de fuera. El cálculo no añade un hueco de idioma. Si en realidad sí te escriben en inglés, alemán, francés, italiano, neerlandés, sueco o noruego, mueve el porcentaje: cambiará la radiografía."
       });
     }
     if (c.mensajesCerrado > 0) {
@@ -351,7 +351,7 @@
       restaurante: [
         idea("Baja", "Alto", "La mesa de después de cerrar", "El mensaje «¿tenéis mesa mañana?» no puede quedarse en visto. En " + donde + " la respuesta de cierre anota hora, personas, interior o terraza y el nombre, y por la mañana la reserva ya está."),
         idea("Baja", "Medio", "Alergia y terraza en el primer mensaje", "La segunda pregunta de siempre cabe en la misma respuesta: cuántos sois, dentro o fuera, y si hay una alergia. Así no hace falta una llamada para una mesa de cuatro."),
-        idea("Media", "Alto", "Quien escribe desde el hotel", "Inglés y alemán, con la hora ya propuesta, no solo un saludo. Quien está de vacaciones no llama al día siguiente: abre otro sitio."),
+        idea("Media", "Alto", "Quien escribe desde el hotel", "La respuesta va en el idioma del mensaje, con la hora ya propuesta, no solo un saludo. Quien está de vacaciones no llama al día siguiente: abre otro sitio."),
         idea("Media", "Alto", "El cumpleaños que cae en día cerrado", "Si ese día no abres, el mensaje tiene que poder dejar la fecha pedida para cuando sí abres, con el número de personas. Si no, el grupo reserva en otro comedor."),
         idea("Media", "Alto", "El teléfono en pleno servicio", "Cuando el comedor está lleno nadie coge la llamada. El mismo flujo de la noche sirve a las dos de la tarde: anotar la mesa sin salir de la sala.")
       ],
@@ -365,7 +365,7 @@
       optica: [
         idea("Baja", "Alto", "La patilla rota, a las once", "En " + donde + " alguien se queda sin gafas de noche y quiere saber si mañana puede pasar. La respuesta da una hora de taller, no un «llámanos mañana»."),
         idea("Baja", "Alto", "Revisión con hora puesta", "Graduación o revisión: día, hora y nombre. Quien está de paso en la isla no puede volver «un día de estos»."),
-        idea("Media", "Alto", "El viajero sin gafas de repuesto", "Inglés o alemán, y la pregunta de si es un arreglo, una reposición o una graduación. Son tres trabajos distintos y el mensaje ya los separa."),
+        idea("Media", "Alto", "El viajero sin gafas de repuesto", "En su idioma, y la pregunta de si es un arreglo, una reposición o una graduación. Son tres trabajos distintos y el mensaje ya los separa."),
         idea("Media", "Medio", "El encargo está listo", "Cuando las gafas llegan, un aviso por el mismo chat. Te ahorras la ronda de llamadas a quien no coge el teléfono."),
         idea("Baja", "Medio", "«¿Tenéis esta montura?»", "Si no lo sabes de memoria, el asistente no dice que sí. Toma modelo y teléfono y te deja el recado. Inventar stock es peor que tardar un rato.")
       ],
@@ -373,7 +373,7 @@
         idea("Baja", "Alto", "El sábado se llena entre semana", "En " + donde + " el hueco del sábado por la mañana se pide el jueves a las diez de la noche. Corte, color o las dos cosas, con nombre, queda apuntado."),
         idea("Baja", "Alto", "El servicio, no solo el nombre", "Corte, color, mechas, barba. Si el mensaje no lo pregunta, el sábado descubres que eran dos horas y no media. La pregunta va en la primera respuesta."),
         idea("Media", "Alto", "La silla que se queda vacía", "Una cancelación por WhatsApp te avisa a tiempo de ofrecer el hueco. Un recordatorio el día antes baja las que ni avisan."),
-        idea("Media", "Medio", "Quien está de vacaciones y quiere un corte", "Una respuesta en inglés con tus precios de los servicios que tú hayas escrito. Sin lista de precios inventada: solo la tuya."),
+        idea("Media", "Medio", "Quien está de vacaciones y quiere un corte", "Una respuesta en su idioma con tus precios de los servicios que tú hayas escrito. Sin lista de precios inventada: solo la tuya."),
         idea("Baja", "Medio", "El mismo criterio siempre", "Duración y señal, si la pides, dichas igual a todo el mundo. Así no depende de quién coja el móvil ese día.")
       ],
       apartamento: [
@@ -386,7 +386,7 @@
       coches: [
         idea("Alta", "Alto", "Recoger fuera del horario del mostrador", "En " + donde + " el vuelo no espera a tu horario. El asistente anota vuelo, hora, nombre y si quieren automático, y deja claro a qué hora puede entregarse de verdad."),
         idea("Media", "Alto", "Extras por escrito", "Silla, conductor adicional, seguro. Pedidos en el mensaje, no discutidos en la acera del aeropuerto con prisa."),
-        idea("Media", "Alto", "El contrato, en su idioma", "Las condiciones que tú uses, en español, inglés o alemán. No un resumen inventado: el que tú hayas aprobado."),
+        idea("Media", "Alto", "El contrato, en su idioma", "Las condiciones que tú uses, en el idioma del cliente: español, inglés, alemán, francés, italiano, neerlandés, sueco o noruego. Si hace falta otro, se añade. No un resumen inventado: el que tú hayas aprobado."),
         idea("Media", "Alto", "La devolución tarde", "Si el vuelo de vuelta cambia, el mensaje deja la nueva hora anotada. Así el coche no figura como no devuelto cuando en realidad avisaron de noche."),
         idea("Baja", "Medio", "«¿Tenéis automático?»", "Respuesta con lo que haya en tu flota ese día, o recado si no estás seguro. Nunca un sí automático.")
       ],
@@ -414,7 +414,7 @@
       inmobiliaria: [
         idea("Media", "Alto", "«Sigo interesado», a las diez", "En " + donde + " quien mira pisos de noche no espera al horario de oficina. La respuesta propone dos huecos de visita y pide nombre y teléfono."),
         idea("Baja", "Alto", "La visita, con hora", "Día, hora y dirección que tú hayas autorizado a dar. Nada de «ya te llamamos» si esa llamada no llega."),
-        idea("Media", "Alto", "Quien busca desde fuera", "Inglés o alemán, con la zona y el precio que tú hayas cargado. Si el dato no está, se pide la visita y no se inventa la superficie."),
+        idea("Media", "Alto", "Quien busca desde fuera", "En su idioma, con la zona y el precio que tú hayas cargado. Si el dato no está, se pide la visita y no se inventa la superficie."),
         idea("Media", "Alto", "Lo que se puede decir", "Haz una lista corta de lo que el asistente puede contar de cada inmueble. Lo que no esté en la lista, recado. Así no se promete una plaza de garaje que no existe."),
         idea("Media", "Medio", "El propietario, el domingo", "Quien quiere vender o alquilar también escribe fuera de hora. Basta con zona, tipo y un teléfono para que le llames tú.")
       ],
@@ -442,7 +442,7 @@
       otro: [
         idea("Baja", "Alto", "La respuesta de cuando no estás", "En " + donde + " hace falta un texto fijo: estás cerrado, qué dato necesitas (nombre, día, qué quiere) y que mañana lo ves. Sin eso, el mensaje se enfría."),
         idea("Baja", "Alto", "Las diez preguntas de siempre", "Escríbelas una vez, con tus respuestas de verdad. El asistente repite esas, no se las inventa."),
-        idea("Media", "Alto", "El idioma de quien no vive aquí", "Si te escriben en inglés o alemán, aunque sea poco, esas diez respuestas también viven en ese idioma."),
+        idea("Media", "Alto", "El idioma de quien no vive aquí", "Si te escriben en inglés, alemán, francés, italiano, neerlandés, sueco o noruego, aunque sea poco, esas diez respuestas también viven en ese idioma."),
         idea("Media", "Alto", "El día cerrado", "Una forma de dejar el asunto apuntado, aunque no abras. Si no, esperan a un lunes que a lo mejor ya no les vale."),
         idea("Baja", "Alto", "Una prueba de punta a punta", "Alguien escribe, queda anotado, tú lo ves al abrir. Si eso funciona una vez, el resto es afinado, no un salto de fe.")
       ]
@@ -461,7 +461,7 @@
       return idea("Media", "Alto", "No vuelven mañana al mostrador", "En " + c.donde + " el cliente está de paso. Si la noche se queda sin respuesta, al día siguiente puede haber cambiado de pueblo o de isla. La reserva tiene que quedar hecha en esa conversación.");
     }
     if (SUR_TF.indexOf(c.municipio) !== -1 || SUR_GC.indexOf(c.municipio) !== -1) {
-      return idea("Media", "Alto", "Aeropuerto, playa y las 23:47", "En " + c.donde + " el día turístico termina tarde. Inglés y alemán no son un extra: son el idioma del mensaje que entra cuando ya has cerrado. La respuesta tiene que poder reservar en los tres.");
+      return idea("Media", "Alto", "Aeropuerto, playa y las 23:47", "En " + c.donde + " el día turístico termina tarde. El idioma del visitante no es un extra: es el del mensaje que entra cuando ya has cerrado. La respuesta tiene que poder reservar en ese idioma.");
     }
     if (c.isla === "Tenerife") {
       return idea("Media", "Alto", "Dos ritmos en la misma isla", "El sur, el norte y el área de Santa Cruz y La Laguna no cierran igual. En " + c.donde + " el asistente usa tu horario. No hace falta el texto de un hotel de la otra costa.");
