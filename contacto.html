@@ -3,12 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contacto: páginas web y citas automáticas en Tenerife</title>
-  <meta name="description" content="Contacta con Marcos Rodríguez, en Tenerife, para una página web, el mantenimiento mensual o un asistente de citas automáticas para tu negocio. Demo gratis.">
-  <meta name="theme-color" content="#f3efe6">
-  <meta property="og:title" content="Contacto: páginas web y citas automáticas en Tenerife">
-  <meta property="og:description" content="Contacta con Marcos Rodríguez, en Tenerife, para una página web, el mantenimiento mensual o un asistente de citas automáticas para tu negocio. Demo gratis.">
+  <title>Contactar por WhatsApp: asistente de citas en Canarias</title>
+  <meta name="description" content="Escribe a Marcos Rodríguez por WhatsApp al 642 032 375 o por correo. Asistente de citas y reservas para negocios de Canarias. 300 € y 30 € al mes.">
+  <meta name="theme-color" content="#f3efe4">
+  <link rel="canonical" href="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./contacto.html">
+  <link rel="alternate" hreflang="es" href="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./contacto.html">
+  <link rel="alternate" hreflang="x-default" href="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./contacto.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Marcos Rodríguez">
+  <meta property="og:url" content="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./contacto.html">
+  <meta property="og:title" content="Contactar por WhatsApp con Marcos Rodríguez">
+  <meta property="og:description" content="Asistente de citas y reservas para negocios de Canarias.">
+  <meta property="og:image" content="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./img/og.png">
   <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contactar por WhatsApp con Marcos Rodríguez">
+  <meta name="twitter:description" content="Asistente de citas y reservas para negocios de Canarias.">
+  <meta name="twitter:image" content="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./img/og.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
@@ -17,7 +28,7 @@
   <header class="cabecera">
     <div class="envoltorio cabecera-interna">
       <a class="marca" href="index.html">Marcos Rodríguez</a>
-      <a class="btn btn-principal btn-pequeno cta-corto" href="demo.html"><span class="txt-largo">Pide tu demo gratis</span><span class="txt-corto">Demo</span></a>
+      <a class="btn btn-principal btn-pequeno cta-corto" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a>
       <input class="nav-check" type="checkbox" id="nav-check">
       <label class="nav-interruptor" for="nav-check">
         <span class="sr-only">Abrir el menú</span>
@@ -25,7 +36,8 @@
       </label>
       <nav class="nav" aria-label="Principal">
         <a href="index.html">Inicio</a>
-        <a href="servicios.html">Servicios</a>
+        <a href="servicios.html">Asistente</a>
+        <a href="radar/">Radar</a>
         <a href="demo.html">Demo</a>
         <a href="ejemplos.html">Ejemplos</a>
         <a href="contacto.html" class="es-actual" aria-current="page">Contacto</a>
@@ -38,10 +50,10 @@
       <div class="envoltorio">
         <p class="kicker">Contacto</p>
         <h1>Escríbeme y lo vemos.</h1>
-        <p class="entradilla">Soy Marcos Rodríguez. Estoy en Tenerife, Canarias. Te respondo yo, al correo.</p>
+        <p class="entradilla">Soy Marcos Rodríguez, en Tenerife. Si quieres el asistente en tu WhatsApp, este es el camino más corto. Te contesto yo.</p>
         <div class="acciones">
-          <a class="btn btn-principal" href="demo.html">Pedir la demo gratis</a>
-          <a class="btn btn-secundario" href="mailto:marcos.botorb@gmail.com">Escribir al correo</a>
+          <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a>
+          <a class="btn btn-secundario" data-telefono href="tel:+34642032375">Llamar al <span data-telefono-visible>+34 642 032 375</span></a>
         </div>
       </div>
     </section>
@@ -50,12 +62,16 @@
       <div class="envoltorio">
         <h2 id="datos">Datos</h2>
         <div class="dato">
+          <strong>WhatsApp y teléfono</strong>
+          <p><a data-telefono href="tel:+34642032375"><span data-telefono-visible>+34 642 032 375</span></a></p>
+        </div>
+        <div class="dato">
           <strong>Correo</strong>
           <p><a class="correo" href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a></p>
         </div>
         <div class="dato">
           <strong>Dónde estoy</strong>
-          <p>Tenerife, Canarias.</p>
+          <p>Tenerife, Canarias. El asistente es para negocios de todas las islas.</p>
         </div>
         <p class="intro">Si tu negocio está en la isla, perfecto. Si estás en otro sitio y quieres hablar, escríbeme igual.</p>
       </div>
@@ -123,6 +139,8 @@
     </section>
   </main>
   <script src="js/correo.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/sitio.js"></script>
   <footer class="pie">
     <div class="envoltorio">
       <p class="pie-marca">Marcos Rodríguez</p>
@@ -131,10 +149,13 @@
       <p><a class="correo" href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a></p>
       <ul class="pie-nav">
         <li><a href="index.html">Inicio</a></li>
-        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="servicios.html">Asistente</a></li>
+        <li><a href="radar/">Radar</a></li>
         <li><a href="demo.html">Demo</a></li>
         <li><a href="ejemplos.html">Ejemplos</a></li>
         <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="aviso-legal.html">Aviso legal</a></li>
+        <li><a href="privacidad.html">Privacidad</a></li>
       </ul>
     </div>
   </footer>

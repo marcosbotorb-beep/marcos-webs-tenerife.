@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radar IA Canario: ¿cuánto dinero se te escapa?</title>
+  <meta name="description" content="Elige tu oficio y tu municipio en Canarias. Estimación de horas y euros que se escapan fuera de hora, en otro idioma o en día cerrado. Con la fórmula a la vista. Gratis.">
+  <meta name="author" content="Marcos Rodríguez">
+  <meta name="theme-color" content="#f3efe4">
+  <link rel="canonical" href="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./radar/">
+  <link rel="alternate" hreflang="es" href="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./radar/">
+  <link rel="alternate" hreflang="x-default" href="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./radar/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Marcos Rodríguez">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./radar/">
+  <meta property="og:title" content="Radar IA Canario: ¿cuánto dinero se te escapa?">
+  <meta property="og:description" content="Estimación gratis, con tu oficio y tu municipio. La fórmula se ve. No es una estadística oficial.">
+  <meta property="og:image" content="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Radar IA Canario, estimación para negocios de Canarias.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Radar IA Canario: ¿cuánto dinero se te escapa?">
+  <meta name="twitter:description" content="Estimación con tus datos, municipio a municipio. Gratis.">
+  <meta name="twitter:image" content="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./img/og.png">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="envoltorio cabecera-interna">
+      <a class="marca" href="../index.html">Marcos Rodríguez</a>
+      <a class="btn btn-principal btn-pequeno cta-corto" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a>
+      <input class="nav-check" type="checkbox" id="nav-check">
+      <label class="nav-interruptor" for="nav-check">
+        <span class="sr-only">Abrir el menú</span>
+        <span class="hamburguesa" aria-hidden="true"></span>
+      </label>
+      <nav class="nav" aria-label="Principal">
+        <a href="../index.html">Inicio</a>
+        <a href="../servicios.html">Asistente</a>
+        <a href="./" class="es-actual" aria-current="page">Radar</a>
+        <a href="../demo.html">Demo</a>
+        <a href="../ejemplos.html">Ejemplos</a>
+        <a href="../contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="envoltorio">
+        <p class="kicker">Herramienta gratis · Canarias</p>
+        <h1>Radar IA Canario: ¿cuánto dinero se te escapa?</h1>
+        <p class="entradilla">Tu oficio, tu municipio y cuatro datos. Una estimación de las horas y los euros que se quedan fuera de hora, en otro idioma o el día que no abres. La fórmula se ve entera. No es una estadística del sector: sale de lo que contestes tú.</p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="como-radar">
+      <div class="envoltorio">
+        <h2 id="como-radar">Qué vas a ver</h2>
+        <div class="pasos">
+          <article class="paso">
+            <h3>La radiografía</h3>
+            <p>Los momentos en los que un cliente escribe y no hay nadie: de noche, en inglés o alemán, el domingo.</p>
+          </article>
+          <article class="paso">
+            <h3>Ideas de tu isla</h3>
+            <p>Entre cinco y siete propuestas para tu oficio, con el ferry, el aeropuerto o el ritmo de tu municipio.</p>
+          </article>
+          <article class="paso">
+            <h3>Un plan de 30 días</h3>
+            <p>La primera semana se ve al momento. El plan entero y el PDF, con tu nombre, gratis.</p>
+          </article>
+        </div>
+        <p class="nota">El cálculo se hace en tu móvil o en tu ordenador. No hace falta cuenta para ver la radiografía. Para enviar el alta uso FormSubmit, que reenvía un correo. Los datos que escribes no se venden.</p>
+        <noscript><p class="aviso-error">Para calcular hace falta JavaScript. La cuenta no sale de tu navegador.</p></noscript>
+      </div>
+    </section>
+
+    <section class="seccion banda" aria-labelledby="form-titulo">
+      <div class="envoltorio">
+        <h2 id="form-titulo">Tus datos, los de verdad</h2>
+        <form id="radar-form" class="formulario" novalidate>
+          <div id="errores" class="aviso-error" role="alert" tabindex="-1" hidden></div>
+          <div class="campo">
+            <label for="sector">Oficio</label>
+            <select id="sector" name="sector" required>
+              <option value="">Elige tu oficio</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="municipio">Municipio</label>
+            <select id="municipio" name="municipio" required>
+              <option value="">Elige municipio</option>
+            </select>
+            <p class="ayuda">Los 88 municipios, agrupados por isla. La Graciosa va aparte: es isla, y el municipio es Teguise.</p>
+          </div>
+          <div class="campo">
+            <label for="mensajes">Llamadas o WhatsApp en un día normal de apertura</label>
+            <input id="mensajes" name="mensajes" type="number" inputmode="decimal" min="0" max="10000" step="1" required placeholder="Por ejemplo, 25">
+            <p class="ayuda">Las que entran de verdad, no las que te gustaría. Si no las has contado nunca, pon tu mejor cifra y luego la afinas.</p>
+          </div>
+          <div class="dos-cols">
+            <div class="campo">
+              <label for="apertura">Hora a la que abres</label>
+              <input id="apertura" name="apertura" type="time" value="10:00" required>
+            </div>
+            <div class="campo">
+              <label for="cierre">Hora a la que cierras</label>
+              <input id="cierre" name="cierre" type="time" value="20:00" required>
+            </div>
+          </div>
+          <p class="ayuda">Si cierras después de medianoche, pon esa hora (por ejemplo, abres a las 13:00 y cierras a las 00:30). Si pones la misma hora en las dos, lo cuento como abierto 24 horas.</p>
+          <div class="campo">
+            <label for="dias">Qué días abres</label>
+            <select id="dias" name="dias" required>
+              <option value="ls">De lunes a sábado</option>
+              <option value="lv">De lunes a viernes</option>
+              <option value="todos">Todos los días</option>
+              <option value="finde">Solo sábado y domingo</option>
+            </select>
+          </div>
+          <fieldset class="campo">
+            <legend>¿Coges citas o reservas?</legend>
+            <label class="check"><input type="radio" name="reservas" value="si" required> Sí, cita, mesa, plaza o visita</label>
+            <label class="check"><input type="radio" name="reservas" value="aveces"> A veces, depende del mensaje</label>
+            <label class="check"><input type="radio" name="reservas" value="no"> No, la gente solo pregunta</label>
+          </fieldset>
+          <div class="campo">
+            <label for="extranjeros">Clientes de fuera, más o menos</label>
+            <input id="extranjeros" name="extranjeros" type="range" min="0" max="100" value="0" step="5">
+            <output id="extranjeros-num" for="extranjeros">0 %</output>
+            <p class="ayuda">0 % si casi todos son de aquí. Es tu impresión, no un dato del turismo.</p>
+          </div>
+          <div class="dos-cols">
+            <div class="campo">
+              <label for="valor">Qué te deja un cliente que se va (en euros)</label>
+              <input id="valor" name="valor" type="text" inputmode="decimal" required placeholder="Lo que tú cobras, no una media" autocomplete="off">
+              <p class="ayuda">Una mesa, una cita, una semana de apartamento: el número que usarías tú.</p>
+            </div>
+            <div class="campo">
+              <label for="minutos">Minutos que te lleva contestar y apuntarlo</label>
+              <input id="minutos" name="minutos" type="number" inputmode="numeric" min="0" max="240" step="1" required placeholder="Por ejemplo, 4">
+            </div>
+          </div>
+          <div class="acciones">
+            <button class="btn btn-principal" type="submit">Ver mi radiografía</button>
+            <button class="btn btn-secundario" type="button" id="btn-ejemplo">Rellenar un ejemplo (no es un caso real)</button>
+          </div>
+        </form>
+
+        <div id="resultado" class="resultado" hidden tabindex="-1" aria-live="polite">
+          <div class="resumen-datos" id="resumen-datos"></div>
+          <div class="cifra-hero" id="cifra-hero"></div>
+          <div class="tasa">
+            <label for="tasa">De esos mensajes en riesgo, ¿cuántos crees que no vuelven?</label>
+            <input id="tasa" type="range" min="0" max="100" value="20" step="5">
+            <output id="tasa-num" for="tasa">20 %</output>
+            <p>Esto lo eliges tú. No es un porcentaje del sector ni un dato oficial. Mueve la barra y los euros cambian.</p>
+          </div>
+          <h2>Radiografía</h2>
+          <div id="momentos" class="momentos"></div>
+          <div id="reparto"></div>
+          <details open>
+            <summary>Cómo está calculado</summary>
+            <p>Estimación hecha solo con lo que has contestado y con los supuestos que lees aquí. No es una estadística oficial ni un dato de tu gremio.</p>
+            <ol id="formula" class="formula lista"></ol>
+          </details>
+          <h2>Ideas para este negocio</h2>
+          <p class="nota">Dificultad: lo que cuesta ponerlo en marcha. Impacto: lo que puede mover según el hueco que has marcado. No es una promesa de ingresos.</p>
+          <div id="ideas" class="ideas"></div>
+          <div id="plan-vista"></div>
+          <div id="plan-cerrado" class="velo">
+            <h2>El plan entero y el PDF</h2>
+            <p>La primera semana ya está arriba. Estas son las otras tres, gratis, con tu nombre:</p>
+            <ul id="plan-titulos" class="lista"></ul>
+            <form id="alta" class="formulario" novalidate>
+              <div class="campo">
+                <label for="alta-nombre">Nombre</label>
+                <input id="alta-nombre" name="nombre" type="text" autocomplete="name" required>
+              </div>
+              <div class="campo">
+                <label for="alta-negocio">Negocio</label>
+                <input id="alta-negocio" name="negocio" type="text" autocomplete="organization" required>
+              </div>
+              <div class="campo">
+                <label for="alta-email">Correo</label>
+                <input id="alta-email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="campo">
+                <label for="alta-telefono">Teléfono</label>
+                <input id="alta-telefono" name="telefono" type="tel" autocomplete="tel" required>
+              </div>
+              <label class="check">
+                <input id="alta-privacidad" name="privacidad" type="checkbox" required>
+                <span>He leído la <a href="../privacidad.html" target="_blank" rel="noopener noreferrer">política de privacidad</a> y acepto que Marcos Rodríguez use estos datos para enviarme el plan y escribirme sobre el radar.</span>
+              </label>
+              <div class="campo" style="position:absolute;left:-9999px" aria-hidden="true">
+                <label for="alta-web">Empresa web</label>
+                <input id="alta-web" name="website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <button class="btn btn-principal" type="submit">Ver el plan completo</button>
+              <p id="alta-msg" hidden></p>
+            </form>
+          </div>
+          <div id="plan-completo" hidden>
+            <button type="button" class="btn btn-principal" id="btn-pdf">Guardar o imprimir el PDF</button>
+            <p class="nota">En el móvil, elige «Guardar como PDF» en el cuadro de impresión.</p>
+          </div>
+          <div id="compartir" class="no-print"></div>
+          <section id="montar" aria-labelledby="montar-titulo">
+            <h2 id="montar-titulo">Quiero que me lo monten</h2>
+            <p>Si la radiografía te ha sonado a tu semana, el asistente se deja funcionando en tu WhatsApp o en tu web. 300 € una vez y 30 € al mes, sin permanencia. Lo ves en la demo antes de pagar.</p>
+            <div class="acciones">
+              <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a>
+              <a class="btn btn-secundario" href="https://barbabot-tenerife.deed.page/" target="_blank" rel="noopener noreferrer">Ver la demo</a>
+              <a class="btn btn-secundario" href="mailto:marcos.botorb@gmail.com">Correo</a>
+              <a class="btn btn-secundario" href="https://x.com/ElBarbaBot" target="_blank" rel="noopener noreferrer">@ElBarbaBot</a>
+            </div>
+          </section>
+        </div>
+        <div id="informe-pdf"></div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="asociaciones-radar">
+      <div class="envoltorio">
+        <div class="radar-banda">
+          <p class="kicker">Para asociaciones y colectivos</p>
+          <h2 id="asociaciones-radar">Gratis para todos los socios</h2>
+          <p>Si llevas una asociación de negocios —en el sur de Tenerife, como CEST, o en cualquier isla— este radar es gratis para tus socios. Cada uno hace el suyo. No hay cuota ni permanencia por usarlo.</p>
+          <div class="acciones">
+            <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20soy%20de%20una%20asociaci%C3%B3n%20y%20quiero%20el%20radar%20para%20los%20socios">Escríbeme</a>
+            <a class="btn btn-secundario" href="../index.html">Volver al inicio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="envoltorio">
+      <p class="pie-marca">Marcos Rodríguez</p>
+      <p>Tenerife, Canarias</p>
+      <p><a data-telefono href="tel:+34642032375"><span data-telefono-visible>+34 642 032 375</span></a> · <a href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a></p>
+      <ul class="pie-nav">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../servicios.html">Asistente</a></li>
+        <li><a href="./">Radar</a></li>
+        <li><a href="../aviso-legal.html">Aviso legal</a></li>
+        <li><a href="../privacidad.html">Privacidad</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="../js/config.js"></script>
+  <script src="../js/sitio.js"></script>
+  <script src="../js/radar.js"></script>
+</body>
+</html>

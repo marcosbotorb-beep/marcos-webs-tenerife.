@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marcosbotorb-beep.github.io/marcos-webs-tenerife./sitemap.xml

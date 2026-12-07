@@ -3,12 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Demo gratis de citas automáticas para negocios en Tenerife</title>
-  <meta name="description" content="Prueba gratis el asistente de citas automáticas para tu negocio. Contesta por escrito y reserva solo, también fuera de horario. Te lo enseño sin compromiso. Tenerife.">
-  <meta name="theme-color" content="#f3efe6">
-  <meta property="og:title" content="Demo gratis de citas automáticas para negocios en Tenerife">
-  <meta property="og:description" content="Prueba gratis el asistente de citas automáticas para tu negocio. Contesta por escrito y reserva solo, también fuera de horario. Te lo enseño sin compromiso. Tenerife.">
+  <title>Demo del asistente de reservas por WhatsApp | Canarias</title>
+  <meta name="description" content="Pide una demo gratis del asistente que contesta y reserva también de noche, por WhatsApp. Sin compromiso. Negocios de Canarias.">
+  <meta name="theme-color" content="#f3efe4">
+  <link rel="canonical" href="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./demo.html">
+  <link rel="alternate" hreflang="es" href="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./demo.html">
+  <link rel="alternate" hreflang="x-default" href="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./demo.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Marcos Rodríguez">
+  <meta property="og:url" content="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./demo.html">
+  <meta property="og:title" content="Demo del asistente de reservas por WhatsApp">
+  <meta property="og:description" content="Gratis y sin compromiso. Lo ves antes de pagar 300 € de montaje y 30 € al mes.">
+  <meta property="og:image" content="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./img/og.png">
   <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Demo del asistente de reservas por WhatsApp">
+  <meta name="twitter:description" content="Gratis y sin compromiso. Canarias.">
+  <meta name="twitter:image" content="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./img/og.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
@@ -17,7 +28,7 @@
   <header class="cabecera">
     <div class="envoltorio cabecera-interna">
       <a class="marca" href="index.html">Marcos Rodríguez</a>
-      <a class="btn btn-principal btn-pequeno cta-corto" href="demo.html"><span class="txt-largo">Pide tu demo gratis</span><span class="txt-corto">Demo</span></a>
+      <a class="btn btn-principal btn-pequeno cta-corto" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a>
       <input class="nav-check" type="checkbox" id="nav-check">
       <label class="nav-interruptor" for="nav-check">
         <span class="sr-only">Abrir el menú</span>
@@ -25,7 +36,8 @@
       </label>
       <nav class="nav" aria-label="Principal">
         <a href="index.html">Inicio</a>
-        <a href="servicios.html">Servicios</a>
+        <a href="servicios.html">Asistente</a>
+        <a href="radar/">Radar</a>
         <a href="demo.html" class="es-actual" aria-current="page">Demo</a>
         <a href="ejemplos.html">Ejemplos</a>
         <a href="contacto.html">Contacto</a>
@@ -38,10 +50,11 @@
       <div class="envoltorio">
         <p class="kicker">Demo gratis</p>
         <h1>Te lo enseño sin compromiso.</h1>
-        <p class="entradilla">Pide tu demo gratis y ves cómo el asistente contesta por escrito y coge una cita o una reserva. También fuera de horario. No pagas nada por verlo.</p>
+        <p class="entradilla">Pide la demo y ves cómo el asistente contesta y deja la cita o la reserva hecha, también de noche. No pagas nada por verlo. 300 € de montaje y 30 € al mes solo si luego lo quieres, sin permanencia.</p>
         <div class="acciones">
           <a class="btn btn-principal" href="#pedir-demo">Pedir la demo</a>
-          <a class="btn btn-secundario" href="mailto:marcos.botorb@gmail.com">Escríbeme al correo</a>
+          <a class="btn btn-secundario" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a>
+          <a class="btn btn-secundario" href="https://barbabot-tenerife.deed.page/" target="_blank" rel="noopener noreferrer">Abrir la demo en línea</a>
         </div>
       </div>
     </section>
@@ -55,7 +68,7 @@
           <li>Cómo deja cogida una cita o una reserva</li>
           <li>Qué pasa si el mensaje llega cuando el negocio está cerrado</li>
         </ul>
-        <p class="intro" style="margin-top:1rem">No hay truco ni cifra inventada. Lo ves funcionar y decides.</p>
+        <p class="intro" style="margin-top:1rem">No hay cifra inventada. Lo ves funcionar y decides. Si quieres una simulación ahora mismo, en la <a href="index.html">portada</a> hay una conversación a las 23:47, en español, inglés y alemán.</p>
       </div>
     </section>
 
@@ -133,18 +146,24 @@
     </section>
   </main>
   <script src="js/correo.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/sitio.js"></script>
   <footer class="pie">
     <div class="envoltorio">
       <p class="pie-marca">Marcos Rodríguez</p>
       <p>Tenerife, Canarias</p>
       <p>Páginas web, mantenimiento y asistente de citas</p>
       <p><a class="correo" href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a></p>
+      <p><a data-telefono href="tel:+34642032375">+34 642 032 375</a></p>
       <ul class="pie-nav">
         <li><a href="index.html">Inicio</a></li>
-        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="servicios.html">Asistente</a></li>
+        <li><a href="radar/">Radar</a></li>
         <li><a href="demo.html">Demo</a></li>
         <li><a href="ejemplos.html">Ejemplos</a></li>
         <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="aviso-legal.html">Aviso legal</a></li>
+        <li><a href="privacidad.html">Privacidad</a></li>
       </ul>
     </div>
   </footer>
