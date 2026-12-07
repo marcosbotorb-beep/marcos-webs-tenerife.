@@ -1,6 +1,11 @@
 (function () {
   "use strict";
 
+  var cara = new Image();
+  var caraLista = false;
+  cara.onload = function () { caraLista = true; if (visible) dibujarBots(); };
+  cara.src = "img/barbabot-cabeza.webp";
+
   var lienzo = document.getElementById("oficina-canvas");
   if (!lienzo || !lienzo.getContext) return;
   var ctx = lienzo.getContext("2d");
@@ -54,18 +59,15 @@
     salon2: { x: 3.4, y: 9.6, sala: "salon" }
   };
 
-  function ficha(nombre, texto) {
-    return { nombre: nombre, texto: texto };
+  function ficha(nombre, puesto, texto, respuesta, respuestaCn) {
+    return { nombre: nombre, puesto: puesto, texto: texto, respuesta: respuesta, respuestaCn: respuestaCn };
   }
   var FICHAS = {
-    recepcion: ficha("Recepción", "Deja la cita escrita cuando el negocio ya ha cerrado: día, hora y nombre. En una clínica no dice qué le pasa a nadie."),
-    whatsapp: ficha("WhatsApp", "Contesta en el idioma del mensaje y deja el recado en el chat. No inventa un precio ni un hueco que tú no le hayas dado."),
-    reservas: ficha("Reservas", "Mesa, plaza, coche o llave. Confirma solo lo que el negocio tiene apuntado. Si no está seguro, lo deja pedido."),
-    noche: ficha("Turno de noche", "Sigue en la oficina cuando tú duermes. Coge el mensaje de las 23:47 y lo deja listo para la mañana."),
-    resenas: ficha("Reseñas", "Prepara una respuesta corta a una reseña. No la publica sola y no inventa lo que escribió el cliente."),
-    recordatorios: ficha("Recordatorios", "Avisa de la cita con los datos que tú has cargado. El número de avisos de esta escena es un ejemplo."),
-    presupuestos: ficha("Presupuestos", "Responde que el presupuesto se mira con el trabajo delante. No suelta una cifra de noche."),
-    copias: ficha("Copia de seguridad", "Guarda una copia de la agenda de la simulación. No es una copia de un negocio real.")
+    nira: ficha("Nira", "Citas", "Apunta día, hora y nombre cuando el negocio ya cerró. En una clínica no dice qué le pasa a nadie.", "Dime el día y el nombre y te dejo la cita. Esto es una prueba.", "Díganme el día y el nombre y les dejo el hueco, mi niño. Esto es una prueba."),
+    lola: ficha("Lola", "Reservas", "Mesa, plaza o llave. Confirma solo lo que el negocio tiene apuntado.", "¿Para cuántos y a qué hora? Te la dejo pedida. Esto es una prueba.", "¿Para cuántos y a qué hora? Se la anoto ahorita. Esto es una prueba."),
+    telmo: ficha("Telmo", "WhatsApp", "Contesta en el idioma del mensaje y deja el recado en el chat. No inventa un precio.", "Te contesto por aquí. Dime qué necesitas y lo dejo pedido. Esto es una prueba.", "Les contesto por aquí. Díganme qué necesitan y lo dejo pedido. Esto es una prueba."),
+    vera: ficha("Vera", "Idiomas", "Pasa el mensaje al idioma del negocio. Si le escriben en canario, sigue en canario.", "Te lo digo en tu idioma. Si me escribes en canario, te sigo. Esto es una prueba.", "Se lo digo en su idioma. Si me escriben en canario, les sigo. Esto es una prueba."),
+    tadeo: ficha("Tadeo", "Recordatorios", "Avisa de la cita con los datos de esta escena. El número de avisos es simulado.", "Te aviso antes de la cita. Dime el día y te lo dejo en cola. Esto es una prueba.", "Les aviso antes de la cita. Díganme el día y se lo dejo en la cola. Esto es una prueba.")
   };
 
   function bot(id, nombre, color, casa, espera) {
@@ -80,57 +82,43 @@
   }
 
   var BOTS = [
-    bot("recepcion", "Recepción", "#3DDC97", "m0", 0),
-    bot("whatsapp", "WhatsApp", "#E45CDB", "m1", 0),
-    bot("reservas", "Reservas", "#7EC8FF", "m2", 0),
-    bot("noche", "Turno de noche", "#2EE6E0", "m3", 0),
-    bot("resenas", "Reseñas", "#F5D76E", "m4", 0),
-    bot("recordatorios", "Recordatorios", "#F09A3E", "m5", 0),
-    bot("presupuestos", "Presupuestos", "#F05D5D", "barra", 5),
-    bot("copias", "Copia de seguridad", "#3A4E8C", "pantalla", 0)
+    bot("nira", "Nira", "#3DDC97", "m0", 0),
+    bot("lola", "Lola", "#7EC8FF", "m2", 0),
+    bot("telmo", "Telmo", "#E45CDB", "barra", 0),
+    bot("vera", "Vera", "#1d4ed8", "pantalla", 0),
+    bot("tadeo", "Tadeo", "#F09A3E", "m5", 0)
   ];
 
   var TAREAS = {
-    recepcion: [
-      ["23:47 · Cita para mañana a las 10:00 en Peluquería (ejemplo)", true, "m0"],
-      ["Hueco de óptica a las 11:30 (ejemplo)", true, "consulta"]
+    nira: [
+      ["Simulación · Cita de pelu en La Laguna, mañana 10:30", true, "m0", "", "Simulación · Pelu en La Laguna, mañana 10:30"],
+      ["Simulación · Revisión en La Laguna, Laura, 10:00", true, "consulta", "", "Simulación · Hueco en La Laguna, mañana 10:00"]
     ],
-    whatsapp: [
-      ["00:12 · Mesa para 4 el sábado, restaurante (ejemplo)", true, "m1"],
-      ["Mensaje en alemán: dejo la reserva pedida (ejemplo)", true, "barra"]
+    lola: [
+      ["Simulación · Mesa para 4 en el guachinche, 21:00", true, "salon", "", "Simulación · Mesa pa 4 en el guachinche, 21:00"],
+      ["Simulación · Terraza en Las Teresitas, 4 personas", true, "m2", "", "Simulación · Terraza en Las Teresitas, ustedes son 4"]
     ],
-    reservas: [
-      ["Apartamento: llegada a las 22:10 anotada (ejemplo)", true, "m2"],
-      ["Plaza de actividad pedida, sin prometer el mar (ejemplo)", true, "salon"]
+    telmo: [
+      ["Simulación · Turista alemán: el horario", true, "barra", "", "Simulación · Un alemán pregunta el horario"],
+      ["Simulación · Rent a car, aeropuerto del Sur, 9:00", true, "m1", "", "Simulación · Coche en el Sur, mañana a las 9"]
     ],
-    noche: [
-      ["Consulta cerrada: cita de mañana dejada (ejemplo)", true, "m3"],
-      ["Sigo en la mesa mientras el local duerme (ejemplo)", false, "m3"]
+    vera: [
+      ["Simulación · Alemán: el horario del guachinche", false, "pantalla", "", "Simulación · Se lo digo en alemán"],
+      ["Simulación · Inglés: table at Las Teresitas", false, "m4", "", "Simulación · Y si escriben en canario, les sigo"]
     ],
-    resenas: [
-      ["Respuesta preparada, sin publicarla (ejemplo)", false, "m4"],
-      ["Leo otra reseña en el salón (ejemplo)", false, "salon2"]
-    ],
-    recordatorios: [
-      ["12 avisos enviados (ejemplo)", false, "m5"],
-      ["Recordatorio de mañana en cola (ejemplo)", false, "pantalla"]
-    ],
-    presupuestos: [
-      ["13:05 · Presupuesto de taller contestado (ejemplo)", false, "barra"],
-      ["Espero el siguiente parte, sin inventar el precio (ejemplo)", false, "barra"]
-    ],
-    copias: [
-      ["Copia de la agenda guardada (ejemplo)", false, "pantalla"],
-      ["Compruebo que la copia de ejemplo está hecha (ejemplo)", false, "m5"]
+    tadeo: [
+      ["Simulación · Aviso: apartamento en Costa Adeje", true, "m5", "", "Simulación · Les aviso del apartamento en Adeje"],
+      ["Simulación · Cola del siguiente aviso", false, "pantalla", "Esperando", "Simulación · Esperando el siguiente aviso"]
     ]
   };
 
   BOTS.forEach(function (b) {
     var primera = TAREAS[b.id][0];
     b.texto = primera[0];
+    b.textoCn = primera[4] || primera[0];
     b.indice = 0;
-    b.citaHecha = true;
-    if (b.id === "presupuestos") b.estado = "Esperando";
+    b.citaHecha = false;
+    b.puesto = FICHAS[b.id].puesto;
   });
 
   function iso(x, y, z) {
@@ -354,8 +342,8 @@
     b.indice = (b.indice + 1) % lista.length;
     var tarea = lista[b.indice];
     b.texto = tarea[0];
-    b.estado = b.id === "resenas" && b.indice === 1 ? "Descansando" : "Trabajando";
-    if (b.id === "presupuestos" && b.indice === 1) b.estado = "Esperando";
+    b.textoCn = tarea[4] || tarea[0];
+    b.estado = tarea[3] || "Trabajando";
     b.hacia = tarea[2];
     b.desde = { x: b.x, y: b.y };
     b.t = 0;
@@ -418,25 +406,30 @@
       g.beginPath();
       g.ellipse(suelo.x, suelo.y, 11, 5, 0, 0, Math.PI * 2);
       g.fill();
-      var grd = g.createRadialGradient(cabeza.x - 3, cabeza.y - 4, 1, cabeza.x, cabeza.y, 12);
-      grd.addColorStop(0, "#ffffff");
-      grd.addColorStop(0.45, b.color);
-      grd.addColorStop(1, b.color);
-      g.fillStyle = grd;
+      var dw = 34;
+      var dh = 36;
+      var ix = cabeza.x - dw / 2;
+      var iy = cabeza.y - dh / 2 - 4;
+      if (caraLista) {
+        g.drawImage(cara, ix, iy, dw, dh);
+        if (!reducir && !pausa && (segundos % 4.8) > 4.58) {
+          g.fillStyle = "#f7fbff";
+          var ey = iy + dh * 0.4;
+          g.fillRect(ix + dw * 0.28, ey, dw * 0.16, 2.4);
+          g.fillRect(ix + dw * 0.52, ey, dw * 0.16, 2.4);
+        }
+      } else {
+        g.fillStyle = b.color;
+        g.beginPath();
+        g.arc(cabeza.x, cabeza.y, 12, 0, Math.PI * 2);
+        g.fill();
+      }
+      g.fillStyle = b.color;
       g.beginPath();
-      g.arc(cabeza.x, cabeza.y, 11, 0, Math.PI * 2);
+      g.arc(cabeza.x + 14, cabeza.y + 8, 4.5, 0, Math.PI * 2);
       g.fill();
-      var luz = g.createRadialGradient(cabeza.x, cabeza.y, 2, cabeza.x, cabeza.y, 18);
-      luz.addColorStop(0, b.color);
-      luz.addColorStop(1, "rgba(0,0,0,0)");
-      g.globalAlpha = noche ? 0.35 : 0.15;
-      g.fillStyle = luz;
-      g.beginPath();
-      g.arc(cabeza.x, cabeza.y, 18, 0, Math.PI * 2);
-      g.fill();
-      g.globalAlpha = 1;
       g.fillStyle = "#14151c";
-      round(g, cabeza.x - 28, cabeza.y - 26, 56, 14, 7);
+      round(g, cabeza.x - 28, cabeza.y - 28, 56, 14, 7);
       g.fill();
       g.fillStyle = "#fff";
       g.font = "700 9px ui-sans-serif, system-ui, sans-serif";
@@ -491,7 +484,7 @@
     g.fillText(b.estado, x + w - 70, y + 17);
     g.fillStyle = "#1c140f";
     g.font = "12px ui-sans-serif, system-ui, sans-serif";
-    cortar(g, b.texto, x + 10, y + 36, w - 20);
+    cortar(g, textoVisible(b), x + 10, y + 36, w - 20);
     g.restore();
   }
   function cortar(g, texto, x, y, ancho) {
@@ -514,11 +507,12 @@
     var ol = document.getElementById("oficina-log");
     if (!ol) return;
     var li = document.createElement("li");
-    li.textContent = Math.floor(segundos) + "s " + b.nombre + ": " + b.texto.replace(" (ejemplo)", "");
+    li.textContent = Math.floor(segundos) + "s " + b.nombre + ": " + textoVisible(b);
     ol.insertBefore(li, ol.firstChild);
     while (ol.children.length > 6) ol.removeChild(ol.lastChild);
     var vivo = document.getElementById("oficina-vivo");
-    if (vivo) vivo.textContent = "Simulación. " + b.nombre + ": " + b.texto;
+    if (vivo) vivo.textContent = b.nombre + ": " + textoVisible(b);
+    if (sonido) pitido();
     var salas = document.getElementById("oficina-salas");
     if (salas) {
       Array.prototype.forEach.call(salas.children, function (n) {
@@ -560,9 +554,9 @@
     Array.prototype.forEach.call(ul.children, function (btn) {
       var b = buscar(btn.getAttribute("data-bot"));
       btn.querySelector(".sq").style.background = b.color;
-      btn.querySelector("b").textContent = b.nombre;
+      btn.querySelector("b").textContent = b.nombre + " · " + (b.puesto || "");
       btn.querySelector(".pill").textContent = b.estado;
-      btn.querySelector("small").textContent = b.texto;
+      btn.querySelector("small").textContent = textoVisible(b);
     });
     contar();
   }
@@ -588,18 +582,32 @@
     }
     pintarFondo();
   }
+  function textoVisible(b) {
+    return (window.Canario && Canario.activo() && b.textoCn) ? b.textoCn : b.texto;
+  }
   function buscar(id) {
     for (var i = 0; i < BOTS.length; i++) if (BOTS[i].id === id) return BOTS[i];
     return BOTS[0];
   }
 
+  var botAbierto = null;
   function abrir(id) {
     var datos = FICHAS[id];
+    var quien = buscar(id);
+    botAbierto = quien;
     var dlg = document.getElementById("oficina-dialogo");
-    document.getElementById("oficina-dialogo-titulo").textContent = datos.nombre;
+    document.getElementById("oficina-dialogo-titulo").textContent = datos.nombre + " · " + datos.puesto;
     document.getElementById("oficina-dialogo-texto").textContent = datos.texto;
+    var ahora = document.getElementById("oficina-ahora");
+    if (ahora) ahora.textContent = "Ahora: " + textoVisible(quien) + " · " + quien.estado;
+    var avatar = document.getElementById("oficina-avatar");
+    if (avatar) avatar.style.setProperty("--puesto", quien.color);
+    var respuesta = document.getElementById("oficina-respuesta");
+    if (respuesta) respuesta.textContent = "";
     dlg.hidden = false;
-    document.getElementById("oficina-cerrar").focus();
+    var campo = document.getElementById("oficina-mensaje");
+    if (campo) campo.focus();
+    else document.getElementById("oficina-cerrar").focus();
   }
   function cerrar() {
     document.getElementById("oficina-dialogo").hidden = true;
@@ -671,16 +679,82 @@
     noche = valor;
     document.getElementById("oficina-dia").setAttribute("aria-pressed", noche ? "false" : "true");
     document.getElementById("oficina-noche").setAttribute("aria-pressed", noche ? "true" : "false");
+    var turno = document.getElementById("oficina-turno");
+    if (turno) turno.hidden = !noche;
     pintarFondo();
     dibujarBots();
   }
+  function esNocheCanarias() {
+    try {
+      var h = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Atlantic/Canary", hour: "numeric", hourCycle: "h23" }).format(new Date()));
+      return h >= 20 || h < 8;
+    } catch (e) {
+      return true;
+    }
+  }
+
+  var sonido = false;
+  var audioCtx = null;
+  function pitido() {
+    if (!sonido || reducir) return;
+    try {
+      var Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return;
+      audioCtx = audioCtx || new Ctx();
+      var o = audioCtx.createOscillator();
+      var gan = audioCtx.createGain();
+      o.frequency.value = 620;
+      gan.gain.value = 0.03;
+      o.connect(gan);
+      gan.connect(audioCtx.destination);
+      o.start();
+      gan.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.07);
+      o.stop(audioCtx.currentTime + 0.08);
+    } catch (e) { /* el sonido es opcional */ }
+  }
+  var btnSonido = document.getElementById("oficina-sonido");
+  if (btnSonido) {
+    btnSonido.addEventListener("click", function () {
+      sonido = !sonido;
+      btnSonido.setAttribute("aria-pressed", sonido ? "true" : "false");
+      btnSonido.textContent = sonido ? "Sonido sí" : "Sonido";
+      if (sonido && audioCtx && audioCtx.resume) audioCtx.resume();
+      if (sonido) pitido();
+    });
+  }
+  var pruebaOficina = document.getElementById("oficina-prueba");
+  if (pruebaOficina) {
+    pruebaOficina.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var campo = document.getElementById("oficina-mensaje");
+      var escrito = (campo.value || "").trim();
+      if (!escrito || !botAbierto) return;
+      campo.value = "";
+      if (window.Canario && Canario.detectar(escrito)) Canario.activar();
+      var datos = FICHAS[botAbierto.id];
+      var enCanario = window.Canario && Canario.activo();
+      var salida = document.getElementById("oficina-respuesta");
+      if (salida) salida.textContent = "Simulación. " + (enCanario ? datos.respuestaCn : datos.respuesta);
+    });
+  }
+  window.addEventListener("canario", function () {
+    if (botAbierto) {
+      var ahora = document.getElementById("oficina-ahora");
+      if (ahora) ahora.textContent = "Ahora: " + textoVisible(botAbierto) + " · " + botAbierto.estado;
+    }
+    pintarLista();
+    dibujarBots();
+  });
 
   var logInicial = document.getElementById("oficina-log");
   if (logInicial) {
     var linea0 = document.createElement("li");
-    linea0.textContent = "0s Recepción: Cita para mañana a las 10:00 en Peluquería";
+    linea0.textContent = "0s Nira: Simulación · Cita de pelu en La Laguna, mañana 10:30";
     logInicial.appendChild(linea0);
   }
+  var tituloLista = document.getElementById("oficina-lista-titulo");
+  if (tituloLista) tituloLista.textContent = "Oficina · " + BOTS.length + " asistentes";
+  ponerNoche(esNocheCanarias());
 
   if (reducir) {
     pausa = true;

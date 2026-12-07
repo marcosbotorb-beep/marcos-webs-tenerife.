@@ -3,9 +3,9 @@
 
   var CHATS = {
     clinica: {
-      negocio: "Consulta",
+      negocio: "Consulta en La Laguna",
       es: [
-        ["cliente", "Hola, ¿tenéis hueco mañana para una revisión?"],
+        ["cliente", "Hola, ¿tenéis hueco mañana en La Laguna para una revisión?"],
         ["bot", "Hola. La consulta está cerrada ahora, pero puedo dejarte la cita. ¿Mañana por la mañana o por la tarde?"],
         ["cliente", "Por la mañana. Me llamo Laura Martín."],
         ["bot", "Queda mañana a las 10:00, Laura Martín. Te mando la confirmación por aquí. Si necesitas cambiarla, responde a este mensaje."]
@@ -54,9 +54,9 @@
       ]
     },
     restaurante: {
-      negocio: "Restaurante",
+      negocio: "Guachinche",
       es: [
-        ["cliente", "Buenas, ¿tenéis mesa mañana para cuatro, sobre las nueve?"],
+        ["cliente", "Buenas, ¿tenéis mesa mañana en el guachinche para cuatro, sobre las nueve?"],
         ["bot", "Buenas. Ya hemos cerrado, pero puedo anotarla. ¿Mañana a las 21:00, para 4, dentro o en la terraza?"],
         ["cliente", "Terraza. A nombre de Pablo."],
         ["bot", "Anotado: mañana 21:00, 4 personas, terraza, Pablo. Si alguien tiene una alergia, dímelo y lo dejo en la reserva."]
@@ -105,7 +105,7 @@
       ]
     },
     optica: {
-      negocio: "Óptica",
+      negocio: "Óptica en Santa Cruz",
       es: [
         ["cliente", "Se me ha roto una patilla. ¿Puedo pasar mañana a que me la miréis?"],
         ["bot", "Hola. La óptica está cerrada, pero te dejo hueco. ¿Mañana a las 11:30 te viene bien para la patilla?"],
@@ -156,9 +156,9 @@
       ]
     },
     peluqueria: {
-      negocio: "Peluquería",
+      negocio: "Peluquería en La Laguna",
       es: [
-        ["cliente", "¿Me apuntas el sábado para corte y color? Por la mañana si puede ser."],
+        ["cliente", "¿Me apuntas el sábado en La Laguna para corte y color? Por la mañana si puede ser."],
         ["bot", "Hola. Ya hemos cerrado, pero miro el sábado. ¿A las 10:30, corte y color, te encaja?"],
         ["cliente", "Perfecto. Soy Nuria, el color es el de siempre."],
         ["bot", "Apuntada: sábado 10:30, Nuria, corte y color. Te guardo que es el color de la última vez. Si quieres otra hora, dímelo."]
@@ -207,9 +207,9 @@
       ]
     },
     apartamento: {
-      negocio: "Apartamento",
+      negocio: "Apartamento en Costa Adeje",
       es: [
-        ["cliente", "Hola, aterrizamos el viernes a las 22:10. ¿El apartamento está libre de viernes a lunes?"],
+        ["cliente", "Hola, aterrizamos el viernes a las 22:10. ¿El apartamento de Costa Adeje está libre de viernes a lunes?"],
         ["bot", "Hola. Ahora no estoy en recepción, pero puedo anotarlo. ¿Viernes a lunes, llegada sobre las 22:10, para cuántas personas?"],
         ["cliente", "Dos adultos. A nombre de Helen Berger."],
         ["bot", "Anotado: viernes a lunes, 2 adultos, Helen Berger, llegada tarde. Mañana te confirmo la llave y cómo entrar. El check-in de noche queda pedido."]
@@ -258,59 +258,102 @@
       ]
     },
     taller: {
-      negocio: "Taller",
+      negocio: "Rent a car · Sur",
       es: [
-        ["cliente", "El coche no arranca. ¿Podéis mirarlo mañana a primera hora?"],
-        ["bot", "Hola. El taller está cerrado, pero te dejo el primer hueco. ¿Mañana a las 8:30 lo traes tú o hace falta grúa?"],
-        ["cliente", "Lo llevo yo. Es una furgoneta, matrícula 1234 ABC. Soy Mario."],
-        ["bot", "Queda mañana a las 8:30, Mario, furgoneta 1234 ABC, no arranca. Si al final pides grúa, responde aquí y lo apunto."]
+        ["cliente", "Acabamos de aterrizar en el aeropuerto del Sur. ¿Tienen un coche para mañana a las 9?"],
+        ["bot", "Hola. El mostrador ya cerró, pero te lo anoto. ¿Mañana a las 9:00, coche pequeño, a nombre de quién?"],
+        ["cliente", "Mario. Dos adultos, una semana."],
+        ["bot", "Anotado: mañana 9:00, aeropuerto del Sur, Mario, una semana. Te confirmo el coche por aquí."]
       ],
       en: [
-        ["cliente", "The van won’t start. Can you look at it first thing tomorrow?"],
-        ["bot", "Hi. The garage is closed, but I can hold the first slot. Tomorrow at 8:30: you bring it, or do you need a tow?"],
-        ["cliente", "I’ll bring it. Van, plate 1234 ABC. I’m Mario."],
-        ["bot", "Booked: tomorrow 8:30, Mario, van 1234 ABC, won’t start. If you end up needing a tow, reply here."]
+        ["cliente", "We’ve just landed at the South Airport. Do you have a car for tomorrow at 9?"],
+        ["bot", "Hi. The desk is closed, but I can note it. Tomorrow at 9:00, a small car. What name?"],
+        ["cliente", "Mario. Two adults, one week."],
+        ["bot", "Noted: tomorrow 9:00, South Airport, Mario, one week. I’ll confirm the car here."]
       ],
       de: [
-        ["cliente", "Das Auto springt nicht an. Könnt ihr morgen früh draufschauen?"],
-        ["bot", "Hallo. Die Werkstatt ist zu, aber ich reserviere den ersten Termin. Morgen 8:30 Uhr: bringen Sie ihn, oder brauchen Sie einen Abschleppwagen?"],
-        ["cliente", "Ich bringe ihn. Transporter, Kennzeichen 1234 ABC. Ich bin Mario."],
-        ["bot", "Reserviert: morgen 8:30 Uhr, Mario, Transporter 1234 ABC, springt nicht an."]
+        ["cliente", "Wir sind gerade am Südfughafen gelandet. Haben Sie morgen um 9 ein Auto?"],
+        ["bot", "Guten Abend. Der Schalter hat zu, aber ich notiere es. Morgen 9:00 Uhr, kleiner Wagen. Auf welchen Namen?"],
+        ["cliente", "Mario. Zwei Erwachsene, eine Woche."],
+        ["bot", "Notiert: morgen 9:00 Uhr, Südfughafen, Mario, eine Woche. Die Bestätigung kommt hier."]
       ],
       fr: [
-        ["cliente", "La voiture ne démarre pas. Vous pouvez la regarder demain à la première heure ?"],
-        ["bot", "Bonsoir. Le garage est fermé, mais je garde le premier créneau. Demain à 8 h 30, vous l'amenez ou il faut une dépanneuse ?"],
-        ["cliente", "Je l'amène. C'est un fourgon, plaque 1234 ABC. Je suis Mario."],
-        ["bot", "Noté : demain 8 h 30, Mario, fourgon 1234 ABC, ne démarre pas. S'il faut une dépanneuse, répondez ici."]
+        ["cliente", "On vient d'atterrir à l'aéroport Sud. Vous avez une voiture demain à 9 h ?"],
+        ["bot", "Bonsoir. Le comptoir est fermé, mais je le note. Demain à 9 h, petite voiture. À quel nom ?"],
+        ["cliente", "Mario. Deux adultes, une semaine."],
+        ["bot", "Noté : demain 9 h, aéroport Sud, Mario, une semaine. Je confirme la voiture ici."]
       ],
       it: [
-        ["cliente", "La macchina non parte. Potete guardarla domani di prima mattina?"],
-        ["bot", "Buonasera. L'officina è chiusa, ma ti tengo il primo posto. Domani alle 8:30 la porti tu o serve un carro attrezzi?"],
-        ["cliente", "La porto io. È un furgone, targa 1234 ABC. Sono Mario."],
-        ["bot", "Segnato: domani alle 8:30, Mario, furgone 1234 ABC, non parte. Se alla fine serve il carro attrezzi, rispondi qui."]
+        ["cliente", "Siamo appena atterrati all'aeroporto Sud. Avete un'auto domani alle 9?"],
+        ["bot", "Buonasera. Il banco è chiuso, ma lo annoto. Domani alle 9:00, auto piccola. A che nome?"],
+        ["cliente", "Mario. Due adulti, una settimana."],
+        ["bot", "Segnato: domani alle 9:00, aeroporto Sud, Mario, una settimana. Confermo l'auto qui."]
       ],
       nl: [
-        ["cliente", "De auto start niet. Kunnen jullie er morgen vroeg naar kijken?"],
-        ["bot", "Goedenavond. De garage is dicht, maar ik houd de eerste plek vrij. Morgen om 8:30: breng je hem, of heb je een sleepwagen nodig?"],
-        ["cliente", "Ik breng hem. Het is een busje, kenteken 1234 ABC. Ik ben Mario."],
-        ["bot", "Genoteerd: morgen 8:30, Mario, busje 1234 ABC, start niet. Als je toch een sleepwagen nodig hebt, antwoord hier."]
+        ["cliente", "We zijn net geland op de zuidelijke luchthaven. Hebben jullie morgen om 9 een auto?"],
+        ["bot", "Goedenavond. De balie is dicht, maar ik noteer het. Morgen om 9:00, een kleine auto. Op welke naam?"],
+        ["cliente", "Mario. Twee volwassenen, een week."],
+        ["bot", "Genoteerd: morgen 9:00, zuidelijke luchthaven, Mario, een week. Ik bevestig de auto hier."]
       ],
       sv: [
-        ["cliente", "Bilen startar inte. Kan ni titta på den imorgon bitti?"],
-        ["bot", "God kväll. Verkstaden har stängt, men jag håller den första tiden. Imorgon klockan 8:30: kör du hit den, eller behövs bärgning?"],
-        ["cliente", "Jag kör dit den. Det är en skåpbil, registrering 1234 ABC. Jag är Mario."],
-        ["bot", "Noterat: imorgon 8:30, Mario, skåpbil 1234 ABC, startar inte. Behöver du bärgning ändå, svara här."]
+        ["cliente", "Vi har just landat på södra flygplatsen. Har ni en bil imorgon klockan 9?"],
+        ["bot", "God kväll. Disken har stängt, men jag antecknar det. Imorgon klockan 9:00, en liten bil. I vilket namn?"],
+        ["cliente", "Mario. Två vuxna, en vecka."],
+        ["bot", "Noterat: imorgon 9:00, södra flygplatsen, Mario, en vecka. Jag bekräftar bilen här."]
       ],
       nb: [
-        ["cliente", "Bilen starter ikke. Kan dere se på den i morgen tidlig?"],
-        ["bot", "God kveld. Verkstedet er stengt, men jeg holder av den første timen. I morgen klokken 8:30: kjører du den hit, eller trenger du bergingsbil?"],
-        ["cliente", "Jeg kjører den dit. Det er en varebil, skilt 1234 ABC. Jeg er Mario."],
-        ["bot", "Notert: i morgen 8:30, Mario, varebil 1234 ABC, starter ikke. Trenger du berging likevel, svar her."]
+        ["cliente", "Vi landet nettopp på sørflyplassen. Har dere en bil i morgen klokken 9?"],
+        ["bot", "God kveld. Skranken er stengt, men jeg noterer det. I morgen klokken 9:00, en liten bil. I hvilket navn?"],
+        ["cliente", "Mario. To voksne, en uke."],
+        ["bot", "Notert: i morgen 9:00, sørflyplassen, Mario, en uke. Jeg bekrefter bilen her."]
       ]
     }
   };
 
+  var CANARIO = {
+    clinica: [
+      ["cliente", "Mi niño, ¿ustedes tienen hueco mañana en La Laguna para una revisión?"],
+      ["bot", "Ahorita la consulta está cerrada, pero se la dejo apuntada. ¿Mañana por la mañana o por la tarde?"],
+      ["cliente", "Por la mañana. Me llamo Laura Martín."],
+      ["bot", "Queda mañana a las 10:00, Laura. Les mando la confirmación por aquí. Si necesitan cambiarla, respondan a este mensaje."]
+    ],
+    restaurante: [
+      ["cliente", "Chacho, ¿ustedes tienen mesa mañana en el guachinche para cuatro, sobre las nueve?"],
+      ["bot", "Ya cerramos, mi niño, pero se la anoto. ¿Mañana a las 21:00, para 4, dentro o en la terraza?"],
+      ["cliente", "Terraza. A nombre de Pablo."],
+      ["bot", "Anotado: mañana 21:00, 4, terraza, Pablo. Si alguien tiene una alergia, díganmelo y lo dejo en la reserva."]
+    ],
+    optica: [
+      ["cliente", "Se me rompió una patilla, ¿ustedes pueden mirarla mañana?"],
+      ["bot", "La óptica está cerrada ahorita, pero les dejo un hueco. ¿Mañana a las 11:30 les viene bien?"],
+      ["cliente", "Sí. Soy Andrés Ruiz. Son de metal."],
+      ["bot", "Queda mañana a las 11:30, Andrés, arreglo de patilla. Traigan las gafas. Si al final no pueden, respondan aquí."]
+    ],
+    peluqueria: [
+      ["cliente", "¿Me apuntan el sábado en La Laguna para corte y color? Por la mañana, si puede ser."],
+      ["bot", "Ya cerramos, mi niña, pero miro el sábado. ¿A las 10:30, corte y color, les encaja?"],
+      ["cliente", "Hace fuerte cosa que no vengo. Soy Nuria, el color de siempre."],
+      ["bot", "Apuntada: sábado 10:30, Nuria, corte y color de la última vez. Si quieren otra hora, díganmelo."]
+    ],
+    apartamento: [
+      ["cliente", "Aterrizamos el viernes a las 22:10. ¿Ustedes tienen el apartamento de Costa Adeje libre de viernes a lunes?"],
+      ["bot", "Ahorita no estoy en recepción, pero se lo anoto. ¿Viernes a lunes, llegada sobre las 22:10, para cuántos?"],
+      ["cliente", "Dos adultos. A nombre de Helen Berger."],
+      ["bot", "Anotado: viernes a lunes, 2 adultos, Helen, llegada tarde. Mañana les confirmo la llave y cómo entrar."]
+    ],
+    taller: [
+      ["cliente", "Chacho, acabamos de aterrizar en el Sur. ¿Ustedes tienen un coche mañana a las 9?"],
+      ["bot", "El mostrador ya cerró, mi niño, pero se lo anoto. ¿Mañana a las 9:00, coche pequeño, a nombre de quién?"],
+      ["cliente", "Mario. Dos adultos, una semana."],
+      ["bot", "Anotado: mañana 9:00, aeropuerto del Sur, Mario, una semana. Les confirmo el coche por aquí."]
+    ]
+  };
+
   var IDIOMAS = { es: "es", en: "en", de: "de", fr: "fr", it: "it", nl: "nl", sv: "sv", nb: "nb" };
+  var negocioUrl = "";
+  try {
+    negocioUrl = (new URLSearchParams(location.search).get("negocio") || "").replace(/[<>]/g, "").trim().slice(0, 40);
+  } catch (e) { negocioUrl = ""; }
   var sector = "clinica";
   var idioma = "es";
   var pausado = false;
@@ -347,7 +390,7 @@
 
   function siguiente() {
     if (pausado) return;
-    var lineas = CHATS[sector][idioma];
+    var lineas = (idioma === "es" && window.Canario && Canario.activo() && CANARIO[sector]) ? CANARIO[sector] : CHATS[sector][idioma];
     if (indice >= lineas.length) return;
     var linea = lineas[indice];
     var espera = reducir ? 0 : linea[0] === "bot" ? 700 : 280;
@@ -372,7 +415,12 @@
     pausado = false;
     indice = 0;
     log.textContent = "";
-    if (nombre) nombre.textContent = CHATS[sector].negocio;
+    if (negocioUrl) {
+      pintar(["bot", (window.Canario && Canario.activo())
+        ? "Hola. Soy el asistente de " + negocioUrl + ". Ahorita estamos cerrados, pero les cojo la cita."
+        : "Hola. Soy el asistente de " + negocioUrl + ". Estamos cerrados, pero te cojo la cita."]);
+    }
+    if (nombre) nombre.textContent = negocioUrl || CHATS[sector].negocio;
     if (botonPausa) botonPausa.textContent = "Pausar";
     siguiente();
   }
@@ -431,6 +479,29 @@
 
   var repetir = document.getElementById("chat-repite");
   if (repetir) repetir.addEventListener("click", empezar);
+
+  window.addEventListener("canario", function () { empezar(); });
+
+  var prueba = document.getElementById("chat-prueba");
+  if (prueba) {
+    prueba.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var campo = document.getElementById("chat-texto");
+      var texto = (campo.value || "").trim();
+      if (!texto) return;
+      campo.value = "";
+      pausado = true;
+      if (botonPausa) botonPausa.textContent = "Seguir";
+      limpiarTiempo();
+      if (window.Canario && Canario.detectar(texto)) Canario.activar();
+      pintar(["cliente", texto]);
+      var enCanario = idioma === "es" && window.Canario && Canario.activo();
+      var respuesta = enCanario
+        ? "Ahorita se lo dejo apuntado, mi niño. Díganme el día y el nombre y les guardo el hueco. Esto es una prueba."
+        : "Te lo dejo apuntado. Dime el día y el nombre y te guardo el hueco. Esto es una prueba.";
+      pintar(["bot", respuesta]);
+    });
+  }
 
   empezar();
 })();

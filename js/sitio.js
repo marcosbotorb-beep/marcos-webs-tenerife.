@@ -19,6 +19,12 @@
   }
 
   document.querySelectorAll(".pie .envoltorio").forEach(function (pie) {
+    if (!pie.querySelector(".sello-tf")) {
+      var sello = document.createElement("p");
+      sello.className = "sello-tf sello-pie";
+      sello.innerHTML = "<span>Hecho en Tenerife, de noche y con cariño <span aria-hidden=\"true\">🇮🇨</span></span>";
+      pie.insertBefore(sello, pie.firstChild);
+    }
     if (pie.querySelector(".nota-cookies")) return;
     var nota = document.createElement("p");
     nota.className = "nota-cookies";
@@ -27,12 +33,15 @@
   });
 
   document.querySelectorAll("[data-whatsapp]").forEach(function (enlace) {
-    if (!wa) {
+    if (!S.WHATSAPP) {
       enlace.hidden = true;
       return;
     }
+    var propio = enlace.getAttribute("data-wa-texto");
     enlace.hidden = false;
-    enlace.href = wa;
+    enlace.href = propio
+      ? "https://wa.me/" + String(S.WHATSAPP).replace(/\D/g, "") + "?text=" + encodeURIComponent(propio)
+      : wa;
   });
 
   document.querySelectorAll("[data-telefono]").forEach(function (enlace) {
@@ -84,6 +93,18 @@
       });
     }
     sincronizar();
+  }
+
+  var saludoTexto = document.getElementById("saludo-texto");
+  var horaCanarias = document.getElementById("hora-canarias");
+  if (saludoTexto && horaCanarias) {
+    try {
+      var ahoraIsla = new Date();
+      var hIsla = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Atlantic/Canary", hour: "numeric", hourCycle: "h23" }).format(ahoraIsla));
+      horaCanarias.textContent = new Intl.DateTimeFormat("es-ES", { timeZone: "Atlantic/Canary", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(ahoraIsla);
+      horaCanarias.setAttribute("datetime", ahoraIsla.toISOString());
+      saludoTexto.textContent = (hIsla < 6 || hIsla >= 21) ? "Buenas noches, chacho." : (hIsla < 14 ? "Buenos días." : "Buenas tardes.");
+    } catch (e) { /* se queda el texto de la página */ }
   }
 
   if ("IntersectionObserver" in window) {

@@ -21,12 +21,13 @@
   <meta property="og:image" content="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./img/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="A las 23:47 piden cita. El asistente la coge. Marcos Rodríguez, Canarias.">
+  <meta property="og:image:alt" content="BarbaBot, asistente de citas y reservas en Canarias. Marcos Rodríguez.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Asistente de WhatsApp para citas y reservas en Canarias">
   <meta name="twitter:description" content="Contesta y reserva también de noche. 300 € de montaje y 30 € al mes, sin permanencia.">
   <meta name="twitter:image" content="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./img/og.png">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fuentes/InstrumentSerif-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="css/estilos.css">
   <script type="application/ld+json">
@@ -109,6 +110,11 @@
             "@type": "Question",
             "name": "¿Qué pasa con mis datos?",
             "acceptedAnswer": {"@type": "Answer", "text": "Los uso para contestarte, con tu consentimiento. Soy Marcos Rodríguez, el responsable. Puedes pedir acceso, rectificación, supresión y el resto de derechos en marcos.botorb@gmail.com. El detalle está en la política de privacidad."}
+          },
+          {
+            "@type": "Question",
+            "name": "¿Traduces la web y la carta?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Sí, como extra. La web y la carta se traducen a los ocho idiomas del turismo en Canarias. La carta se abre desde el mismo QR de la mesa. El precio no es cerrado: pídeme presupuesto por WhatsApp."}
           }
         ]
       }
@@ -120,7 +126,7 @@
   <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="cabecera">
     <div class="envoltorio cabecera-interna">
-      <a class="marca" href="index.html">Marcos Rodríguez</a>
+      <a class="marca" href="index.html"><span class="marca-pin"><img class="marca-cabeza" src="img/barbabot-cabeza.webp" width="44" height="47" alt=""><svg class="pin-bandera" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#16120f"/><clipPath id="pin-c"><circle cx="8" cy="8" r="6.2"/></clipPath><g clip-path="url(#pin-c)"><rect width="5.4" height="16" fill="#fff"/><rect x="5.4" width="5.3" height="16" fill="#0768A9"/><rect x="10.7" width="5.3" height="16" fill="#FFCC00"/></g></svg></span><img class="marca-nombre" src="img/barbabot-nombre.webp" width="118" height="28" alt="BarbaBot"></a>
       <a class="btn btn-principal btn-pequeno cta-corto" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a>
       <input class="nav-check" type="checkbox" id="nav-check">
       <label class="nav-interruptor" for="nav-check">
@@ -147,6 +153,7 @@
       <div class="envoltorio rejilla-hero">
         <div>
           <p class="kicker">Canarias · de día y de noche</p>
+          <p class="saludo-canario" id="saludo-canario"><span id="saludo-texto">Buenas noches, chacho.</span> <time id="hora-canarias">23:47</time> en Canarias <span class="hora-nota">(una hora menos en Canarias)</span></p>
           <h1 id="titulo">A las 23:47 piden cita. El asistente la coge.</h1>
           <p class="entradilla">Tu negocio está cerrado. Alguien escribe por WhatsApp, en su idioma, y se queda con la reserva hecha. Ocho idiomas para las ocho islas: español, inglés, alemán, francés, italiano, neerlandés, sueco y noruego.</p>
           <ul class="franja-precio">
@@ -161,6 +168,14 @@
             <a class="btn btn-secundario" data-telefono href="tel:+34642032375">Llamar</a>
           </div>
           <p class="leyenda-sim">Simulación en esta misma página. No es un cliente real. La demo de tu negocio está en <a href="https://barbabot-tenerife.deed.page/" target="_blank" rel="noopener noreferrer">barbabot-tenerife.deed.page</a>.</p>
+          <ul class="motivos" aria-hidden="true">
+            <li><svg viewBox="0 0 48 32"><path d="M2 30 L16 10 L21 16 L27 6 L46 30 Z" fill="#16120f"/></svg></li>
+            <li><svg viewBox="0 0 48 32"><path d="M2 20 Q10 10 18 20 T34 20 T46 16" fill="none" stroke="#0768A9" stroke-width="2.4" stroke-linecap="round"/></svg></li>
+            <li><svg viewBox="0 0 48 32"><path d="M24 30 V16" stroke="#6b3e2e" stroke-width="3"/><ellipse cx="24" cy="13" rx="14" ry="8" fill="#1f6b45"/></svg></li>
+            <li><svg viewBox="0 0 48 32"><g fill="#0768A9"><circle cx="8" cy="20" r="2.2"/><circle cx="16" cy="12" r="3.2"/><circle cx="24" cy="18" r="2.6"/><circle cx="31" cy="10" r="2"/><circle cx="34" cy="22" r="2.4"/><circle cx="40" cy="14" r="1.6"/><circle cx="42" cy="24" r="1.5"/><circle cx="14" cy="24" r="1.4"/></g></svg></li>
+            <li><svg viewBox="0 0 48 32"><rect x="6" y="10" width="34" height="14" rx="3" fill="#0768A9"/><rect x="10" y="13" width="7" height="5" fill="#fff"/><rect x="19" y="13" width="7" height="5" fill="#fff"/><circle cx="15" cy="26" r="2" fill="#16120f"/><circle cx="32" cy="26" r="2" fill="#16120f"/></svg></li>
+            <li><svg viewBox="0 0 48 32"><path d="M16 8 Q30 6 36 20 Q26 28 16 20 Q24 16 16 8Z" fill="#FFCC00" stroke="#16120f" stroke-width="1.2"/></svg></li>
+          </ul>
         </div>
         <div class="telefono" id="telefono">
           <div class="telefono-pantalla">
@@ -168,9 +183,12 @@
               <span class="telefono-hora">23:47</span>
               <span class="pastilla-cerrado">Cerrado</span>
             </div>
-            <div class="telefono-cab">
-              <strong id="chat-negocio">Consulta</strong>
-              <span>Asistente en línea · fuera de horario</span>
+            <div class="telefono-cab con-avatar">
+              <span class="avatar-marco"><img class="avatar-bot" src="img/barbabot-cabeza.webp" width="40" height="43" alt=""></span>
+              <div>
+                <strong id="chat-negocio">Consulta en La Laguna</strong>
+                <span>Asistente en línea · fuera de horario</span>
+              </div>
             </div>
             <div class="telefono-controles" role="group" aria-label="Idioma de la conversación">
               <button type="button" class="chip-btn" data-idioma="es" lang="es" aria-pressed="true">Español</button>
@@ -188,7 +206,7 @@
               <button type="button" class="chip-btn" data-sector="optica" aria-pressed="false">Óptica</button>
               <button type="button" class="chip-btn" data-sector="peluqueria" aria-pressed="false">Peluquería</button>
               <button type="button" class="chip-btn" data-sector="apartamento" aria-pressed="false">Apartamento</button>
-              <button type="button" class="chip-btn" data-sector="taller" aria-pressed="false">Taller</button>
+              <button type="button" class="chip-btn" data-sector="taller" aria-pressed="false">Rent a car</button>
             </div>
             <div class="telefono-log" id="chat-log" aria-live="polite">
               <p class="burbuja cliente" lang="es">Hola, ¿tenéis hueco mañana para una revisión?<small>Cliente · 23:47</small></p>
@@ -196,6 +214,16 @@
               <p class="burbuja cliente" lang="es">Por la mañana. Me llamo Laura Martín.<small>Cliente · 23:47</small></p>
               <p class="burbuja bot" lang="es">Queda mañana a las 10:00, Laura Martín. Te mando la confirmación por aquí. Si necesitas cambiarla, responde a este mensaje.<small>Asistente · 23:47</small></p>
             </div>
+            <p class="modo-canario" data-canario-badge hidden><span aria-hidden="true">🇮🇨</span> Modo canario activado</p>
+            <button type="button" class="interruptor-canario interruptor-canario-mini" data-canario-toggle aria-pressed="false">
+              <span class="interruptor-canario-texto">Activa el modo canario</span>
+              <span class="interruptor-pista" aria-hidden="true"><span class="interruptor-bola"></span></span>
+            </button>
+            <form class="chat-prueba" id="chat-prueba">
+              <label class="sr-only" for="chat-texto">Mensaje de prueba</label>
+              <input id="chat-texto" type="text" maxlength="160" placeholder="¿ustedes tienen hueco?" autocomplete="off">
+              <button type="submit">Enviar</button>
+            </form>
             <div class="telefono-pie">
               <button type="button" id="chat-pausa">Pausar</button>
               <button type="button" id="chat-repite">Repetir</button>
@@ -223,6 +251,26 @@
       </div>
     </section>
 
+    <section class="banda-canario" aria-label="Modo canario">
+      <div class="envoltorio banda-canario-inner">
+        <button type="button" class="interruptor-canario" data-canario-toggle aria-pressed="false">
+          <span class="interruptor-canario-texto">Activa el modo canario</span>
+          <span class="interruptor-pista" aria-hidden="true"><span class="interruptor-bola"></span></span>
+        </button>
+        <div class="sello-grupo">
+          <svg class="bandera-ola" viewBox="0 0 64 42" aria-hidden="true">
+            <path d="M4 4 V40" stroke="#16120f" stroke-width="3" stroke-linecap="round"/>
+            <g class="bandera-paño">
+              <path d="M6 6 H22 V34 H6 Z" fill="#fff"/>
+              <path d="M22 6 H38 V34 H22 Z" fill="#0768A9"/>
+              <path d="M38 6 H56 Q60 20 56 34 H38 Z" fill="#FFCC00"/>
+            </g>
+          </svg>
+          <p class="sello-tf"><span>Hecho en Tenerife, de noche y con cariño <span aria-hidden="true">🇮🇨</span></span></p>
+        </div>
+      </div>
+    </section>
+
     <section class="oficina" id="oficina" aria-labelledby="oficina-titulo">
       <h2 class="sr-only" id="oficina-titulo">Oficina en directo</h2>
       <div class="oficina-marco">
@@ -232,15 +280,17 @@
             <span class="en-directo"><i aria-hidden="true"></i> En directo</span>
             <span id="oficina-reloj" aria-hidden="true">0:00</span>
             <button type="button" class="oficina-pausa" id="oficina-pausa" aria-pressed="false">Pausar</button>
+            <button type="button" class="oficina-pausa" id="oficina-sonido" aria-pressed="false">Sonido</button>
           </div>
+          <p class="oficina-turno" id="oficina-turno" hidden>De noche sigo de turno. La oficina no cierra.</p>
           <div class="oficina-modo" role="group" aria-label="Iluminación de la oficina">
             <button type="button" id="oficina-dia" aria-pressed="false">Día</button>
             <button type="button" id="oficina-noche" aria-pressed="true">Noche <span aria-hidden="true">☾</span></button>
           </div>
           <div class="oficina-cuentas" aria-label="Estado de la simulación">
-            <span class="c-activos" id="oficina-activos">7 activos</span>
+            <span class="c-activos" id="oficina-activos">5 activos</span>
             <span class="c-descanso" id="oficina-descanso">0 descansando</span>
-            <span class="c-espera" id="oficina-espera">1 esperando</span>
+            <span class="c-espera" id="oficina-espera">0 esperando</span>
             <span class="c-error" id="oficina-errores">0 errores</span>
           </div>
         </div>
@@ -258,7 +308,7 @@
           </ol>
         </aside>
         <aside class="oficina-panel oficina-lista" aria-label="Asistentes">
-          <h3 id="oficina-lista-titulo">Oficina · 8 asistentes</h3>
+          <h3 id="oficina-lista-titulo">Oficina</h3>
           <ul id="oficina-bots"></ul>
         </aside>
         <div class="oficina-panel oficina-actividad">
@@ -277,8 +327,17 @@
       <div class="oficina-dialogo" id="oficina-dialogo" hidden role="dialog" aria-modal="true" aria-labelledby="oficina-dialogo-titulo">
         <div class="oficina-ficha" role="document">
           <p class="kicker">Simulación</p>
+          <p class="ficha-quien"><img id="oficina-avatar" class="avatar-bot" src="img/barbabot-cabeza.webp" width="48" height="52" alt=""></p>
           <h3 id="oficina-dialogo-titulo">Asistente</h3>
           <p id="oficina-dialogo-texto"></p>
+          <p id="oficina-ahora" class="nota"></p>
+          <p class="modo-canario" data-canario-badge hidden><span aria-hidden="true">🇮🇨</span> Modo canario activado</p>
+          <form id="oficina-prueba" class="chat-prueba">
+            <label class="sr-only" for="oficina-mensaje">Mensaje de prueba</label>
+            <input id="oficina-mensaje" type="text" maxlength="160" placeholder="Escríbele un mensaje de prueba" autocomplete="off">
+            <button type="submit">Enviar</button>
+          </form>
+          <p id="oficina-respuesta" class="nota"></p>
           <div class="acciones">
             <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">Quiero que me lo monten</a>
             <button type="button" class="btn btn-secundario" id="oficina-cerrar">Cerrar</button>
@@ -370,6 +429,62 @@
             <button type="button" class="btn btn-secundario" data-ir-sector="taller">Ver la conversación</button>
             <a href="chatbot-talleres-canarias/">Asistente para talleres</a>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="qr" aria-labelledby="qr-titulo">
+      <div class="envoltorio">
+        <p class="kicker">Sin servidor</p>
+        <h2 id="qr-titulo">Tu asistente en un QR</h2>
+        <p class="intro">El cartel de la mesa y la pegatina del escaparate abren el asistente al escanear. Si además traduces la carta, sale del mismo QR. Escribes el nombre de tu negocio y el código se hace aquí, en el navegador. Al abrirlo, la demo saluda con ese nombre.</p>
+        <div class="qr-maquetas">
+          <figure class="qr-cartel">
+            <figcaption>Cartel de mesa</figcaption>
+            <canvas id="qr-muestra-mesa" aria-label="QR de ejemplo del asistente"></canvas>
+            <p>Escanea y habla con el asistente. La carta, si la pides, sale de este mismo QR.</p>
+          </figure>
+          <figure class="qr-pegatina">
+            <figcaption>Pegatina de escaparate</figcaption>
+            <canvas id="qr-muestra-pega" aria-label="QR de ejemplo para el escaparate"></canvas>
+            <p>También de noche</p>
+          </figure>
+        </div>
+        <form id="qr-form" class="formulario">
+          <div class="campo">
+            <label for="qr-nombre">Nombre de tu negocio</label>
+            <input id="qr-nombre" name="negocio" type="text" maxlength="40" required placeholder="Por ejemplo, Peluquería Ana" autocomplete="organization">
+          </div>
+          <button class="btn btn-principal" type="submit">Crear mi QR</button>
+        </form>
+        <div id="qr-resultado" class="qr-resultado" hidden>
+          <canvas id="qr-lienzo" aria-label="QR con el nombre de tu negocio"></canvas>
+          <p id="qr-url" class="nota"></p>
+          <button type="button" class="btn btn-secundario" id="qr-bajar">Descargar PNG</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion carta-extra" id="carta" aria-labelledby="carta-titulo">
+      <div class="envoltorio">
+        <p class="kicker">Además del asistente</p>
+        <h2 id="carta-titulo">Tu web y tu carta en los 8 idiomas de quien llega a Canarias</h2>
+        <p class="intro">El asistente sigue siendo lo principal. Si quieres, también te traduzco la web y la carta del restaurante: español, inglés, alemán, francés, italiano, neerlandés, sueco y noruego. La carta traducida se abre desde el mismo QR de la mesa.</p>
+        <div class="plato" id="plato">
+          <p class="kicker">Ejemplo</p>
+          <p class="plato-nombre" id="plato-nombre" lang="es">Papas arrugadas con mojo</p>
+          <p class="plato-nota" id="plato-nota" lang="es">Papas cocidas con su piel, mojo rojo y mojo verde.</p>
+          <div class="plato-idiomas" role="group" aria-label="Idioma del ejemplo">
+            <button type="button" class="chip-btn" data-plato="es" lang="es" aria-pressed="true">ES</button>
+            <button type="button" class="chip-btn" data-plato="en" lang="en" aria-pressed="false">EN</button>
+            <button type="button" class="chip-btn" data-plato="de" lang="de" aria-pressed="false">DE</button>
+          </div>
+        </div>
+        <p class="precio">Pide presupuesto</p>
+        <p class="nota">No hay un precio cerrado: depende de cuántas páginas o platos sean. Pasa el ratón o toca el ejemplo para ver otro idioma. No es la carta de un local real.</p>
+        <div class="acciones">
+          <a class="btn btn-principal" data-whatsapp data-wa-texto="Hola Marcos, quiero traducir mi carta/web…" href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20quiero%20traducir%20mi%20carta%2Fweb%E2%80%A6">Pide presupuesto por WhatsApp</a>
+          <a class="btn btn-secundario" href="#qr">Ver el QR de la mesa</a>
         </div>
       </div>
     </section>
@@ -580,6 +695,10 @@
             <p>Te lo confirmo por WhatsApp. Depende de tu horario y de tus servicios, y no te doy un plazo igual para todos.</p>
           </details>
           <details>
+            <summary>¿Traduces la web y la carta?</summary>
+            <p>Sí, como extra, sin quitarle el sitio al asistente. La web y la carta van a los ocho idiomas de quien llega a Canarias, y la carta se abre desde el mismo QR de la mesa. El precio no es cerrado: <a data-whatsapp data-wa-texto="Hola Marcos, quiero traducir mi carta/web…" href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20quiero%20traducir%20mi%20carta%2Fweb%E2%80%A6">pídeme presupuesto por WhatsApp</a>.</p>
+          </details>
+          <details>
             <summary>¿Qué pasa con mis datos?</summary>
             <p>Los uso para contestarte, con tu consentimiento. Soy Marcos Rodríguez, el responsable. Puedes pedir acceso, rectificación, supresión y el resto de derechos en <a href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a>. El detalle está en la <a href="privacidad.html">política de privacidad</a>.</p>
           </details>
@@ -687,7 +806,9 @@
   </footer>
   <script src="js/config.js"></script>
   <script src="js/sitio.js"></script>
+  <script src="js/canario.js"></script>
   <script src="js/hero.js"></script>
+  <script src="js/qr.js" defer></script>
   <script src="js/oficina.js" defer></script>
   <script src="js/secciones.js" defer></script>
 </body>
