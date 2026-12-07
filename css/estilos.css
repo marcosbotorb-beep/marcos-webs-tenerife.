@@ -1407,6 +1407,14 @@ body.con-wa { padding-bottom: 5.2rem; }
 .capa-datos { margin: .15rem 0 .2rem; }
 
 .retrato, .memoria { display: grid; gap: 1.2rem; align-items: center; }
+.voz-cierre {
+  margin: 0.4rem 0 0;
+  font-family: var(--serif);
+  font-size: clamp(1.6rem, 4vw, 2.1rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
 .retrato img {
   width: min(100%, 16rem);
   height: auto;
