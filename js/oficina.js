@@ -734,7 +734,14 @@
       var datos = FICHAS[botAbierto.id];
       var enCanario = window.Canario && Canario.activo();
       var salida = document.getElementById("oficina-respuesta");
-      if (salida) salida.textContent = "Simulación. " + (enCanario ? datos.respuestaCn : datos.respuesta);
+      if (!salida) return;
+      if (/barraquito/i.test(escrito)) {
+        salida.textContent = enCanario
+          ? "Simulación. ¡Fuerte cosa! Un barraquito: leche condensada, licor, café y espumita. Es un guiño, no un pedido."
+          : "Simulación. ¡Fuerte cosa! Un barraquito: leche condensada, licor, café y espuma. Es un guiño, no un pedido.";
+        return;
+      }
+      salida.textContent = "Simulación. " + (enCanario ? datos.respuestaCn : datos.respuesta);
     });
   }
   window.addEventListener("canario", function () {

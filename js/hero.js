@@ -496,9 +496,14 @@
       if (window.Canario && Canario.detectar(texto)) Canario.activar();
       pintar(["cliente", texto]);
       var enCanario = idioma === "es" && window.Canario && Canario.activo();
-      var respuesta = enCanario
-        ? "Ahorita se lo dejo apuntado, mi niño. Díganme el día y el nombre y les guardo el hueco. Esto es una prueba."
-        : "Te lo dejo apuntado. Dime el día y el nombre y te guardo el hueco. Esto es una prueba.";
+      var barraquito = /barraquito/i.test(texto);
+      var respuesta = barraquito
+        ? (enCanario
+          ? "¡Fuerte cosa! Un barraquito: leche condensada, licor, café y espumita. Se lo dejo dicho, pero es un guiño, no un pedido."
+          : "¡Fuerte cosa! Un barraquito: leche condensada, licor, café y espuma. Es un guiño, no un pedido de verdad.")
+        : (enCanario
+          ? "Ahorita se lo dejo apuntado, mi niño. Díganme el día y el nombre y les guardo el hueco. Esto es una prueba."
+          : "Te lo dejo apuntado. Dime el día y el nombre y te guardo el hueco. Esto es una prueba.");
       pintar(["bot", respuesta]);
     });
   }

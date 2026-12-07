@@ -38,7 +38,7 @@
       var valor = String(bruto).trim() === "" ? null : num(bruto);
       if (!isFinite(m) || m < 0 || m > 10000 || !isFinite(min) || min < 0 || min > 240 || !isFinite(h) || h < 0 || h > 24) {
         error.hidden = false;
-        error.textContent = "Revisa los tres datos: mensajes al día, minutos por respuesta y horas sin atender (de 0 a 24).";
+        error.textContent = "Chacho, relléname esto: mensajes al día, minutos por respuesta y horas sin atender (de 0 a 24).";
         return;
       }
       if (valor !== null && (!isFinite(valor) || valor < 0)) {
@@ -88,7 +88,7 @@
       var destino = (window.SITIO && SITIO.EMAIL) || "marcos.botorb@gmail.com";
       msg.hidden = false;
       msg.className = "aviso-ok";
-      msg.textContent = "Enviando…";
+      msg.textContent = "Espera un fisco…";
       fetch("https://formsubmit.co/ajax/" + encodeURIComponent(destino), {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },

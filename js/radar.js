@@ -1018,7 +1018,7 @@
       if (!okDatos) {
         msg.hidden = false;
         msg.className = "aviso-error";
-        msg.textContent = "Hace falta nombre, negocio, correo, teléfono y la casilla de privacidad.";
+        msg.textContent = "Chacho, relléname esto: nombre, negocio, correo, teléfono y la casilla de privacidad.";
         return;
       }
       var trampa = document.getElementById("alta-web");
@@ -1035,7 +1035,7 @@
       var destino = (window.SITIO && window.SITIO.EMAIL) || "marcos.botorb@gmail.com";
       msg.hidden = false;
       msg.className = "aviso-ok";
-      msg.textContent = "Enviando…";
+      msg.textContent = "Espera un fisco…";
       fetch("https://formsubmit.co/ajax/" + encodeURIComponent(destino), {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },

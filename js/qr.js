@@ -93,7 +93,7 @@
       ultimo = urlNegocio(nombre);
       cargar().then(function () {
         dibujar(lienzo, ultimo);
-        if (nota) nota.textContent = "Este QR abre la demo de " + nombre + ". Simulación.";
+        if (nota) nota.textContent = "¡Fuerte cosa! Tu QR ya está. Abre la demo de " + nombre + ". Simulación.";
         if (caja) caja.hidden = false;
       }).catch(function () {
         if (nota) nota.textContent = "No pude crear el QR en este navegador.";

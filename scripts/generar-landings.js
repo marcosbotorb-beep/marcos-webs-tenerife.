@@ -156,7 +156,7 @@ function render(p) {
       <div class="envoltorio">
         ${p.cuerpo}
         <h2>Una noche, a las 23:47</h2>
-        <p>Simulación, no un cliente. Sirve para ver el tipo de mensaje que el asistente puede cerrar.</p>
+        <p>Ejemplo, chacho, no un cliente de verdad. Así se ve el mensaje que el asistente puede cerrar.</p>
         <div class="chat-lectura">${chat}</div>
         <h2>Qué puede hacer aquí</h2>
         <ul class="lista">${p.hace.map((x) => "<li>" + x + "</li>").join("")}</ul>
@@ -174,7 +174,7 @@ function render(p) {
     <section class="seccion seccion-oscura">
       <div class="envoltorio">
         <h2>Quiero que me lo monten</h2>
-        <p>WhatsApp, llamada o la demo. Te contesto yo, Marcos.</p>
+        <p>WhatsApp, llamada o la demo. Te contesto yo, Marcos. Si te encaja, lo hablamos.</p>
         <div class="acciones">
           <a class="btn btn-principal" data-whatsapp href="${WA}">WhatsApp</a>
           <a class="btn btn-secundario" data-telefono href="tel:+34642032375">+34 642 032 375</a>
@@ -197,6 +197,7 @@ function render(p) {
   </footer>
   <script src="../js/config.js"></script>
   <script src="../js/sitio.js"></script>
+  <script src="../js/tierra.js"></script>
 </body>
 </html>`;
 }
