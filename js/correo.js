@@ -16,6 +16,10 @@
   document.querySelectorAll("form[data-correo]").forEach(function (formulario) {
     formulario.addEventListener("submit", function (evento) {
       evento.preventDefault();
+      if (typeof formulario.checkValidity === "function" && !formulario.checkValidity()) {
+        formulario.reportValidity();
+        return;
+      }
       var asunto = formulario.getAttribute("data-asunto") || "Consulta desde la web";
       var cuerpo = "";
 

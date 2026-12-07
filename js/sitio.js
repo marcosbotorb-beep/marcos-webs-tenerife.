@@ -19,6 +19,20 @@
     });
   }
 
+  if (S.DIRECCION) {
+    document.querySelectorAll("[data-direccion]").forEach(function (nodo) {
+      nodo.textContent = S.DIRECCION;
+    });
+  }
+
+  document.querySelectorAll(".pie .envoltorio").forEach(function (pie) {
+    if (pie.querySelector(".nota-cookies")) return;
+    var nota = document.createElement("p");
+    nota.className = "nota-cookies";
+    nota.textContent = "Solo cookies técnicas. Esta web no usa analítica ni publicidad.";
+    pie.appendChild(nota);
+  });
+
   document.querySelectorAll("[data-whatsapp]").forEach(function (enlace) {
     if (!wa) {
       enlace.hidden = true;

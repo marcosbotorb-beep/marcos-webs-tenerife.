@@ -42,10 +42,12 @@
         "image": "https://marcosbotorb-beep.github.io/marcos-webs-tenerife./img/og.png",
         "telephone": "+34642032375",
         "email": "marcos.botorb@gmail.com",
+        "taxID": "78707729G",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Tenerife",
-          "addressRegion": "Canarias",
+          "postalCode": "38007",
+          "addressLocality": "Santa Cruz de Tenerife",
+          "addressRegion": "Islas Canarias",
           "addressCountry": "ES"
         },
         "areaServed": ["Tenerife","Gran Canaria","Lanzarote","Fuerteventura","La Palma","La Gomera","El Hierro","La Graciosa","Canarias"],
@@ -199,6 +201,70 @@
               <button type="button" id="chat-pausa">Pausar</button>
               <button type="button" id="chat-repite">Repetir</button>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="oficina" id="oficina" aria-labelledby="oficina-titulo">
+      <h2 class="sr-only" id="oficina-titulo">Oficina en directo</h2>
+      <div class="oficina-marco">
+        <div class="oficina-hud oficina-top">
+          <div class="oficina-marca">
+            <strong>Oficina BarbaBot</strong>
+            <span class="en-directo"><i aria-hidden="true"></i> En directo</span>
+            <span id="oficina-reloj" aria-hidden="true">0:00</span>
+            <button type="button" class="oficina-pausa" id="oficina-pausa" aria-pressed="false">Pausar</button>
+          </div>
+          <div class="oficina-modo" role="group" aria-label="Iluminación de la oficina">
+            <button type="button" id="oficina-dia" aria-pressed="false">Día</button>
+            <button type="button" id="oficina-noche" aria-pressed="true">Noche <span aria-hidden="true">☾</span></button>
+          </div>
+          <div class="oficina-cuentas" aria-label="Estado de la simulación">
+            <span class="c-activos" id="oficina-activos">7 activos</span>
+            <span class="c-descanso" id="oficina-descanso">0 descansando</span>
+            <span class="c-espera" id="oficina-espera">1 esperando</span>
+            <span class="c-error" id="oficina-errores">0 errores</span>
+          </div>
+        </div>
+        <div class="oficina-lienzo">
+          <canvas id="oficina-canvas" aria-hidden="true"></canvas>
+          <p class="oficina-sello">Simulación. No son clientes ni datos reales.</p>
+        </div>
+        <aside class="oficina-panel oficina-salas" aria-label="Salas">
+          <h3>Sala · Planta 4</h3>
+          <ol id="oficina-salas">
+            <li data-sala="mesas">Mesas</li>
+            <li data-sala="consulta">Rincón de consulta</li>
+            <li data-sala="barra">Barra de café</li>
+            <li data-sala="salon">Salón</li>
+          </ol>
+        </aside>
+        <aside class="oficina-panel oficina-lista" aria-label="Asistentes">
+          <h3 id="oficina-lista-titulo">Oficina · 8 asistentes</h3>
+          <ul id="oficina-bots"></ul>
+        </aside>
+        <div class="oficina-panel oficina-actividad">
+          <h3>Actividad</h3>
+          <ol id="oficina-log"></ol>
+        </div>
+        <div class="oficina-panel oficina-dormias">
+          <h3>Hoy, mientras dormías <span class="etiqueta">Ejemplo</span></h3>
+          <p class="oficina-gran" id="oficina-citas">0</p>
+          <p class="oficina-sub">citas cogidas en esta escena</p>
+          <div class="oficina-barra" aria-hidden="true"><span id="oficina-barra"></span></div>
+          <ul id="oficina-desglose"></ul>
+        </div>
+        <p class="sr-only" id="oficina-vivo" aria-live="polite"></p>
+      </div>
+      <div class="oficina-dialogo" id="oficina-dialogo" hidden role="dialog" aria-modal="true" aria-labelledby="oficina-dialogo-titulo">
+        <div class="oficina-ficha" role="document">
+          <p class="kicker">Simulación</p>
+          <h3 id="oficina-dialogo-titulo">Asistente</h3>
+          <p id="oficina-dialogo-texto"></p>
+          <div class="acciones">
+            <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">Quiero que me lo monten</a>
+            <button type="button" class="btn btn-secundario" id="oficina-cerrar">Cerrar</button>
           </div>
         </div>
       </div>
@@ -502,5 +568,6 @@
   <script src="js/config.js"></script>
   <script src="js/sitio.js"></script>
   <script src="js/hero.js"></script>
+  <script src="js/oficina.js" defer></script>
 </body>
 </html>

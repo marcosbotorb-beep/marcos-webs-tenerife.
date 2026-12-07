@@ -20,14 +20,13 @@ En `js/config.js`:
 | --- | --- | --- |
 | `WHATSAPP` | `34642032375` | Botón de WhatsApp y el flotante. Si lo dejas vacío, se ocultan. |
 | `TELEFONO_TEL` | `+34642032375` | Enlace de llamada. |
-| `GSC_VERIFICATION` | vacío | Código de Google Search Console. |
-| `NIF` | vacío | Si lo rellenas, sustituye el pendiente del aviso legal y de la privacidad. |
+| `GSC_VERIFICATION` | vacío | Código de Google Search Console. Sigue pendiente. |
+| `NIF` | `78707729G` | NIF de Marcos Rodríguez. Ya figura en el aviso legal y en la privacidad. |
+| `DIRECCION` | código postal y ciudad | Único sitio donde se cambia la dirección pública. Sin calle ni número. |
 
-En las páginas, además, siguen en claro estos pendientes (el config no los cubre):
+Sigue pendiente, si aplica:
 
-- **NIF o NIE**, en `aviso-legal.html` y `privacidad.html`, marcado como pendiente.
-- **Calle, número y código postal**, en el aviso legal.
-- **Registro, colegio o nombre comercial**, solo si aplica.
+- **Registro, colegio o nombre comercial**, en el aviso legal.
 
 El teléfono ya está puesto. No hace falta volver a escribirlo salvo que cambie: si cambia, actualiza `js/config.js` (el script reescribe los enlaces `data-whatsapp` y `data-telefono`).
 

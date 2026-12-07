@@ -8,8 +8,10 @@ window.SITIO = {
   EMAIL: "marcos.botorb@gmail.com",
   /* Pega aquí solo el código de Google Search Console, el valor de content. */
   GSC_VERIFICATION: "",
-  /* Tu NIF o NIE. Si lo rellenas, el aviso legal deja de mostrar el pendiente. */
-  NIF: "",
+  /* NIF del titular, Marcos Rodríguez. */
+  NIF: "78707729G",
+  /* Dirección pública. Sin calle ni número. Cámbiala solo aquí. */
+  DIRECCION: "38007 Santa Cruz de Tenerife, Islas Canarias",
   DEMO: "https://barbabot-tenerife.deed.page/",
   X: "https://x.com/ElBarbaBot",
   BASE: "https://marcosbotorb-beep.github.io/marcos-webs-tenerife."
