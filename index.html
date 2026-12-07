@@ -82,43 +82,33 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "¿Cuánto cuesta el asistente?",
-            "acceptedAnswer": {"@type": "Answer", "text": "300 € una vez, por dejarlo montado, y 30 € al mes por tenerlo funcionando. Sin permanencia. La web no va incluida: si la quieres, sale desde 349 €, y el mantenimiento de la web son 19 € al mes. Web y asistente juntos: consultar."}
-          },
-          {
-            "@type": "Question",
-            "name": "¿Funciona con mi WhatsApp?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Sí. Se monta en tu WhatsApp, en tu web, o en los dos. En la demo lo ves antes de decidir."}
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cuánto tarda el montaje?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Depende de tu horario, de tus servicios y de los idiomas. En la demo te digo el plazo antes de que pagues nada. No hay un número único para todos los negocios."}
+            "name": "¿Cuánto cuesta?",
+            "acceptedAnswer": {"@type": "Answer", "text": "300 € de montaje y 30 € al mes, sin permanencia. Si también quieres web, desde 349 €, y el mantenimiento 19 € al mes. Web y asistente juntos te los confirmo antes de empezar."}
           },
           {
             "@type": "Question",
             "name": "¿Hay permanencia?",
-            "acceptedAnswer": {"@type": "Answer", "text": "No. El montaje se paga una vez y la cuota es mensual. Lo dejas cuando quieras."}
+            "acceptedAnswer": {"@type": "Answer", "text": "No. El montaje se paga una vez y la cuota es de 30 € al mes. Lo dejas cuando quieras."}
           },
           {
             "@type": "Question",
             "name": "¿En qué idiomas contesta?",
-            "acceptedAnswer": {"@type": "Answer", "text": "En los que hablen tus clientes. En esta página puedes ver una conversación en español, inglés y alemán. Si necesitas otro, lo vemos."}
+            "acceptedAnswer": {"@type": "Answer", "text": "En los que hablen tus clientes. En esta página puedes ver español, inglés y alemán. Si necesitas otro, lo vemos."}
           },
           {
             "@type": "Question",
-            "name": "¿Qué pasa si no sabe la respuesta?",
-            "acceptedAnswer": {"@type": "Answer", "text": "No se la inventa. Toma el recado, deja los datos de la reserva si los tiene, y te avisa. En una clínica, una farmacia o un despacho no da consejos médicos ni jurídicos."}
+            "name": "¿Qué pasa si falla o no sabe la respuesta?",
+            "acceptedAnswer": {"@type": "Answer", "text": "No se inventa la respuesta. Deja el recado y te aviso. En una clínica, una farmacia o un despacho no da consejos médicos ni jurídicos."}
           },
           {
             "@type": "Question",
-            "name": "¿Tengo que encargarte también la web?",
-            "acceptedAnswer": {"@type": "Answer", "text": "No. El asistente es el servicio principal y puede ir solo, con el WhatsApp que ya tienes. La web y su mantenimiento existen si los necesitas, con su precio aparte."}
+            "name": "¿Cuánto tarda el montaje?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Te lo confirmo por WhatsApp. Depende de tu horario y de tus servicios, y no te doy un plazo igual para todos."}
           },
           {
             "@type": "Question",
-            "name": "¿Puedo verlo antes de pagar?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Sí. En esta página hay una simulación, y además una demo con tu negocio, gratis y sin compromiso."}
+            "name": "¿Qué pasa con mis datos?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Los uso para contestarte, con tu consentimiento. Soy Marcos Rodríguez, el responsable. Puedes pedir acceso, rectificación, supresión y el resto de derechos en marcos.botorb@gmail.com. El detalle está en la política de privacidad."}
           }
         ]
       }
@@ -139,6 +129,10 @@
       </label>
       <nav class="nav" aria-label="Principal">
         <a href="index.html" class="es-actual" aria-current="page">Inicio</a>
+        <a href="#detras">Quién soy</a>
+        <a href="#horas">Horas</a>
+        <a href="#memoria">Memoria</a>
+        <a href="#faq-titulo">Preguntas</a>
         <a href="servicios.html">Asistente</a>
         <a href="radar/">Radar</a>
         <a href="demo.html">Demo</a>
@@ -431,41 +425,137 @@
       </div>
     </section>
 
-    <section class="seccion banda" aria-labelledby="faq-titulo">
+    <section class="seccion banda" id="detras" aria-labelledby="detras-titulo">
+      <div class="envoltorio retrato">
+        <picture>
+          <source srcset="img/marcos-vigilante-lado.webp" type="image/webp">
+          <img src="img/marcos-vigilante-lado.jpg" alt="Marcos Rodríguez" width="640" height="1138" loading="lazy" decoding="async">
+        </picture>
+        <div>
+          <p class="kicker">Quién está detrás</p>
+          <h2 id="detras-titulo">Soy Marcos, de Tenerife.</h2>
+          <p class="intro">Trabajo como vigilante de seguridad. A la vez monto asistentes con IA que atienden a tus clientes, cogen citas y reservas, para negocios de Canarias.</p>
+          <p class="intro">Te contesto yo. Si quieres verlo con tu negocio, escríbeme.</p>
+          <div class="acciones">
+            <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a>
+            <a class="btn btn-secundario" href="demo.html">Pedir la demo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="horas" aria-labelledby="horas-titulo">
       <div class="envoltorio">
-        <h2 id="faq-titulo">Preguntas de quien tiene un negocio</h2>
+        <p class="kicker">Estimación</p>
+        <h2 id="horas-titulo">Horas que se te van</h2>
+        <p class="intro">Tres datos tuyos. Te devuelvo horas al mes y, si me dices lo que te deja un cliente, euros al mes. Es una estimación con la fórmula a la vista, no un dato de tu sector. Al lado, los 30 € al mes del asistente.</p>
+        <form id="horas-form" class="formulario" novalidate>
+          <div id="horas-error" class="aviso-error" role="alert" hidden></div>
+          <div class="campo">
+            <label for="horas-mensajes">Mensajes o llamadas al día</label>
+            <input id="horas-mensajes" name="mensajes" type="number" min="0" max="10000" inputmode="decimal" required>
+          </div>
+          <div class="campo">
+            <label for="horas-minutos">Minutos que te lleva cada respuesta</label>
+            <input id="horas-minutos" name="minutos" type="number" min="0" max="240" inputmode="decimal" required>
+          </div>
+          <div class="campo">
+            <label for="horas-fuera">Horas al día fuera de horario, sin atender</label>
+            <input id="horas-fuera" name="fuera" type="number" min="0" max="24" step="0.5" inputmode="decimal" required>
+          </div>
+          <div class="campo">
+            <label for="horas-valor">Lo que te deja un cliente, en euros <span class="opcional">(lo pones tú; si lo dejas vacío, solo ves horas)</span></label>
+            <input id="horas-valor" name="valor" type="text" inputmode="decimal" autocomplete="off">
+          </div>
+          <button class="btn btn-principal" type="submit">Calcular la estimación</button>
+        </form>
+        <div id="horas-resultado" class="horas-resultado" hidden tabindex="-1">
+          <p class="kicker">Estimación</p>
+          <p class="horas-cifra" id="horas-cifra"></p>
+          <p id="horas-euros"></p>
+          <p class="nota">El asistente son <strong>30 € al mes</strong>, sin permanencia. Esta cuenta no dice que vayas a ganar eso: compara tus horas con esa cuota.</p>
+          <ol id="horas-formula" class="formula lista"></ol>
+          <div class="acciones">
+            <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a>
+            <a class="btn btn-secundario" href="https://barbabot-tenerife.deed.page/" target="_blank" rel="noopener noreferrer">Ver la demo</a>
+          </div>
+          <form id="horas-alta" class="formulario" novalidate>
+            <p>Si quieres que te escriba esta estimación, déjame el correo. Es opcional.</p>
+            <div class="campo">
+              <label for="horas-email">Correo</label>
+              <input id="horas-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <label class="check">
+              <input id="horas-privacidad" name="privacidad" type="checkbox" value="si" required>
+              <span>He leído y acepto la <a href="privacidad.html">política de privacidad</a></span>
+            </label>
+            <p class="capa-datos">Responsable: Marcos Rodríguez. Finalidad: enviarte esta estimación. Base legal: tu consentimiento. Derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad, en marcos.botorb@gmail.com.</p>
+            <button class="btn btn-secundario" type="submit">Enviarme la estimación</button>
+            <p id="horas-alta-msg" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion banda" id="memoria" aria-labelledby="memoria-titulo">
+      <div class="envoltorio memoria">
+        <div>
+          <p class="kicker">Ejemplo</p>
+          <h2 id="memoria-titulo">Tu asistente tiene memoria</h2>
+          <p class="intro">Se acuerda del nombre, de lo último que pidió y de cómo lo prefiere. Esto de abajo es una escena. Lucía no es una clienta real.</p>
+          <div class="acciones">
+            <button type="button" class="btn btn-secundario" id="memoria-pausa" aria-pressed="false">Pausar</button>
+            <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">Quiero que me lo monten</a>
+          </div>
+        </div>
+        <div class="telefono" id="memoria-tel">
+          <div class="telefono-pantalla">
+            <div class="telefono-barra">
+              <span class="telefono-hora">10:12</span>
+              <span class="pastilla-cerrado">Ejemplo</span>
+            </div>
+            <div class="telefono-cab">
+              <strong>Asistente</strong>
+              <span>Se acuerda de Lucía · escena</span>
+            </div>
+            <div class="telefono-log" id="memoria-log" aria-live="polite">
+              <p class="burbuja cliente">Hola, soy Lucía.<small>Cliente · ejemplo</small></p>
+              <p class="burbuja bot">Hola, Lucía. La última vez fue corte y tinte castaño, y prefieres el sábado por la mañana. ¿Te dejo el sábado a las 10:00?<small>Asistente · ejemplo</small></p>
+              <p class="burbuja cliente">Sí, igual que siempre.<small>Cliente · ejemplo</small></p>
+              <p class="burbuja bot">Apuntado: Lucía, sábado 10:00, corte y tinte castaño. Esto es un ejemplo, no una clienta real.<small>Asistente · ejemplo</small></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="faq-titulo">
+      <div class="envoltorio">
+        <h2 id="faq-titulo">Preguntas frecuentes</h2>
         <div class="faq">
           <details>
-            <summary>¿Cuánto cuesta el asistente?</summary>
-            <p>300 € una vez, por dejarlo montado, y 30 € al mes por tenerlo funcionando. Sin permanencia. La web no va incluida: si la quieres, sale desde 349 €, y el mantenimiento de la web son 19 € al mes. Web y asistente juntos: consultar.</p>
-          </details>
-          <details>
-            <summary>¿Funciona con mi WhatsApp?</summary>
-            <p>Sí. Se monta en tu WhatsApp, en tu web, o en los dos. En la demo lo ves antes de decidir.</p>
-          </details>
-          <details>
-            <summary>¿Cuánto tarda el montaje?</summary>
-            <p>Depende de tu horario, de tus servicios y de los idiomas. En la demo te digo el plazo antes de que pagues nada. No hay un número único para todos los negocios.</p>
+            <summary>¿Cuánto cuesta?</summary>
+            <p>300 € de montaje y 30 € al mes, sin permanencia. Si también quieres web, desde 349 €, y el mantenimiento 19 € al mes. Web y asistente juntos te los confirmo antes de empezar.</p>
           </details>
           <details>
             <summary>¿Hay permanencia?</summary>
-            <p>No. El montaje se paga una vez y la cuota es mensual. Lo dejas cuando quieras.</p>
+            <p>No. El montaje se paga una vez y la cuota es de 30 € al mes. Lo dejas cuando quieras.</p>
           </details>
           <details>
             <summary>¿En qué idiomas contesta?</summary>
-            <p>En los que hablen tus clientes. En esta página puedes ver una conversación en español, inglés y alemán. Si necesitas otro, lo vemos.</p>
+            <p>En los que hablen tus clientes. En esta página puedes ver español, inglés y alemán. Si necesitas otro, lo vemos.</p>
           </details>
           <details>
-            <summary>¿Qué pasa si no sabe la respuesta?</summary>
-            <p>No se la inventa. Toma el recado, deja los datos de la reserva si los tiene, y te avisa. En una clínica, una farmacia o un despacho no da consejos médicos ni jurídicos.</p>
+            <summary>¿Qué pasa si falla o no sabe la respuesta?</summary>
+            <p>No se inventa la respuesta. Deja el recado y te aviso. En una clínica, una farmacia o un despacho no da consejos médicos ni jurídicos.</p>
           </details>
           <details>
-            <summary>¿Tengo que encargarte también la web?</summary>
-            <p>No. El asistente es el servicio principal y puede ir solo, con el WhatsApp que ya tienes. La web y su mantenimiento existen si los necesitas, con su precio aparte.</p>
+            <summary>¿Cuánto tarda el montaje?</summary>
+            <p>Te lo confirmo por WhatsApp. Depende de tu horario y de tus servicios, y no te doy un plazo igual para todos.</p>
           </details>
           <details>
-            <summary>¿Puedo verlo antes de pagar?</summary>
-            <p>Sí. En esta página hay una simulación, y además una demo con tu negocio, gratis y sin compromiso.</p>
+            <summary>¿Qué pasa con mis datos?</summary>
+            <p>Los uso para contestarte, con tu consentimiento. Soy Marcos Rodríguez, el responsable. Puedes pedir acceso, rectificación, supresión y el resto de derechos en <a href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a>. El detalle está en la <a href="privacidad.html">política de privacidad</a>.</p>
           </details>
         </div>
       </div>
@@ -555,6 +645,10 @@
       <p><a data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a> · <a href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a> · <a href="https://x.com/ElBarbaBot">@ElBarbaBot</a></p>
       <ul class="pie-nav">
         <li><a href="index.html">Inicio</a></li>
+        <li><a href="#detras">Quién soy</a></li>
+        <li><a href="#horas">Horas</a></li>
+        <li><a href="#memoria">Memoria</a></li>
+        <li><a href="#faq-titulo">Preguntas</a></li>
         <li><a href="servicios.html">Asistente</a></li>
         <li><a href="radar/">Radar</a></li>
         <li><a href="demo.html">Demo</a></li>
@@ -569,5 +663,6 @@
   <script src="js/sitio.js"></script>
   <script src="js/hero.js"></script>
   <script src="js/oficina.js" defer></script>
+  <script src="js/secciones.js" defer></script>
 </body>
 </html>
