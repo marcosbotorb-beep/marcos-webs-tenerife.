@@ -959,8 +959,8 @@ input, select { accent-color: var(--ocean); }
 .codigos-idioma li:nth-child(7) { animation-delay: 4.8s; }
 .codigos-idioma li:nth-child(8) { animation-delay: 5.6s; }
 @keyframes idioma-pulso {
-  0%, 70%, 100% { background: transparent; color: #fbf7f0; }
-  12%, 28% { background: #ffb088; color: #16120f; }
+  0%, 70%, 100% { border-color: rgba(251, 247, 240, .35); box-shadow: none; }
+  12%, 28% { border-color: #ffb088; box-shadow: inset 0 0 0 2px #ffb088; }
 }
 
 .telefono-sectores { padding-top: .35rem; }
