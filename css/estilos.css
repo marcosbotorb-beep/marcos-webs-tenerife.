@@ -1,24 +1,33 @@
 /* Marcos Rodríguez — web escaparate. Sin dependencias externas. */
 
 @font-face {
+  font-family: "Texto Fallback";
+  src: local("Arial");
+  size-adjust: 100%;
+  ascent-override: 97%;
+  descent-override: 25%;
+  line-gap-override: 0%;
+}
+
+@font-face {
   font-family: "Instrument Sans";
-  src: url("../fuentes/InstrumentSans-Variable.ttf") format("truetype");
-  font-weight: 100 900;
+  src: url("../fuentes/InstrumentSans-400.woff2") format("woff2");
+  font-weight: 100 500;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Instrument Sans";
-  src: url("../fuentes/InstrumentSans-Italic-Variable.ttf") format("truetype");
-  font-weight: 100 900;
-  font-style: italic;
+  src: url("../fuentes/InstrumentSans-600.woff2") format("woff2");
+  font-weight: 501 900;
+  font-style: normal;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Instrument Serif";
-  src: url("../fuentes/InstrumentSerif-Regular.ttf") format("truetype");
+  src: url("../fuentes/InstrumentSerif-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -53,9 +62,9 @@
   --radio: 18px;
   --max: 74rem;
   --texto: 40rem;
-  --sans: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --sans: "Instrument Sans", "Texto Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
-  --rotulo: "Rotulo", "Arial Black", "Arial Narrow", Impact, sans-serif;
+  --rotulo: "Rotulo", "Rotulo Fallback", "Arial Black", "Arial Narrow", Impact, sans-serif;
   --atlantico: #0768A9;
   --laurisilva: #1f6b45;
   --picon: #1c1917;
@@ -1629,7 +1638,9 @@ body.con-wa { padding-bottom: 5.2rem; }
 .oficina-bots button:hover, .oficina-bots button:focus-visible { background: rgba(255,255,255,.06); }
 .oficina-bots .sq { width: .7rem; height: .7rem; border-radius: 2px; }
 .oficina-bots b { font-size: .82rem; }
-.oficina-bots small { grid-column: 2 / -1; color: #b7bac7; font-size: .75rem; }
+.oficina-bots small { grid-column: 2 / -1; color: #b7bac7; font-size: .75rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.avatar-forma { width: 48px; height: 48px; display: inline-block; flex: none; }
+.avatar-forma svg { width: 100%; height: 100%; display: block; }
 .pill {
   font-size: .65rem; font-weight: 700; letter-spacing: .03em;
   background: #2a2c38; color: #d5d7e0; border-radius: 999px; padding: .1rem .4rem;
@@ -1860,18 +1871,29 @@ body.con-wa { padding-bottom: 5.2rem; }
 .interruptor-canario-mini[aria-pressed="true"] .interruptor-bola,
 .interruptor-canario-mini[aria-checked="true"] .interruptor-bola { transform: translateX(1.6rem); }
 
-.banda-canario { background: var(--paper); padding: 1rem 0 .2rem; }
+.banda-canario { background: var(--paper); padding: 1rem 0 2.4rem; }
 .banda-canario-inner {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   align-items: center;
-  gap: 1rem 1.4rem;
+  gap: .85rem;
 }
-.sello-grupo { display: flex; align-items: center; gap: .7rem; flex-wrap: nowrap; max-width: 100%; }
-.sello-grupo .traje-canario { width: 7.4rem; height: 5.6rem; flex: none; }
-.bandera-ola { width: 4.2rem; height: auto; display: block; }
+.interruptor-canario { width: min(100%, 34rem); }
+.sello-grupo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  width: 100%;
+  flex-wrap: nowrap;
+}
+.sello-pilar { position: relative; flex: none; }
+.sello-grupo .bandera-ola,
+.sello-grupo .traje-canario { height: 6.5rem; width: auto; flex: none; display: block; }
+.sello-grupo .sello-tf { width: 6.5rem; height: 6.5rem; }
+.bandera-ola { height: auto; display: block; }
 @media (prefers-reduced-motion: no-preference) {
-  .bandera-paño { transform-origin: 0 50%; transform-box: fill-box; animation: ondear 2.8s ease-in-out infinite; }
+  .bandera-ola { transform-origin: center center; transform-box: fill-box; animation: ondear 2.8s ease-in-out infinite; }
 }
 @keyframes ondear {
   0%, 100% { transform: skewY(0deg); }
@@ -1894,13 +1916,27 @@ body.con-wa { padding-bottom: 5.2rem; }
   line-height: 1.2;
   padding: .7rem;
 }
-.sello-hecho, .sello-islas { display: block; }
-.sello-islas {
+.sello-hecho, .sello-pie .sello-islas { display: block; }
+.sello-pie .sello-islas {
   margin-top: .12rem;
   font-size: .78em;
   letter-spacing: .03em;
   line-height: 1.15;
   color: #0768A9;
+}
+.sello-pilar .sello-islas {
+  position: absolute;
+  top: calc(100% + .28rem);
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  white-space: nowrap;
+  font-weight: 750;
+  font-size: .84rem;
+  letter-spacing: .04em;
+  line-height: 1.2;
+  color: #0768A9;
+  text-align: center;
 }
 .bandera-mini {
   width: 1.05rem;
@@ -2154,6 +2190,7 @@ main > section:not(.hero):nth-child(3n)::before {
 @media (prefers-reduced-motion: no-preference) {
   .baila { transform-origin: center bottom; animation: isa-balanceo 2.8s ease-in-out infinite; }
   .baila-el { transform-box: fill-box; transform-origin: center bottom; animation: isa-el 2.8s ease-in-out infinite; }
+  .baila-ella { transform-box: fill-box; transform-origin: center bottom; animation: isa-ella 2.8s ease-in-out infinite; }
   .falda { transform-origin: center top; animation: isa-falda 2.8s ease-in-out infinite; }
 }
 @keyframes isa-balanceo {
@@ -2165,14 +2202,19 @@ main > section:not(.hero):nth-child(3n)::before {
   50% { transform: translateY(-2px); }
 }
 @keyframes isa-falda {
-  0%, 100% { transform: rotate(-8deg) scaleX(1); }
-  50% { transform: rotate(9deg) scaleX(1.12); }
+  0%, 100% { transform: rotate(-7deg) scaleX(1); }
+  50% { transform: rotate(8deg) scaleX(1.08); }
+}
+@keyframes isa-ella {
+  0%, 100% { transform: rotate(2deg); }
+  50% { transform: rotate(-2.5deg); }
 }
 @media (max-width: 420px) {
-  .sello-grupo { gap: .4rem; }
-  .sello-grupo .bandera-ola { width: 2.4rem; }
-  .sello-grupo .sello-tf { width: 6.1rem; height: 6.1rem; font-size: .58rem; box-shadow: 0 0 0 4px #FFCC00; }
-  .sello-grupo .traje-canario { width: 5.4rem; height: 4.1rem; }
+  .sello-grupo { gap: .28rem; }
+  .sello-grupo .bandera-ola,
+  .sello-grupo .traje-canario { height: 5.35rem; }
+  .sello-grupo .sello-tf { width: 5.35rem; height: 5.35rem; font-size: .54rem; padding: .4rem; box-shadow: 0 0 0 4px #FFCC00; }
+  .sello-pilar .sello-islas { font-size: .72rem; }
 }
 .via-lactea { opacity: 0; }
 .paisaje[data-cielo="noche"] .via-lactea,

@@ -28,8 +28,25 @@
   <meta name="twitter:image" content="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./img/og.png">
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="preload" href="fuentes/PaytoneOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="preload" href="fuentes/PaytoneOne-Regular.woff2" as="font" type="font/woff2" crossorigin fetchpriority="high">
+  <link rel="preload" href="fuentes/InstrumentSans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face{font-family:Rotulo;src:url("fuentes/PaytoneOne-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+    @font-face{font-family:"Rotulo Fallback";src:local("Arial");size-adjust:96%;ascent-override:111%;descent-override:28%;line-gap-override:0%}
+    @font-face{font-family:"Texto Fallback";src:local("Arial");size-adjust:100%;ascent-override:97%;descent-override:25%;line-gap-override:0%}
+    @font-face{font-family:"Instrument Sans";src:url("fuentes/InstrumentSans-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+    body{margin:0;background:#070b16;color:#fbf7f0;font-family:"Instrument Sans","Texto Fallback",Arial,sans-serif}
+    body::before{content:"";display:block;height:6px;background:linear-gradient(90deg,#fff 0 33.33%,#0768A9 33.33% 66.66%,#FFCC00 66.66%)}
+    .cabecera{min-height:4.1rem}
+    .envoltorio,.cabecera-interna{width:min(100% - 2rem,74rem);margin-inline:auto}
+    .hero-venta{padding:1.2rem 0 1rem}
+    .hero-texto{background:rgba(12,10,8,.86);border-radius:20px;padding:1rem}
+    .hero-venta h1{margin:0;max-width:16ch;font-family:Rotulo,"Rotulo Fallback",sans-serif;font-weight:400;font-size:clamp(1.9rem,5.4vw,3.2rem);line-height:1.12;letter-spacing:-.01em;color:#fbf7f0}
+    .entradilla{margin:1.1rem 0 0;max-width:38rem;font-size:1.12rem;line-height:1.55;color:#e6dcd0}
+  </style>
+  <link rel="preload" href="css/estilos.css?v=4" as="style">
+  <link rel="stylesheet" href="css/estilos.css?v=4" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/estilos.css?v=4"></noscript>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -385,45 +402,116 @@
           <span class="interruptor-pista" aria-hidden="true"><span class="interruptor-bola"></span></span>
         </button>
         <div class="sello-grupo">
-          <svg class="bandera-ola" viewBox="0 0 54 36" aria-hidden="true">
-            <g class="bandera-paño">
-              <rect width="18" height="36" fill="#fff"/>
-              <rect x="18" width="18" height="36" fill="#0768A9"/>
-              <rect x="36" width="18" height="36" fill="#FFCC00"/>
-              <rect width="54" height="36" fill="none" stroke="#16120f" stroke-width="1.2"/>
-            </g>
-          </svg>
-          <p class="sello-tf" lang="es"><span class="sello-hecho">Hecho en Tenerife, de noche y con cariño</span><span class="sello-islas">Islas Canarias</span></p>
-          <svg class="traje-canario" viewBox="0 0 160 120" role="img" aria-label="Pareja con el traje típico canario, bailando una isa">
-            <ellipse cx="80" cy="112" rx="46" ry="4" fill="#16120f" opacity=".12"/>
-            <g class="baila">
-              <g class="baila-el">
-                <circle cx="48" cy="28" r="8" fill="#e4c4a4"/>
-                <path d="M41 26 Q48 20 55 26" fill="#1c140f"/>
-                <path d="M40 38 H56 L55 52 H41 Z" fill="#fbf7f0"/>
-                <path d="M38 40 H58 L60 58 H36 Z" fill="#1c140f"/>
-                <path d="M40 56 H56 L54 86 H42 Z" fill="#f4efe6"/>
-                <path d="M40 62 H56" stroke="#9a3412" stroke-width="3.5"/>
-                <path d="M44 40 L36 28" stroke="#e4c4a4" stroke-width="2.4" stroke-linecap="round"/>
-                <path d="M56 42 L72 34" stroke="#e4c4a4" stroke-width="2.4" stroke-linecap="round"/>
-                <path d="M44 86 L40 100 M52 86 L58 100" stroke="#1c140f" stroke-width="2" stroke-linecap="round"/>
-              </g>
-              <g class="baila-ella">
-                <circle cx="108" cy="26" r="8" fill="#e4c4a4"/>
-                <path d="M98 18 H118 L115 13 H101 Z" fill="#c4a15a"/>
-                <path d="M100 36 H116 L118 50 H98 Z" fill="#6b3e2e"/>
-                <path d="M98 48 H118 L116 58 H100 Z" fill="#fbf7f0"/>
-                <g class="falda">
-                  <path d="M92 56 H124 L118 102 H98 Z" fill="#1f6b45"/>
-                  <path d="M94 68 H122" stroke="#FFCC00" stroke-width="2.6"/>
-                  <path d="M93 80 H123" stroke="#9a3412" stroke-width="2.6"/>
-                  <path d="M96 92 H120" stroke="#fbf7f0" stroke-width="2.6"/>
-                </g>
-                <path d="M104 38 L88 26" stroke="#e4c4a4" stroke-width="2.4" stroke-linecap="round"/>
-                <path d="M112 40 L124 30" stroke="#e4c4a4" stroke-width="2.4" stroke-linecap="round"/>
-              </g>
-            </g>
-          </svg>
+          <img class="bandera-ola" src="img/bandera-canarias.svg?v=4" width="72" height="53" alt="">
+          <div class="sello-pilar">
+            <p class="sello-tf" lang="es"><span class="sello-hecho">Hecho en Tenerife, de noche y con cariño</span></p>
+            <p class="sello-islas">Islas Canarias</p>
+          </div>
+          <svg xmlns="http://www.w3.org/2000/svg" class="traje-canario" viewBox="4 14 192 222" role="img" aria-label="Pareja con el traje típico canario, bailando una isa">
+  <defs>
+    <linearGradient id="isa-piel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0b08a"/>
+      <stop offset="1" stop-color="#c68658"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="100" cy="238" rx="72" ry="6" fill="#16120f" opacity=".16"/>
+  <g class="baila">
+    <g class="baila-el">
+      <path d="M28 168c2 10 8 16 16 16h8c-2-8-6-16-10-22l-8 2c-3 1-5 3-6 4z" fill="#6b3e2e"/>
+      <path d="M58 168c2 10 8 16 14 16h6c-1-8-4-16-8-22l-8 2c-2 1-4 2-4 4z" fill="#6b3e2e"/>
+      <path d="M30 128c-2 14-1 28 4 40h14c2-16 0-30-4-40H30z" fill="#f7f3ea" stroke="#16120f" stroke-width="1"/>
+      <path d="M54 128c0 14 2 28 6 40h12c0-16-2-30-4-40H54z" fill="#f4efe6" stroke="#16120f" stroke-width="1"/>
+      <path d="M32 140h10M34 150h10M36 160h8M56 140h10M58 150h8M60 160h8" stroke="#e7e0d4" stroke-width="1.2"/>
+      <path d="M26 96h22c2 12 1 24 0 32H28c-2-10-3-22-2-32z" fill="#16120f"/>
+      <path d="M52 96h22c1 12 0 24-2 32H52c-1-10-1-22 0-32z" fill="#1c140f"/>
+      <path d="M24 124h26M50 124h26" stroke="#c2410c" stroke-width="2"/>
+      <path d="M30 128c2 6 1 10-2 14M36 128c1 7 0 12-2 16M56 128c2 6 1 10-1 14M62 128c1 7 0 12-2 16" stroke="#9a3412" stroke-width="1.4" fill="none"/>
+      <path d="M46 128h8v10h-8z" fill="#fbf7f0"/>
+      <path d="M22 58h56l4 40H18z" fill="#fffdf8" stroke="#16120f" stroke-width="1"/>
+      <path d="M20 56h24l-2 42H16z" fill="#16120f" stroke="#c2410c" stroke-width="1.6"/>
+      <path d="M54 56h26l6 42H52z" fill="#1a120e" stroke="#c2410c" stroke-width="1.6"/>
+      <circle cx="36" cy="74" r="1.7" fill="#e6c36a"/>
+      <circle cx="36" cy="84" r="1.7" fill="#e6c36a"/>
+      <circle cx="64" cy="74" r="1.7" fill="#e6c36a"/>
+      <circle cx="64" cy="84" r="1.7" fill="#e6c36a"/>
+      <path d="M28 70c-2 8-1 14 2 18M30 78l-6-2M30 84l-6 1" stroke="#d4a017" stroke-width="1.1" fill="none"/>
+      <circle cx="26" cy="66" r="3.2" fill="#c2410c"/>
+      <circle cx="26" cy="66" r="1.3" fill="#ffb088"/>
+      <path d="M66 70c2 8 1 14-2 18M68 78l6-2M68 84l6 1" stroke="#d4a017" stroke-width="1.1" fill="none"/>
+      <circle cx="72" cy="66" r="3.2" fill="#c2410c"/>
+      <circle cx="72" cy="66" r="1.3" fill="#ffb088"/>
+      <path d="M18 70c-10 2-18 14-20 28" fill="none" stroke="#c68658" stroke-width="6" stroke-linecap="round"/>
+      <path d="M8 96c-6 2-10 8-8 12 2 2 6 0 8-4 1-3 2-6 0-8z" fill="#16120f"/>
+      <ellipse cx="4" cy="102" rx="9" ry="3.2" fill="#16120f"/>
+      <path d="M78 64c10-8 22-14 32-16" fill="none" stroke="#c68658" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="50" cy="40" r="16" fill="url(#isa-piel)" stroke="#16120f" stroke-width="1"/>
+      <ellipse cx="44" cy="32" rx="7" ry="4" fill="#f0c8a4" opacity=".85"/>
+      <path d="M36 46c2 10 6 18 14 20 8-2 12-10 14-20-4 6-10 8-14 8s-10-2-14-8z" fill="#1a120e"/>
+      <path d="M40 44c2 4 4 6 10 6s8-2 10-6c-2 2-6 3-10 3s-8-1-10-3z" fill="#3a3a3a"/>
+      <path d="M44 48c2 3 10 3 12 0" fill="none" stroke="#f4efe6" stroke-width="1.3" stroke-linecap="round"/>
+      <ellipse cx="44" cy="40" rx="2.2" ry="2.5" fill="#fff"/>
+      <ellipse cx="57" cy="40" rx="2.2" ry="2.5" fill="#fff"/>
+      <circle cx="44.6" cy="40.6" r="1.15" fill="#1c140f"/>
+      <circle cx="57.6" cy="40.6" r="1.15" fill="#1c140f"/>
+      <path d="M40 36q4-3 8 0M54 36q4-3 8 0" fill="none" stroke="#1c140f" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
+    <g class="baila-ella">
+      <path d="M118 78c-12 4-22 2-30-8" fill="none" stroke="#e0b08a" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="M162 80c12-2 22 6 26 16" fill="none" stroke="#e0b08a" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="M122 62c-2 8 0 16 4 20h28c4-4 6-12 4-20l-6 4h-24z" fill="#fffdf8" stroke="#16120f" stroke-width="1"/>
+      <path d="M118 70h8M154 70h8" stroke="#fff" stroke-width="2" stroke-dasharray="1.2 1.2"/>
+      <path d="M124 58h36l6 28H118z" fill="#1a120e" stroke="#c2410c" stroke-width="1.7"/>
+      <path d="M136 66l6 4 6-4M136 74l6 4 6-4M136 82l6 4 6-4" fill="none" stroke="#c2410c" stroke-width="1.3"/>
+      <path d="M128 64c1 6 0 10-2 14M130 70l-5 1" stroke="#d4a017" stroke-width="1" fill="none"/>
+      <circle cx="126" cy="62" r="2.8" fill="#c2410c"/>
+      <path d="M156 64c-1 6 0 10 2 14M154 70l5 1" stroke="#d4a017" stroke-width="1" fill="none"/>
+      <circle cx="158" cy="62" r="2.8" fill="#c2410c"/>
+      <g class="falda">
+        <clipPath id="isa-falda">
+          <path d="M108 96h72l14 112H94z"/>
+        </clipPath>
+        <g clip-path="url(#isa-falda)">
+          <rect x="90" y="96" width="8" height="116" fill="#16120f"/>
+          <rect x="98" y="96" width="8" height="116" fill="#c2410c"/>
+          <rect x="106" y="96" width="8" height="116" fill="#1f6b45"/>
+          <rect x="114" y="96" width="8" height="116" fill="#0768A9"/>
+          <rect x="122" y="96" width="8" height="116" fill="#FFCC00"/>
+          <rect x="130" y="96" width="8" height="116" fill="#fff"/>
+          <rect x="138" y="96" width="8" height="116" fill="#16120f"/>
+          <rect x="146" y="96" width="8" height="116" fill="#c2410c"/>
+          <rect x="154" y="96" width="8" height="116" fill="#1f6b45"/>
+          <rect x="162" y="96" width="8" height="116" fill="#0768A9"/>
+          <rect x="170" y="96" width="8" height="116" fill="#FFCC00"/>
+          <rect x="178" y="96" width="10" height="116" fill="#fff"/>
+          <path d="M96 196h92" stroke="#c2410c" stroke-width="5"/>
+        </g>
+        <path d="M122 96h44l6 52h-56z" fill="#fffdf8" stroke="#16120f" stroke-width="1"/>
+        <path d="M118 146h56" stroke="#c2410c" stroke-width="1.4" stroke-dasharray="1.5 1.6"/>
+        <path d="M96 206c8 10 28 16 48 16s40-6 48-16c-8 8-26 12-48 12s-40-4-48-12z" fill="#fffdf8"/>
+        <path d="M100 214c10 6 26 8 44 8s34-2 44-8" fill="none" stroke="#16120f" stroke-width="1" stroke-dasharray="1.4 1.8"/>
+        <path d="M176 120c8 6 10 16 6 24" fill="none" stroke="#16120f" stroke-width="1"/>
+        <circle cx="184" cy="148" r="4.2" fill="#c2410c"/>
+        <circle cx="190" cy="158" r="3.4" fill="#FFCC00"/>
+        <circle cx="182" cy="166" r="3.6" fill="#1f6b45"/>
+        <circle cx="192" cy="172" r="3" fill="#0768A9"/>
+        <circle cx="184" cy="178" r="3.2" fill="#16120f"/>
+      </g>
+      <circle cx="142" cy="48" r="14" fill="url(#isa-piel)" stroke="#16120f" stroke-width="1"/>
+      <path d="M128 50c2 16 8 28 14 32 8-2 14-14 16-32-6 8-12 10-15 10s-11-2-15-10z" fill="#fffdf8"/>
+      <ellipse cx="136" cy="48" rx="2.1" ry="2.6" fill="#fff"/>
+      <ellipse cx="149" cy="48" rx="2.1" ry="2.6" fill="#fff"/>
+      <circle cx="136.6" cy="48.7" r="1.1" fill="#1c140f"/>
+      <circle cx="149.6" cy="48.7" r="1.1" fill="#1c140f"/>
+      <path d="M133 44q3.2-2.4 6.4 0M146 44q3.2-2.4 6.4 0" fill="none" stroke="#1c140f" stroke-width="1.15" stroke-linecap="round"/>
+      <path d="M134 55q8 6 16 0" fill="none" stroke="#a15a48" stroke-width="1.4" stroke-linecap="round"/>
+      <ellipse cx="133" cy="53" rx="2" ry="1.1" fill="#e7a0a0" opacity=".7"/>
+      <ellipse cx="152" cy="53" rx="2" ry="1.1" fill="#e7a0a0" opacity=".7"/>
+      <ellipse cx="142" cy="34" rx="18" ry="3.6" fill="#e6c36a" stroke="#16120f" stroke-width="1"/>
+      <path d="M128 33c2-12 10-18 14-18s12 6 14 18" fill="#f0d48a" stroke="#16120f" stroke-width="1"/>
+      <path d="M128 32h28" stroke="#16120f" stroke-width="2.4"/>
+    </g>
+  </g>
+</svg>
         </div>
       </div>
     </section>
@@ -484,7 +572,7 @@
       <div class="oficina-dialogo" id="oficina-dialogo" hidden role="dialog" aria-modal="true" aria-labelledby="oficina-dialogo-titulo">
         <div class="oficina-ficha" role="document">
           <p class="kicker">Simulación</p>
-          <p class="ficha-quien"><img id="oficina-avatar" class="avatar-bot" src="img/barbabot-cabeza.webp" width="48" height="52" alt=""></p>
+          <p class="ficha-quien"><span id="oficina-avatar" class="avatar-forma" aria-hidden="true"></span></p>
           <h3 id="oficina-dialogo-titulo">Asistente</h3>
           <p id="oficina-dialogo-texto"></p>
           <p id="oficina-ahora" class="nota"></p>
@@ -961,13 +1049,13 @@
       </ul>
     </div>
   </footer>
-  <script src="js/config.js"></script>
-  <script src="js/sitio.js"></script>
-  <script src="js/tierra.js"></script>
-  <script src="js/canario.js"></script>
-  <script src="js/hero.js"></script>
-  <script src="js/qr.js" defer></script>
-  <script src="js/oficina.js" defer></script>
-  <script src="js/secciones.js" defer></script>
+  <script src="js/config.js?v=4"></script>
+  <script src="js/sitio.js?v=4"></script>
+  <script src="js/tierra.js?v=4"></script>
+  <script src="js/canario.js?v=4"></script>
+  <script src="js/hero.js?v=4"></script>
+  <script src="js/qr.js?v=4" defer></script>
+  <script src="js/oficina.js?v=4" defer></script>
+  <script src="js/secciones.js?v=4" defer></script>
 </body>
 </html>

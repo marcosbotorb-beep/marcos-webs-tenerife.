@@ -1,11 +1,6 @@
 (function () {
   "use strict";
 
-  var cara = new Image();
-  var caraLista = false;
-  cara.onload = function () { caraLista = true; if (visible) dibujarBots(); };
-  cara.src = "img/barbabot-cabeza.webp";
-
   var lienzo = document.getElementById("oficina-canvas");
   if (!lienzo || !lienzo.getContext) return;
   var ctx = lienzo.getContext("2d");
@@ -63,30 +58,36 @@
     return { nombre: nombre, puesto: puesto, texto: texto, respuesta: respuesta, respuestaCn: respuestaCn };
   }
   var FICHAS = {
-    nira: ficha("Nira", "Citas", "Apunta día, hora y nombre cuando el negocio ya cerró. En una clínica no dice qué le pasa a nadie.", "Dime el día y el nombre y te dejo la cita. Esto es una prueba.", "Díganme el día y el nombre y les dejo el hueco, mi niño. Esto es una prueba."),
-    lola: ficha("Lola", "Reservas", "Mesa, plaza o llave. Confirma solo lo que el negocio tiene apuntado.", "¿Para cuántos y a qué hora? Te la dejo pedida. Esto es una prueba.", "¿Para cuántos y a qué hora? Se la anoto ahorita. Esto es una prueba."),
-    telmo: ficha("Telmo", "WhatsApp", "Contesta en el idioma del mensaje y deja el recado en el chat. No inventa un precio.", "Te contesto por aquí. Dime qué necesitas y lo dejo pedido. Esto es una prueba.", "Les contesto por aquí. Díganme qué necesitan y lo dejo pedido. Esto es una prueba."),
-    vera: ficha("Vera", "Idiomas", "Pasa el mensaje al idioma del negocio. Si le escriben en canario, sigue en canario.", "Te lo digo en tu idioma. Si me escribes en canario, te sigo. Esto es una prueba.", "Se lo digo en su idioma. Si me escriben en canario, les sigo. Esto es una prueba."),
-    tadeo: ficha("Tadeo", "Recordatorios", "Avisa de la cita con los datos de esta escena. El número de avisos es simulado.", "Te aviso antes de la cita. Dime el día y te lo dejo en cola. Esto es una prueba.", "Les aviso antes de la cita. Díganme el día y se lo dejo en la cola. Esto es una prueba.")
+    nira: ficha("Nira", "Citas", "Gran Canaria. Apunta día, hora y nombre cuando el negocio ya cerró. En una clínica no dice qué le pasa a nadie.", "Dime el día y el nombre y te dejo la cita. Esto es una prueba.", "Díganme el día y el nombre y les dejo el hueco, mi niño. Esto es una prueba."),
+    lola: ficha("Lola", "Reservas", "Lanzarote. Mesa, plaza o llave. Confirma solo lo que el negocio tiene apuntado.", "¿Para cuántos y a qué hora? Te la dejo pedida. Esto es una prueba.", "¿Para cuántos y a qué hora? Se la anoto ahorita. Esto es una prueba."),
+    telmo: ficha("Telmo", "WhatsApp", "Fuerteventura. Contesta en el idioma del mensaje y deja el recado en el chat. No inventa un precio.", "Te contesto por aquí. Dime qué necesitas y lo dejo pedido. Esto es una prueba.", "Les contesto por aquí. Díganme qué necesitan y lo dejo pedido. Esto es una prueba."),
+    vera: ficha("Vera", "Idiomas", "La Palma. Pasa el mensaje al idioma del negocio. Si le escriben en canario, sigue en canario.", "Te lo digo en tu idioma. Si me escribes en canario, te sigo. Esto es una prueba.", "Se lo digo en su idioma. Si me escriben en canario, les sigo. Esto es una prueba."),
+    tadeo: ficha("Tadeo", "Recordatorios", "Tenerife. Es el jefe: calvo, con barba negra y el pinganillo. Avisa de la cita con los datos de esta escena. El número de avisos es simulado.", "Te aviso antes de la cita. Dime el día y te lo dejo en cola. Esto es una prueba.", "Les aviso antes de la cita. Díganme el día y se lo dejo en la cola. Esto es una prueba."),
+    nayra: ficha("Nayra", "Reseñas", "La Gomera. Lee la reseña y deja un agradecimiento corto. No inventa una nota.", "Gracias por la reseña. La dejo anotada. Esto es una prueba.", "Gracias por la reseña, mi niño. La dejo anotada. Esto es una prueba."),
+    idaira: ficha("Idaira", "Traducciones", "El Hierro. Pasa la carta o la web a otro de los ocho idiomas. No cambia un precio que no esté escrito.", "Te lo dejo traducido con lo que hay en la carta. Esto es una prueba.", "Se lo dejo traducido con lo que hay en la carta. Esto es una prueba."),
+    aday: ficha("Aday", "QR", "La Graciosa. Prepara el QR de la mesa o del escaparate para abrir la prueba. No cobra ni guarda un pago.", "Tu QR abre la prueba con el nombre del negocio. Esto es una prueba.", "Su QR abre la prueba con el nombre del negocio. Esto es una prueba.")
   };
 
-  function bot(id, nombre, color, casa, espera) {
+  function bot(id, nombre, color, casa, forma, isla) {
     var p = LUGARES[casa];
     return {
-      id: id, nombre: nombre, color: color, casa: casa,
+      id: id, nombre: nombre, color: color, casa: casa, forma: forma, isla: isla,
       x: p.x, y: p.y, desde: { x: p.x, y: p.y }, hacia: casa,
-      t: 1, duracion: 1, espera: espera || 0, trabajado: 0,
-      estado: espera ? "Esperando" : "Trabajando",
+      t: 1, duracion: 1, espera: 0, trabajado: 0,
+      estado: "Trabajando",
       texto: "", citaHecha: false, hechas: 0, sx: 0, sy: 0, burbuja: 0
     };
   }
 
   var BOTS = [
-    bot("nira", "Nira", "#3DDC97", "m0", 0),
-    bot("lola", "Lola", "#7EC8FF", "m2", 0),
-    bot("telmo", "Telmo", "#E45CDB", "barra", 0),
-    bot("vera", "Vera", "#1d4ed8", "pantalla", 0),
-    bot("tadeo", "Tadeo", "#F09A3E", "m5", 0)
+    bot("tadeo", "Tadeo", "#E23E8C", "m3", "jefe", "Tenerife"),
+    bot("nira", "Nira", "#1B7A45", "m1", "triangulo", "Gran Canaria"),
+    bot("lola", "Lola", "#F0C400", "m4", "estrella", "Lanzarote"),
+    bot("telmo", "Telmo", "#0768A9", "barra", "bocadillo", "Fuerteventura"),
+    bot("vera", "Vera", "#7B2D8E", "m0", "pantalla", "La Palma"),
+    bot("nayra", "Nayra", "#E23B2F", "m2", "hexagono", "La Gomera"),
+    bot("idaira", "Idaira", "#14B8A6", "salon", "gota", "El Hierro"),
+    bot("aday", "Aday", "#F97316", "m5", "rombo", "La Graciosa")
   ];
 
   var TAREAS = {
@@ -107,8 +108,20 @@
       ["Simulación · Inglés: table at Las Teresitas", false, "m4", "", "Simulación · Y si escriben en canario, les sigo"]
     ],
     tadeo: [
-      ["Simulación · Aviso: apartamento en Costa Adeje", true, "m5", "", "Simulación · Les aviso del apartamento en Adeje"],
-      ["Simulación · Cola del siguiente aviso", false, "pantalla", "Esperando", "Simulación · Esperando el siguiente aviso"]
+      ["Simulación · Aviso: apartamento en Costa Adeje", true, "m3", "", "Simulación · Les aviso del apartamento en Adeje"],
+      ["Simulación · Cola del siguiente aviso", false, "m4", "Esperando", "Simulación · Esperando el siguiente aviso"]
+    ],
+    nayra: [
+      ["Simulación · Reseña del apartamento en Valle Gran Rey", false, "m2", "", "Simulación · Una reseña en Valle Gran Rey"],
+      ["Simulación · Agradecimiento corto, sin inventar la nota", false, "salon2", "", "Simulación · Gracias, y no invento la nota"]
+    ],
+    idaira: [
+      ["Simulación · Carta al alemán: papas arrugadas", false, "salon", "", "Simulación · La carta, ahora en alemán"],
+      ["Simulación · La web al inglés, solo lo que está escrito", false, "m1", "", "Simulación · La web al inglés, sin inventar"]
+    ],
+    aday: [
+      ["Simulación · QR de la mesa en Caleta de Sebo", false, "m5", "", "Simulación · El QR de la mesa en La Graciosa"],
+      ["Simulación · QR del escaparate, abre la prueba", false, "barra", "", "Simulación · El QR del escaparate ya está"]
     ]
   };
 
@@ -391,6 +404,203 @@
     });
   }
 
+  function ojos(g, x, y, sep, r, cerrado) {
+    g.lineCap = "round";
+    if (cerrado) {
+      g.strokeStyle = "#1c140f";
+      g.lineWidth = 1.5;
+      g.beginPath();
+      g.moveTo(x - sep - r, y);
+      g.lineTo(x - sep + r, y);
+      g.moveTo(x + sep - r, y);
+      g.lineTo(x + sep + r, y);
+      g.stroke();
+      return;
+    }
+    g.fillStyle = "#fff";
+    g.beginPath();
+    g.arc(x - sep, y, r, 0, Math.PI * 2);
+    g.arc(x + sep, y, r, 0, Math.PI * 2);
+    g.fill();
+    g.fillStyle = "#1c140f";
+    g.beginPath();
+    g.arc(x - sep + 0.5, y + 0.4, r * 0.42, 0, Math.PI * 2);
+    g.arc(x + sep + 0.5, y + 0.4, r * 0.42, 0, Math.PI * 2);
+    g.fill();
+  }
+  function sonrisa(g, x, y, r) {
+    g.strokeStyle = "#6b2a22";
+    g.lineWidth = 1.4;
+    g.beginPath();
+    g.arc(x, y, r, 0.18 * Math.PI, 0.82 * Math.PI);
+    g.stroke();
+  }
+  function estrella(g, r) {
+    var i, a;
+    g.beginPath();
+    for (i = 0; i < 10; i++) {
+      a = -Math.PI / 2 + i * Math.PI / 5;
+      var rad = i % 2 ? r * 0.42 : r;
+      var px = Math.cos(a) * rad;
+      var py = Math.sin(a) * rad;
+      if (i === 0) g.moveTo(px, py);
+      else g.lineTo(px, py);
+    }
+    g.closePath();
+  }
+  function trazoBot(g, b, x, y, quieto) {
+    var cerrado = !quieto && ((segundos + b.x * 3) % 4.8) > 4.5;
+    g.save();
+    g.translate(x, y);
+    g.lineJoin = "round";
+    if (!quieto && b.forma === "estrella") g.rotate(Math.sin(segundos * 1.3) * 0.4);
+    else if (!quieto && b.forma === "rombo") g.rotate(Math.sin(segundos * 1.1) * 0.28);
+    else if (!quieto && b.forma === "triangulo") g.rotate(Math.sin(segundos * 1.7) * 0.14);
+    g.fillStyle = b.color;
+    g.strokeStyle = "#1c140f";
+    g.lineWidth = 1.4;
+    if (b.forma === "jefe") {
+      g.beginPath();
+      g.arc(0, 2, 15, 0, Math.PI * 2);
+      g.fillStyle = "#E23E8C";
+      g.fill();
+      g.lineWidth = 2;
+      g.stroke();
+      g.fillStyle = "#c68658";
+      g.beginPath();
+      g.arc(0, 0, 11, 0, Math.PI * 2);
+      g.fill();
+      g.stroke();
+      g.fillStyle = "#f0c8a4";
+      g.beginPath();
+      g.ellipse(-2, -5, 4, 2.4, -0.4, 0, Math.PI * 2);
+      g.fill();
+      g.fillStyle = "#1a120e";
+      g.beginPath();
+      g.arc(0, 4, 8, 0.15 * Math.PI, 0.85 * Math.PI);
+      g.quadraticCurveTo(0, 1, -7.2, 3);
+      g.fill();
+      ojos(g, 0, -1, 4, 1.7, cerrado);
+      g.strokeStyle = "#f4efe6";
+      g.lineWidth = 1.1;
+      g.beginPath();
+      g.arc(0, 5.2, 2.4, 0.2 * Math.PI, 0.8 * Math.PI);
+      g.stroke();
+      g.strokeStyle = "#1c140f";
+      g.fillStyle = "#1c140f";
+      g.lineWidth = 1.3;
+      g.beginPath();
+      g.arc(10, -1, 2.1, 0, Math.PI * 2);
+      g.fill();
+      g.beginPath();
+      g.moveTo(10, 1);
+      g.quadraticCurveTo(13, 6, 11, 11);
+      g.stroke();
+    } else if (b.forma === "triangulo") {
+      g.beginPath();
+      g.moveTo(0, -16);
+      g.lineTo(14, 12);
+      g.lineTo(-14, 12);
+      g.closePath();
+      g.fill();
+      g.stroke();
+      ojos(g, 0, -1, 4, 1.6, cerrado);
+      sonrisa(g, 0, 3, 3);
+    } else if (b.forma === "estrella") {
+      estrella(g, 16);
+      g.fill();
+      g.stroke();
+      ojos(g, 0, -1, 3.4, 1.5, cerrado);
+      sonrisa(g, 0, 3, 2.6);
+    } else if (b.forma === "bocadillo") {
+      round(g, -13, -12, 26, 20, 7);
+      g.fill();
+      g.stroke();
+      g.beginPath();
+      g.moveTo(-4, 8);
+      g.lineTo(4, 8);
+      g.lineTo(0, 16);
+      g.closePath();
+      g.fill();
+      g.stroke();
+      ojos(g, 0, -4, 4, 1.6, cerrado);
+      sonrisa(g, 0, 1, 3);
+    } else if (b.forma === "pantalla") {
+      var antena = quieto ? 0 : Math.sin(segundos * 3) * 3;
+      g.strokeStyle = "#1c140f";
+      g.lineWidth = 1.4;
+      g.beginPath();
+      g.moveTo(0, -12);
+      g.lineTo(antena, -20);
+      g.stroke();
+      g.beginPath();
+      g.arc(antena, -21, 2.2, 0, Math.PI * 2);
+      g.fill();
+      g.stroke();
+      round(g, -13, -12, 26, 22, 3);
+      g.fill();
+      g.stroke();
+      g.fillStyle = "#14151c";
+      round(g, -10, -9, 20, 16, 2);
+      g.fill();
+      ojos(g, 0, -3, 4, 1.6, cerrado);
+      sonrisa(g, 0, 2, 2.8);
+    } else if (b.forma === "hexagono") {
+      var k, ang;
+      g.beginPath();
+      for (k = 0; k < 6; k++) {
+        ang = -Math.PI / 2 + k * Math.PI / 3;
+        var hx = Math.cos(ang) * 14;
+        var hy = Math.sin(ang) * 14;
+        if (k === 0) g.moveTo(hx, hy);
+        else g.lineTo(hx, hy);
+      }
+      g.closePath();
+      g.fill();
+      g.stroke();
+      ojos(g, 0, -1, 4, 1.6, cerrado);
+      sonrisa(g, 0, 4, 3);
+    } else if (b.forma === "gota") {
+      g.beginPath();
+      g.moveTo(0, -16);
+      g.bezierCurveTo(12, -4, 13, 6, 0, 14);
+      g.bezierCurveTo(-13, 6, -12, -4, 0, -16);
+      g.closePath();
+      g.fill();
+      g.stroke();
+      ojos(g, 0, -1, 3.6, 1.6, cerrado);
+      sonrisa(g, 0, 4, 2.8);
+    } else {
+      g.beginPath();
+      g.moveTo(0, -15);
+      g.lineTo(13, 0);
+      g.lineTo(0, 15);
+      g.lineTo(-13, 0);
+      g.closePath();
+      g.fill();
+      g.stroke();
+      ojos(g, 0, -1, 3.5, 1.5, cerrado || true && b.id === "aday" && !quieto && Math.floor(segundos) % 5 === 0);
+      sonrisa(g, 0, 3, 2.6);
+    }
+    g.restore();
+  }
+  function avatarDe(b) {
+    var caja = document.getElementById("oficina-avatar");
+    if (!caja) return;
+    var c = b.color;
+    var cuerpo = {
+      jefe: '<circle cx="24" cy="26" r="16" fill="' + c + '" stroke="#1c140f" stroke-width="1.4"/><circle cx="24" cy="24" r="11" fill="#c68658" stroke="#1c140f"/><path d="M16 28a8 8 0 0 0 16 0c-2 2-6 3-8 3s-6-1-8-3z" fill="#1a120e"/><circle cx="20" cy="23" r="1.4" fill="#1c140f"/><circle cx="28" cy="23" r="1.4" fill="#1c140f"/><circle cx="35" cy="22" r="2" fill="#1c140f"/>',
+      triangulo: '<path d="M24 6 L42 42 H6 Z" fill="' + c + '" stroke="#1c140f" stroke-width="1.4"/><circle cx="19" cy="28" r="1.6" fill="#fff"/><circle cx="29" cy="28" r="1.6" fill="#fff"/>',
+      estrella: '<path d="M24 4l4.5 10 11 .8-8.4 7 2.6 10.6L24 27l-9.7 6.4 2.6-10.6-8.4-7 11-.8Z" fill="' + c + '" stroke="#1c140f" stroke-width="1.2"/>',
+      bocadillo: '<rect x="8" y="10" width="32" height="22" rx="8" fill="' + c + '" stroke="#1c140f"/><path d="M20 32h8l-4 8z" fill="' + c + '" stroke="#1c140f"/><circle cx="19" cy="20" r="1.6" fill="#fff"/><circle cx="29" cy="20" r="1.6" fill="#fff"/>',
+      pantalla: '<line x1="24" y1="8" x2="24" y2="4" stroke="#1c140f"/><circle cx="24" cy="3" r="2" fill="' + c + '"/><rect x="10" y="10" width="28" height="26" rx="3" fill="' + c + '" stroke="#1c140f"/><rect x="14" y="14" width="20" height="16" fill="#14151c"/><circle cx="20" cy="21" r="1.5" fill="#fff"/><circle cx="28" cy="21" r="1.5" fill="#fff"/>',
+      hexagono: '<path d="M24 6l14 8v16L24 42 10 30V14Z" fill="' + c + '" stroke="#1c140f" stroke-width="1.3"/><circle cx="19" cy="22" r="1.6" fill="#fff"/><circle cx="29" cy="22" r="1.6" fill="#fff"/>',
+      gota: '<path d="M24 6c8 10 12 16 12 22a12 12 0 0 1-24 0c0-6 4-12 12-22z" fill="' + c + '" stroke="#1c140f"/><circle cx="19" cy="26" r="1.6" fill="#fff"/><circle cx="29" cy="26" r="1.6" fill="#fff"/>',
+      rombo: '<path d="M24 6l16 18-16 18L8 24Z" fill="' + c + '" stroke="#1c140f" stroke-width="1.3"/><circle cx="19" cy="22" r="1.5" fill="#fff"/><circle cx="29" cy="22" r="1.5" fill="#fff"/>'
+    };
+    caja.innerHTML = '<svg viewBox="0 0 48 48" aria-hidden="true">' + (cuerpo[b.forma] || cuerpo.rombo) + "</svg>";
+  }
+
   function dibujarBots() {
     var g = ctx;
     g.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -406,28 +616,7 @@
       g.beginPath();
       g.ellipse(suelo.x, suelo.y, 11, 5, 0, 0, Math.PI * 2);
       g.fill();
-      var dw = 34;
-      var dh = 36;
-      var ix = cabeza.x - dw / 2;
-      var iy = cabeza.y - dh / 2 - 4;
-      if (caraLista) {
-        g.drawImage(cara, ix, iy, dw, dh);
-        if (!reducir && !pausa && (segundos % 4.8) > 4.58) {
-          g.fillStyle = "#f7fbff";
-          var ey = iy + dh * 0.4;
-          g.fillRect(ix + dw * 0.28, ey, dw * 0.16, 2.4);
-          g.fillRect(ix + dw * 0.52, ey, dw * 0.16, 2.4);
-        }
-      } else {
-        g.fillStyle = b.color;
-        g.beginPath();
-        g.arc(cabeza.x, cabeza.y, 12, 0, Math.PI * 2);
-        g.fill();
-      }
-      g.fillStyle = b.color;
-      g.beginPath();
-      g.arc(cabeza.x + 14, cabeza.y + 8, 4.5, 0, Math.PI * 2);
-      g.fill();
+      trazoBot(g, b, cabeza.x, cabeza.y, reducir || pausa);
       g.fillStyle = "#14151c";
       round(g, cabeza.x - 28, cabeza.y - 28, 56, 14, 7);
       g.fill();
@@ -442,7 +631,8 @@
     var elegidos = [];
     conBoca.forEach(function (b) {
       var choca = elegidos.some(function (o) { return Math.hypot(o.sx - b.sx, o.sy - b.sy) < 120; });
-      if (!choca && elegidos.length < 3) elegidos.push(b);
+      var tope = (lienzo.width / dpr) < 520 ? 1 : 2;
+      if (!choca && elegidos.length < tope) elegidos.push(b);
     });
     elegidos.forEach(function (b) { bocadillo(g, b); });
   }
@@ -454,7 +644,7 @@
     g.translate(b.sx, b.sy - 48);
     g.scale(escalaB, escalaB);
     g.translate(-b.sx, -(b.sy - 48));
-    var w = 196;
+    var w = Math.min(196, Math.max(140, lienzo.width / dpr - 16));
     var x = Math.max(8, Math.min(b.sx - w / 2, lienzo.width / dpr - w - 8));
     var y = b.sy - 92;
     g.fillStyle = "rgba(20,16,12,.12)";
@@ -555,6 +745,7 @@
       var b = buscar(btn.getAttribute("data-bot"));
       btn.querySelector(".sq").style.background = b.color;
       btn.querySelector("b").textContent = b.nombre + " · " + (b.puesto || "");
+      btn.title = b.isla || "";
       btn.querySelector(".pill").textContent = b.estado;
       btn.querySelector("small").textContent = textoVisible(b);
     });
@@ -596,7 +787,8 @@
     var quien = buscar(id);
     botAbierto = quien;
     var dlg = document.getElementById("oficina-dialogo");
-    document.getElementById("oficina-dialogo-titulo").textContent = datos.nombre + " · " + datos.puesto;
+    document.getElementById("oficina-dialogo-titulo").textContent = datos.nombre + " · " + datos.puesto + (quien.isla ? " · " + quien.isla : "");
+    avatarDe(quien);
     document.getElementById("oficina-dialogo-texto").textContent = datos.texto;
     var ahora = document.getElementById("oficina-ahora");
     if (ahora) ahora.textContent = "Ahora: " + textoVisible(quien) + " · " + quien.estado;

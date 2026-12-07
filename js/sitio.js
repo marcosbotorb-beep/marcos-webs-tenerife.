@@ -68,11 +68,12 @@
     document.body.appendChild(boton);
     document.body.classList.add("con-wa");
     var heroVisible = false;
+    var oficinaVisible = false;
     var menuAbierto = false;
     var hero = document.querySelector(".hero");
     var menu = document.getElementById("nav-check");
     function sincronizar() {
-      boton.classList.toggle("wa-espera", heroVisible || menuAbierto);
+      boton.classList.toggle("wa-espera", heroVisible || oficinaVisible || menuAbierto);
     }
     if (hero && "IntersectionObserver" in window) {
       heroVisible = true;
@@ -86,6 +87,19 @@
         { threshold: [0, 0.45, 0.75] }
       );
       vigia.observe(hero);
+    }
+    var oficina = document.querySelector(".oficina-lienzo");
+    if (oficina && "IntersectionObserver" in window) {
+      var vigiaOficina = new IntersectionObserver(
+        function (entradas) {
+          entradas.forEach(function (entrada) {
+            oficinaVisible = entrada.isIntersecting && entrada.intersectionRatio > 0.4;
+            sincronizar();
+          });
+        },
+        { threshold: [0, 0.4, 0.7] }
+      );
+      vigiaOficina.observe(oficina);
     }
     if (menu) {
       menu.addEventListener("change", function () {
@@ -124,11 +138,57 @@
       nodo.lang = SELLO[lang] ? lang : "es";
       var hecho = nodo.querySelector(".sello-hecho");
       var islas = nodo.querySelector(".sello-islas");
-      if (!hecho || !islas) return;
-      hecho.textContent = par[0];
-      islas.textContent = par[1];
+      if (!islas && nodo.parentElement) islas = nodo.parentElement.querySelector(".sello-islas");
+      if (hecho) hecho.textContent = par[0];
+      if (islas) islas.textContent = par[1];
     });
   }
+  function repararSelloViejo() {
+    var grupo = document.querySelector(".sello-grupo");
+    if (!grupo || grupo.querySelector(".sello-pilar")) return;
+    var script = document.querySelector("script[src*='sitio.js']");
+    var raiz = script ? (script.getAttribute("src") || "").replace(/js\/sitio\.js.*$/, "") : "";
+    var vieja = grupo.querySelector(".bandera-ola");
+    if (vieja) {
+      var img = document.createElement("img");
+      img.className = "bandera-ola";
+      img.alt = "";
+      img.width = 72;
+      img.height = 53;
+      img.src = raiz + "img/bandera-canarias.svg?v=4";
+      vieja.replaceWith(img);
+    }
+    var sello = grupo.querySelector(".sello-tf");
+    if (sello && !sello.parentElement.classList.contains("sello-pilar")) {
+      var hecho = sello.querySelector(".sello-hecho");
+      var texto = (hecho ? hecho.textContent : sello.textContent || "").replace(/[\u{1F1E6}-\u{1F1FF}]/gu, "").replace(/\s+/g, " ").trim();
+      var pilar = document.createElement("div");
+      pilar.className = "sello-pilar";
+      var p = document.createElement("p");
+      p.className = "sello-tf";
+      p.lang = "es";
+      var span = document.createElement("span");
+      span.className = "sello-hecho";
+      span.textContent = texto || "Hecho en Tenerife, de noche y con cariño";
+      p.appendChild(span);
+      var islas = document.createElement("p");
+      islas.className = "sello-islas";
+      islas.textContent = "Islas Canarias";
+      pilar.appendChild(p);
+      pilar.appendChild(islas);
+      sello.replaceWith(pilar);
+    }
+    var pareja = grupo.querySelector(".traje-canario");
+    if (pareja && pareja.getAttribute("viewBox") === "0 0 160 120") {
+      fetch(raiz + "img/pareja-isa.svg?v=4").then(function (r) { return r.text(); }).then(function (txt) {
+        var svg = new DOMParser().parseFromString(txt, "image/svg+xml").documentElement;
+        if (!svg || svg.tagName.toLowerCase() !== "svg") return;
+        svg.classList.add("traje-canario");
+        pareja.replaceWith(document.importNode(svg, true));
+      }).catch(function () {});
+    }
+  }
+  repararSelloViejo();
   document.querySelectorAll("[data-idioma]").forEach(function (boton) {
     boton.addEventListener("click", function () {
       pintarSello(boton.getAttribute("data-idioma"));
