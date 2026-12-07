@@ -22,7 +22,8 @@
     if (!pie.querySelector(".sello-tf")) {
       var sello = document.createElement("p");
       sello.className = "sello-tf sello-pie";
-      sello.innerHTML = "<span>Hecho en Tenerife, de noche y con cariño <span aria-hidden=\"true\">🇮🇨</span></span>";
+      sello.lang = "es";
+      sello.innerHTML = "<span class=\"sello-hecho\">Hecho en Tenerife, de noche y con cariño</span><span class=\"sello-islas\">Islas Canarias</span>";
       pie.insertBefore(sello, pie.firstChild);
     }
     if (pie.querySelector(".nota-cookies")) return;
@@ -106,6 +107,33 @@
       saludoTexto.textContent = (hIsla < 6 || hIsla >= 21) ? "Buenas noches, chacho." : (hIsla < 14 ? "Buenos días." : "Buenas tardes.");
     } catch (e) { /* se queda el texto de la página */ }
   }
+
+  var SELLO = {
+    es: ["Hecho en Tenerife, de noche y con cariño", "Islas Canarias"],
+    en: ["Made in Tenerife, at night and with care", "Canary Islands"],
+    de: ["Gemacht auf Teneriffa, nachts und mit Liebe", "Kanarische Inseln"],
+    fr: ["Fait à Tenerife, la nuit et avec soin", "Îles Canaries"],
+    it: ["Fatto a Tenerife, di notte e con cura", "Isole Canarie"],
+    nl: ["Gemaakt op Tenerife, ’s nachts en met zorg", "Canarische Eilanden"],
+    sv: ["Gjort på Teneriffa, om natten och med omtanke", "Kanarieöarna"],
+    nb: ["Laget på Tenerife, om natten og med omtanke", "Kanariøyene"]
+  };
+  function pintarSello(lang) {
+    var par = SELLO[lang] || SELLO.es;
+    document.querySelectorAll(".sello-tf").forEach(function (nodo) {
+      nodo.lang = SELLO[lang] ? lang : "es";
+      var hecho = nodo.querySelector(".sello-hecho");
+      var islas = nodo.querySelector(".sello-islas");
+      if (!hecho || !islas) return;
+      hecho.textContent = par[0];
+      islas.textContent = par[1];
+    });
+  }
+  document.querySelectorAll("[data-idioma]").forEach(function (boton) {
+    boton.addEventListener("click", function () {
+      pintarSello(boton.getAttribute("data-idioma"));
+    });
+  });
 
   if ("IntersectionObserver" in window) {
     var observador = new IntersectionObserver(

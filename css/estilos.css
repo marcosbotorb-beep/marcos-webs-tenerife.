@@ -94,7 +94,11 @@ body {
   font-size: 1.0625rem;
   line-height: 1.6;
   color: var(--ink);
-  background: var(--paper);
+  background-color: #f4ead6;
+  background-image:
+    radial-gradient(rgba(166, 124, 82, .16) .65px, transparent .75px),
+    linear-gradient(180deg, #f8f1e2, #efe2c8);
+  background-size: 5px 5px, 100% 100%;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -183,10 +187,10 @@ body::before {
 .marca-cabeza { width: 44px; height: auto; display: block; }
 .pin-bandera {
   position: absolute;
-  width: 15px;
-  height: 15px;
-  right: -2px;
-  top: 47%;
+  width: 18px;
+  height: 12px;
+  right: -4px;
+  top: 52%;
 }
 .marca-nombre { height: 28px; width: auto; display: block; }
 
@@ -1867,11 +1871,11 @@ body.con-wa { padding-bottom: 5.2rem; }
 .sello-grupo .traje-canario { width: 7.4rem; height: 5.6rem; flex: none; }
 .bandera-ola { width: 4.2rem; height: auto; display: block; }
 @media (prefers-reduced-motion: no-preference) {
-  .bandera-paño { transform-origin: 4px 50%; animation: ondear 2.8s ease-in-out infinite; }
+  .bandera-paño { transform-origin: 0 50%; transform-box: fill-box; animation: ondear 2.8s ease-in-out infinite; }
 }
 @keyframes ondear {
   0%, 100% { transform: skewY(0deg); }
-  50% { transform: skewY(3deg) scaleX(.98); }
+  50% { transform: skewY(5deg) scaleY(.97); }
 }
 .sello-tf {
   width: 7.4rem;
@@ -1890,7 +1894,22 @@ body.con-wa { padding-bottom: 5.2rem; }
   line-height: 1.2;
   padding: .7rem;
 }
-.sello-tf span { display: block; }
+.sello-hecho, .sello-islas { display: block; }
+.sello-islas {
+  margin-top: .12rem;
+  font-size: .78em;
+  letter-spacing: .03em;
+  line-height: 1.15;
+  color: #0768A9;
+}
+.bandera-mini {
+  width: 1.05rem;
+  height: .7rem;
+  display: inline-block;
+  vertical-align: -1px;
+  margin-right: .2rem;
+  border: 1px solid #16120f;
+}
 @media (prefers-reduced-motion: no-preference) {
   .sello-tf { animation: sello-vaiven 5.5s ease-in-out infinite; }
 }
@@ -1946,7 +1965,7 @@ body.con-wa { padding-bottom: 5.2rem; }
 @media (max-width: 420px) {
   .marca-cabeza { width: 36px; }
   .marca-nombre { height: 22px; }
-  .pin-bandera { width: 12px; height: 12px; }
+  .pin-bandera { width: 16px; height: 11px; }
   .interruptor-canario-texto { font-size: 1rem; }
   .sello-tf { width: 6.4rem; height: 6.4rem; font-size: .62rem; }
 }
@@ -1997,14 +2016,26 @@ body.con-wa { padding-bottom: 5.2rem; }
 .paisaje[data-cielo="noche"] .garita { opacity: 1; }
 .paisaje .luz-garita { fill: #ffb088; }
 
-.seccion, .banda {
-  background-image: radial-gradient(rgba(28, 20, 15, .055) .7px, transparent .8px);
+.seccion {
+  background-color: #f6edd8;
+  background-image:
+    radial-gradient(rgba(166, 124, 82, .2) .6px, transparent .75px),
+    linear-gradient(180deg, rgba(7, 104, 169, .06), transparent 28px);
+  background-size: 5px 5px, 100% 100%;
+}
+.banda, .banda-canario {
+  background-color: #efe2c4;
+  background-image: radial-gradient(rgba(138, 90, 50, .16) .65px, transparent .8px);
   background-size: 4px 4px;
 }
-.banda { background-color: var(--paper-2); }
-.seccion-oscura {
-  background-color: var(--forest-deep);
-  background-image: radial-gradient(rgba(255, 255, 255, .045) .7px, transparent .8px);
+.seccion-oscura, .franja-idiomas {
+  background-color: #14110e;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, .06) .55px, transparent .7px),
+    linear-gradient(180deg, rgba(154, 52, 18, .35), transparent 22px),
+    linear-gradient(0deg, rgba(154, 52, 18, .28), transparent 18px);
+  background-size: 3px 3px, 100% 100%, 100% 100%;
+  box-shadow: inset 0 0 0 1px rgba(194, 65, 12, .22);
 }
 main > section:not(.hero) { position: relative; }
 main > section:not(.hero)::before {
@@ -2183,3 +2214,64 @@ body[data-cielo="noche"] .teide-franja .via-lactea { opacity: 1; }
 }
 
 .tarjeta-ok{align-self:flex-end;background:#fff;border-radius:14px;padding:.7rem .8rem;border-top:4px solid #1f6b45;max-width:92%;}
+
+.seccion-laurisilva { position: relative; overflow: hidden; background-color: #e4f0e2; color: #14241c; }
+.seccion-laurisilva .kicker { color: #0c5f5b; }
+.bosque-fondo {
+  position: absolute;
+  left: -4%;
+  right: -4%;
+  bottom: 0;
+  height: 6.5rem;
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 80' preserveAspectRatio='none'%3E%3Cpath fill='%231f6b45' d='M0 80 L20 46 L28 58 L40 28 L52 58 L62 46 L80 80 Z'/%3E%3Cpath fill='%23145a38' d='M70 80 L96 34 L108 52 L124 18 L140 52 L150 38 L168 80 Z'/%3E%3Cpath fill='%231f6b45' d='M160 80 L188 40 L200 56 L220 22 L238 56 L250 42 L272 80 Z'/%3E%3Cpath fill='%230e4a30' d='M250 80 L278 36 L292 54 L310 16 L328 50 L344 32 L360 80 Z'/%3E%3C/svg%3E") bottom / 100% 6.5rem no-repeat;
+  opacity: .72;
+}
+.seccion-laurisilva .envoltorio { position: relative; z-index: 1; }
+
+body, .seccion, .banda, .banda-canario, .franja-idiomas {
+  transition: background-color .7s ease, color .7s ease;
+}
+body[data-cielo="noche"] {
+  background-color: #070b16;
+  background-image:
+    radial-gradient(ellipse 70% 16% at 50% 0%, rgba(213, 222, 242, .34), transparent 72%),
+    radial-gradient(1.1px 1.1px at 12% 6%, #fff 50%, transparent 52%),
+    radial-gradient(1px 1px at 28% 11%, #fff 50%, transparent 52%),
+    radial-gradient(1.2px 1.2px at 46% 4%, #fff 50%, transparent 52%),
+    radial-gradient(1px 1px at 63% 9%, #fff 50%, transparent 52%),
+    radial-gradient(1.1px 1.1px at 78% 5%, #fff 50%, transparent 52%),
+    radial-gradient(1px 1px at 90% 12%, #fff 50%, transparent 52%),
+    #070b16;
+  background-size: auto, auto, auto, auto, auto, auto, auto, auto;
+  color: #f4efe6;
+}
+body[data-cielo="noche"] .seccion,
+body[data-cielo="noche"] .banda,
+body[data-cielo="noche"] .banda-canario {
+  background-color: rgba(10, 14, 24, .9);
+  background-image: radial-gradient(rgba(255, 255, 255, .05) .5px, transparent .7px);
+  color: #f4efe6;
+}
+body[data-cielo="noche"] .kicker { color: #ffb088; }
+body[data-cielo="noche"] .seccion a,
+body[data-cielo="noche"] .banda a { color: #ffb088; }
+body[data-cielo="noche"] .tarjeta,
+body[data-cielo="noche"] .precio-card:not(.destacada),
+body[data-cielo="noche"] .ficha-isla,
+body[data-cielo="noche"] .plato,
+body[data-cielo="noche"] .formulario,
+body[data-cielo="noche"] .sello-tf,
+body[data-cielo="noche"] .telefono,
+body[data-cielo="noche"] .telefono p,
+body[data-cielo="noche"] .burbuja,
+body[data-cielo="noche"] .modo-canario {
+  color: #1c140f;
+}
+body[data-cielo="noche"] .ficha-isla .kicker,
+body[data-cielo="noche"] .tarjeta .kicker { color: #0c5f5b; }
+body[data-cielo="noche"] .ficha-isla a,
+body[data-cielo="noche"] .tarjeta a,
+body[data-cielo="noche"] .telefono a { color: #0c5f5b; }
+body[data-cielo="noche"] .seccion-laurisilva { background-color: #0e2418; }
+body[data-cielo="noche"] .bosque-fondo { opacity: .45; }

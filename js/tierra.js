@@ -59,6 +59,14 @@
         var rect = hero.getBoundingClientRect();
         if (rect.bottom < 0 || rect.top > window.innerHeight) return;
         var pasado = Math.min(1, Math.max(0, -rect.top / (rect.height || 1)));
+        var bosque = document.querySelector(".bosque-fondo");
+        if (bosque) {
+          var rb = bosque.parentElement.getBoundingClientRect();
+          if (rb.bottom > 0 && rb.top < window.innerHeight) {
+            var mueve = Math.round(Math.max(-14, Math.min(14, -rb.top * 0.04)));
+            bosque.style.transform = "translate3d(0," + mueve + "px,0)";
+          }
+        }
         var capas = paisaje.querySelectorAll(".capa");
         for (var i = 0; i < capas.length; i++) {
           var dx = Math.round(pasado * (6 + i * 5));
