@@ -20,7 +20,7 @@ En `js/config.js`:
 | --- | --- | --- |
 | `WHATSAPP` | `34642032375` | Botón de WhatsApp y el flotante. Si lo dejas vacío, se ocultan. |
 | `TELEFONO_TEL` | `+34642032375` | Enlace de llamada. |
-| `GSC_VERIFICATION` | vacío | Código de Google Search Console. Sigue pendiente. |
+| `GSC_VERIFICATION` | puesto | El mismo código está en el `<head>` de cada página, en HTML estático. |
 | `NIF` | `78707729G` | NIF de Marcos Rodríguez. Ya figura en el aviso legal y en la privacidad. |
 | `DIRECCION` | código postal y ciudad | Único sitio donde se cambia la dirección pública. Sin calle ni número. |
 
@@ -32,19 +32,7 @@ El teléfono ya está puesto. No hace falta volver a escribirlo salvo que cambie
 
 ## Google Search Console
 
-1. Entra en https://search.google.com/search-console
-2. Añade la propiedad como **prefijo de URL**: `https://marcosbotorb-beep.github.io/marcos-webs-tenerife./` (con el punto del nombre del repositorio).
-3. Elige la verificación por **etiqueta HTML**.
-4. Copia solo el valor de `content` y pégalo en `GSC_VERIFICATION` dentro de `js/config.js`.
-5. Publica el cambio.
-
-Search Console a veces lee el HTML sin ejecutar JavaScript. Si no detecta el código, pega también esta línea dentro del `<head>` de `index.html`, con tu código:
-
-```html
-<meta name="google-site-verification" content="TU-CODIGO">
-```
-
-Luego, en Search Console, envía `sitemap.xml`.
+La etiqueta ya está en el HTML de cada página. En Search Console, añade la propiedad con el prefijo `https://marcosbotorb-beep.github.io/marcos-webs-tenerife./` (con el punto) y envía `sitemap.xml`.
 
 ## Páginas
 

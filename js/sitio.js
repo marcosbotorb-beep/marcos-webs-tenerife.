@@ -6,13 +6,6 @@
   var wa = S.WHATSAPP ? "https://wa.me/" + String(S.WHATSAPP).replace(/\D/g, "") + "?text=" + encodeURIComponent(texto) : "";
   var tel = S.TELEFONO_TEL || "";
 
-  if (S.GSC_VERIFICATION) {
-    var meta = document.createElement("meta");
-    meta.name = "google-site-verification";
-    meta.content = S.GSC_VERIFICATION;
-    document.head.appendChild(meta);
-  }
-
   if (S.NIF) {
     document.querySelectorAll("[data-nif]").forEach(function (nodo) {
       nodo.textContent = S.NIF;

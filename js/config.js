@@ -7,7 +7,7 @@ window.SITIO = {
   TELEFONO_VISIBLE: "+34 642 032 375",
   EMAIL: "marcos.botorb@gmail.com",
   /* Pega aquí solo el código de Google Search Console, el valor de content. */
-  GSC_VERIFICATION: "",
+  GSC_VERIFICATION: "d0Uwo0x4ByOygHBXGbzC3Yh1-quD5nXNQ9x-s6QCgdE",
   /* NIF del titular, Marcos Rodríguez. */
   NIF: "78707729G",
   /* Dirección pública. Sin calle ni número. Cámbiala solo aquí. */

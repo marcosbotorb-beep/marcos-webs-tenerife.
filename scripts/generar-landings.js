@@ -89,6 +89,7 @@ function render(p) {
 <html lang="es">
 <head>
   <meta charset="utf-8">
+  <meta name="google-site-verification" content="d0Uwo0x4ByOygHBXGbzC3Yh1-quD5nXNQ9x-s6QCgdE" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${p.title}</title>
   <meta name="description" content="${p.description}">
