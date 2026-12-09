@@ -88,7 +88,7 @@
       var destino = (window.SITIO && SITIO.EMAIL) || "marcos.botorb@gmail.com";
       msg.hidden = false;
       msg.className = "aviso-ok";
-      msg.textContent = "Espera un fisco…";
+      msg.textContent = "Enviando…";
       fetch("https://formsubmit.co/ajax/" + encodeURIComponent(destino), {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },

@@ -2631,3 +2631,12 @@ body[data-cielo="noche"] .saludo-canario, body[data-cielo="noche"] .saludo-canar
   .noche-reloj span { font-size: 2rem; }
   .noche-linea { margin-top: 1rem; }
 }
+@media (max-width: 979px) {
+  .telefono-controles, .telefono-sectores { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-right: 1.4rem; -webkit-mask-image: linear-gradient(90deg, #000 90%, transparent); mask-image: linear-gradient(90deg, #000 90%, transparent); }
+  .telefono-controles::-webkit-scrollbar, .telefono-sectores::-webkit-scrollbar { display: none; }
+  .telefono-controles .chip-btn, .telefono-sectores .chip-btn { flex: 0 0 auto; }
+}
+.aviso-error { color: #9f1239 !important; font-weight: 600; }
+.aviso-ok { color: #065f46 !important; font-weight: 600; }
+.envio-respaldo { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: .5rem 0 0; }
+.envio-respaldo a:not(.btn) { font-weight: 600; text-decoration: underline; }

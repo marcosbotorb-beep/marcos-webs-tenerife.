@@ -71,9 +71,15 @@
     var oficinaVisible = false;
     var menuAbierto = false;
     var hero = document.querySelector(".hero");
+    var telefono = document.getElementById("telefono");
+    var esInicio = !!document.querySelector(".hero.hero-venta");
     var menu = document.getElementById("nav-check");
     function sincronizar() {
-      boton.classList.toggle("wa-espera", heroVisible || oficinaVisible || menuAbierto);
+      boton.classList.toggle("wa-espera", esInicio || heroVisible || oficinaVisible || menuAbierto);
+      if (esInicio) {
+        var pie = (telefono || hero).getBoundingClientRect().bottom;
+        boton.classList.toggle("wa-espera", pie > window.innerHeight * 0.85 || menuAbierto);
+      }
     }
     if (hero && "IntersectionObserver" in window) {
       heroVisible = true;
@@ -106,6 +112,10 @@
         menuAbierto = menu.checked;
         sincronizar();
       });
+    }
+    if (esInicio) {
+      window.addEventListener("scroll", sincronizar, { passive: true });
+      window.addEventListener("resize", sincronizar);
     }
     sincronizar();
   }

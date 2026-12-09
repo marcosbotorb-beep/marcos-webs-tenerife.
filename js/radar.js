@@ -1035,7 +1035,7 @@
       var destino = (window.SITIO && window.SITIO.EMAIL) || "marcos.botorb@gmail.com";
       msg.hidden = false;
       msg.className = "aviso-ok";
-      msg.textContent = "Espera un fisco…";
+      msg.textContent = "Enviando…";
       fetch("https://formsubmit.co/ajax/" + encodeURIComponent(destino), {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
@@ -1057,7 +1057,7 @@
       }).then(function (resultadoEnvio) {
         abrirPlan(nombre, negocio, calc);
         var correo = "mailto:" + destino + "?subject=" + encodeURIComponent("Radar IA Canario") + "&body=" + encodeURIComponent("Nombre: " + nombre + "\nNegocio: " + negocio + "\nCorreo: " + email + "\nTeléfono: " + telefono + "\n" + resumen);
-        if (resultadoEnvio.ok) {
+        if (resultadoEnvio.ok && String(resultadoEnvio.cuerpo && resultadoEnvio.cuerpo.success).toLowerCase() === "true") {
           msg.textContent = "Listo. Marcos recibe tus datos y aquí tienes el plan completo y el PDF.";
         } else {
           msg.textContent = "El aviso automático no ha salido (la primera vez FormSubmit pide a Marcos que confirme un correo). El plan ya está visible. Si quieres, abre el correo de respaldo.";
