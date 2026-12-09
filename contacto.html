@@ -24,7 +24,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="css/estilos.css?v=4">
+  <link rel="stylesheet" href="css/estilos.css?v=8">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -38,11 +38,9 @@
         <span class="hamburguesa" aria-hidden="true"></span>
       </label>
       <nav class="nav" aria-label="Principal">
-        <a href="index.html">Inicio</a>
+        <a href="index.html#telefono">Pruébalo</a>
         <a href="index.html#oficina">La oficina</a>
         <a href="index.html#precio">Precio</a>
-        <a href="index.html#detras">Quién soy</a>
-        <a href="probar/">Pruébalo</a>
         <a href="contacto.html">Contacto</a>
       </nav>
     </div>
@@ -56,6 +54,7 @@
         <p class="entradilla">Soy Marcos Rodríguez, en Tenerife. Si quieres el asistente en tu WhatsApp, este es el camino más corto. Te contesto yo, sin dejarlo para otro día.</p>
         <div class="acciones">
           <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a>
+          <a class="btn btn-secundario" href="index.html#telefono">Probar el chat ahora</a>
           <a class="btn btn-secundario" data-telefono href="tel:+34642032375">Llamar al <span data-telefono-visible>+34 642 032 375</span></a>
         </div>
       </div>
@@ -76,7 +75,6 @@
           <strong>Dónde estoy</strong>
           <p>Tenerife, Canarias. El asistente es para negocios de todas las islas.</p>
         </div>
-        <p class="intro">Si tu negocio está en la isla, perfecto. Si estás en otro sitio y quieres hablar, escríbeme igual.</p>
         <div class="qr-escritorio">
           <h3>QR de WhatsApp</h3>
           <p>Si estás en el ordenador, escanéalo con el móvil y se abre el chat.</p>
@@ -88,7 +86,7 @@
     <section class="seccion" aria-labelledby="form-contacto">
       <div class="envoltorio">
         <h2 id="form-contacto">Escríbeme</h2>
-        <form class="formulario" data-correo="contacto" data-envio="formsubmit" data-asunto="Consulta desde la web">
+        <form class="formulario" data-correo="contacto" data-envio="whatsapp" data-asunto="Consulta desde la web">
           <div class="campo">
             <label for="con-nombre">Nombre</label>
             <input id="con-nombre" name="nombre" type="text" autocomplete="name" required>
@@ -125,22 +123,10 @@
             <span>He leído y acepto la <a href="privacidad.html">política de privacidad</a></span>
           </label>
           <p class="capa-datos">Responsable: Marcos Rodríguez. Finalidad: responder tu consulta. Base legal: tu consentimiento. Derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad, en marcos.botorb@gmail.com.</p>
-          <button class="btn btn-principal" type="submit">Enviar</button>
-          <p class="nota">Te contesto a tu correo. Si lo que quieres es ver el asistente, también puedes <a href="demo.html">pedir la demo gratis</a>.</p>
+          <button class="btn btn-principal" type="submit">Enviarme tus datos</button>
+          <p class="nota" data-envio-msg hidden></p>
+          <p class="nota">Al pulsar se abre WhatsApp con tus datos escritos. Tú le das a enviar y te contesto yo. Si lo que quieres es ver el asistente, también puedes <a href="index.html#telefono">probar el chat ahora</a> o <a href="demo.html">ver cómo te enseño la demo</a>.</p>
         </form>
-      </div>
-    </section>
-
-    <section class="seccion banda" aria-labelledby="puedes-pedir">
-      <div class="envoltorio">
-        <h2 id="puedes-pedir">Qué me puedes pedir</h2>
-        <ul class="lista">
-          <li>Una web nueva para tu negocio</li>
-          <li>El mantenimiento mensual de tu web</li>
-          <li>Un asistente que conteste por escrito y coja citas y reservas solo</li>
-          <li>Las tres cosas juntas</li>
-          <li>Solo una duda, sin compromiso</li>
-        </ul>
       </div>
     </section>
 
@@ -151,11 +137,11 @@
       </div>
     </section>
   </main>
-  <script src="js/correo.js?v=5"></script>
+  <script src="js/correo.js?v=7"></script>
   <script src="js/config.js?v=4"></script>
   <script src="js/qr.js?v=4" defer></script>
-  <script src="js/sitio.js?v=4"></script>
-  <script src="js/tierra.js?v=4"></script>
+  <script src="js/sitio.js?v=7"></script>
+  <script src="js/tierra.js?v=7"></script>
   <footer class="pie">
     <div class="envoltorio">
       <p class="pie-marca">Marcos Rodríguez</p>
@@ -164,10 +150,8 @@
       <p><a class="correo" href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a></p>
       <ul class="pie-nav">
         <li><a href="index.html">Inicio</a></li>
-        <li><a href="index.html#oficina">La oficina</a></li>
+        <li><a href="index.html#telefono">Pruébalo</a></li>
         <li><a href="index.html#precio">Precio</a></li>
-        <li><a href="index.html#detras">Quién soy</a></li>
-        <li><a href="probar/">Pruébalo</a></li>
         <li><a href="contacto.html">Contacto</a></li>
         <li><a href="aviso-legal.html">Aviso legal</a></li>
         <li><a href="privacidad.html">Privacidad</a></li>

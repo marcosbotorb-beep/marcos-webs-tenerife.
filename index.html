@@ -45,9 +45,9 @@
     .hero-venta h1{margin:0;max-width:16ch;font-family:Rotulo,"Rotulo Fallback",sans-serif;font-weight:400;font-size:clamp(1.9rem,5.4vw,3.2rem);line-height:1.12;letter-spacing:-.01em;color:#fbf7f0}
     .entradilla{margin:1.1rem 0 0;max-width:38rem;font-size:1.12rem;line-height:1.55;color:#e6dcd0}
   </style>
-  <link rel="preload" href="css/estilos.css?v=4" as="style">
-  <link rel="stylesheet" href="css/estilos.css?v=4" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="css/estilos.css?v=4"></noscript>
+  <link rel="preload" href="css/estilos.css?v=8" as="style">
+  <link rel="stylesheet" href="css/estilos.css?v=8" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/estilos.css?v=8"></noscript>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -148,12 +148,9 @@
         <span class="hamburguesa" aria-hidden="true"></span>
       </label>
       <nav class="nav" aria-label="Principal">
-        <a href="#noche">La noche</a>
+        <a href="#telefono">Pruébalo</a>
         <a href="#oficina">La oficina</a>
         <a href="#precio">Precio</a>
-        <a href="#detras">Quién soy</a>
-        <a href="#faq-titulo">Preguntas</a>
-        <a href="probar/">Pruébalo</a>
         <a href="contacto.html">Contacto</a>
       </nav>
     </div>
@@ -194,7 +191,7 @@
           <p class="kicker">Desde Tenerife · vigilante de noche, montando asistentes de día</p>
           <p class="saludo-canario" id="saludo-canario"><span id="saludo-texto">Buenas noches, chacho.</span> <time id="hora-canarias">23:47</time> en Canarias</p>
           <h1 id="titulo">A las 23:47 te piden cita. Tu asistente contesta.</h1>
-          <p class="entradilla">Tu negocio está cerrado. Alguien escribe por WhatsApp, en su idioma, y el asistente le deja la cita pedida, pendiente de que tú la confirmes. Contesta en 8 idiomas: español, inglés, alemán, francés, italiano, neerlandés, sueco y noruego.</p>
+          <p class="entradilla">Alguien escribe por WhatsApp, en su idioma, y el asistente deja la cita pedida. Tú la confirmas.</p>
           <ul class="franja-precio">
             <li><strong>300 €</strong> montaje</li>
             <li><strong>30 € al mes</strong></li>
@@ -399,7 +396,7 @@
         <div class="noche-cab">
           <p class="kicker">Una noche de ejemplo</p>
           <h2 id="noche-titulo">¿Cuántos clientes se te escapan de noche, chacho?</h2>
-          <p class="intro">Mientras yo hago la ronda, el asistente contesta. Esto es <strong>una noche de ejemplo</strong>, inventada para enseñarte cómo va: no son clientes ni mensajes reales.</p>
+          <p class="intro">Yo hago la ronda y el asistente contesta. Noche de ejemplo, inventada.</p>
           <div class="noche-reloj" aria-hidden="true"><span id="noche-hora">22:00</span><i><b id="noche-barra"></b></i></div>
         </div>
         <ol class="noche-linea" id="noche-linea">
@@ -453,7 +450,7 @@
       <div class="envoltorio oficina-cabecera-seccion">
         <p class="kicker">Así trabajo yo</p>
         <h2 id="oficina-titulo">La oficina BarbaBot, en 3D</h2>
-        <p class="intro">De día vigilo. De noche monto asistentes. Aquí ves la oficina por dentro: cada bot en su mesa, con lo que está haciendo. <strong>Es una escena de ejemplo</strong>, no son clientes ni datos reales.</p>
+        <p class="intro">Así trabajo: cada asistente en su mesa. Escena de ejemplo, sin clientes ni datos reales.</p>
       </div>
       <div class="oficina-marco ob" id="ob" tabindex="0" aria-label="Oficina BarbaBot en 3D, escena de ejemplo. Flechas arriba y abajo para cambiar de planta.">
         <div class="ob-escena" id="ob-escena">
@@ -538,7 +535,7 @@
       <div class="envoltorio">
         <p class="kicker">Sin servidor</p>
         <h2 id="qr-titulo">Tu asistente en un QR</h2>
-        <p class="intro">El cartel de la mesa y la pegatina del escaparate abren el asistente al escanear. Si además traduces la carta, sale del mismo QR. Escribes el nombre de tu negocio y el código se hace aquí, en el navegador. Al abrirlo, la demo saluda con ese nombre.</p>
+        <p class="intro">Escribe el nombre de tu negocio y haz tu QR aquí mismo.</p>
         <div class="qr-selector" role="group" aria-label="Dónde va el QR">
           <button type="button" class="qr-opcion" data-qr-tipo="mesa" aria-pressed="true">Mesa</button>
           <button type="button" class="qr-opcion" data-qr-tipo="escaparate" aria-pressed="false">Escaparate</button>
@@ -568,53 +565,23 @@
     <section class="seccion" id="precio" aria-labelledby="precio-titulo">
       <div class="envoltorio">
         <h2 id="precio-titulo">Precio claro</h2>
-        <p class="intro">Un solo precio, sin sorpresas. Lo ves funcionando antes de pagar.</p>
+        <p class="intro">Lo ves funcionando antes de pagar. El resto te lo cuento cuando hablemos.</p>
         <div class="precios">
           <article class="precio-card destacada">
             <p class="kicker">Montaje</p>
             <p class="precio">300 €</p>
-            <p>Una vez. Lo dejo funcionando a tu forma de trabajar.</p>
-            <ul class="lista">
-              <li>En tu WhatsApp, en tu web, o en los dos</li>
-              <li>Con tu horario y cómo coges las citas o las reservas</li>
-              <li>En español y en los idiomas que acordemos</li>
-              <li>Lo ves en la demo antes de pagar</li>
-            </ul>
+            <p>Una vez. En tu WhatsApp, en tu web o en los dos.</p>
           </article>
           <article class="precio-card">
             <p class="kicker">Cada mes</p>
             <p class="precio">30 €</p>
-            <p>Para tenerlo en marcha. Un euro al día, dicho así de claro.</p>
-            <ul class="lista">
-              <li>Sigue contestando y reservando ese mes</li>
-              <li>Sin permanencia: lo dejas cuando quieras</li>
-              <li>Sin penalización por irte</li>
-            </ul>
+            <p>Sin permanencia. Lo dejas cuando quieras.</p>
             <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">Escríbeme por WhatsApp</a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="seccion banda" aria-labelledby="pasos-titulo">
-      <div class="envoltorio">
-        <h2 id="pasos-titulo">Cómo se contrata</h2>
-        <div class="pasos">
-          <article class="paso">
-            <h3>Lo ves</h3>
-            <p>En el móvil de arriba, y en la <a href="https://barbabot-tenerife.deed.page/" target="_blank" rel="noopener noreferrer">demo completa</a> si quieres tocarlo con un caso tuyo.</p>
-          </article>
-          <article class="paso">
-            <h3>Nos vemos</h3>
-            <p>Si tu negocio está en Santa Cruz, paso a verte y te lo enseño en persona con la demo de las 23:47. Si no, lo vemos por WhatsApp.</p>
-          </article>
-          <article class="paso">
-            <h3>Decides</h3>
-            <p>Si te encaja, lo dejo montado. 300 € y 30 € al mes. Si no, no pasa nada y no debes nada.</p>
-          </article>
-        </div>
-      </div>
-    </section>
 
     
     <section class="seccion banda" id="detras" aria-labelledby="detras-titulo">
@@ -625,11 +592,8 @@
         </picture>
         <div>
           <p class="kicker">Quién está detrás</p>
-          <h2 id="detras-titulo">Igual te preguntas qué hace un vigilante de seguridad montando asistentes de IA.</h2>
-          <p class="intro">Fácil.</p>
-          <p class="intro">En los turnos de noche me da tiempo a pensar. Y lo que pensaba era esto: a las 23:47 alguien pide cita en una peluquería o un restaurante de Tenerife y se queda sin respuesta.</p>
-          <p class="intro">Ahora ese cliente lo atiende un asistente mío. Contesta, reserva y apunta la cita.</p>
-          <p class="intro">300 € de montaje y 30 € al mes. Sin permanencia.</p>
+          <h2 id="detras-titulo">Soy Marcos, vigilante de seguridad.</h2>
+          <p class="intro">De noche vigilo y pienso: a las 23:47 alguien pide cita y se queda sin respuesta. Ahora lo atiende un asistente mío.</p>
           <p class="voz-cierre">Yo sigo vigilando. Él coge las citas.</p>
           <div class="acciones">
             <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a>
@@ -643,35 +607,19 @@
     
     <section class="seccion" aria-labelledby="faq-titulo">
       <div class="envoltorio">
-        <h2 id="faq-titulo">Preguntas frecuentes</h2>
+        <h2 id="faq-titulo">Tres dudas rápidas</h2>
         <div class="faq">
           <details>
             <summary>¿Cuánto cuesta?</summary>
-            <p>300 € de montaje, una vez, y 30 € al mes. Sin permanencia. Lo ves funcionando antes de pagar.</p>
+            <p>300 € de montaje, una vez, y 30 € al mes. Sin permanencia.</p>
           </details>
           <details>
-            <summary>¿El asistente confirma la cita?</summary>
-            <p>No. Deja la cita o la reserva pedida, pendiente de que tú la confirmes. La última palabra es tuya.</p>
+            <summary>¿Confirma él la cita?</summary>
+            <p>No. La deja pedida y la confirmas tú.</p>
           </details>
           <details>
-            <summary>¿Hay permanencia?</summary>
-            <p>No. El montaje se paga una vez y la cuota es de 30 € al mes. Lo dejas cuando quieras.</p>
-          </details>
-          <details>
-            <summary>¿En qué idiomas contesta?</summary>
-            <p>En los que hablen tus clientes. En esta página puedes probar español, inglés, alemán, francés, italiano, neerlandés, sueco y noruego. Si el negocio pide otro, lo añadimos.</p>
-          </details>
-          <details>
-            <summary>¿Qué pasa si falla o no sabe la respuesta?</summary>
-            <p>No se inventa la respuesta. Deja el recado y te aviso. En una clínica, una farmacia o un despacho no da consejos médicos ni jurídicos.</p>
-          </details>
-          <details>
-            <summary>¿Cuánto tarda el montaje?</summary>
-            <p>Te lo confirmo por WhatsApp. Depende de tu horario y de tus servicios, y no te doy un plazo igual para todos.</p>
-          </details>
-                    <details>
             <summary>¿Qué pasa con mis datos?</summary>
-            <p>Los uso para contestarte, con tu consentimiento. Soy Marcos Rodríguez, el responsable. Puedes pedir acceso, rectificación, supresión y el resto de derechos en <a href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a>. El detalle está en la <a href="privacidad.html">política de privacidad</a>.</p>
+            <p>Los uso solo para contestarte. Más en la <a href="privacidad.html">política de privacidad</a>.</p>
           </details>
         </div>
       </div>
@@ -682,13 +630,13 @@
     <section class="seccion seccion-oscura cierre" aria-labelledby="cierre">
       <div class="envoltorio">
         <h2 id="cierre">¿Lo vemos en tu negocio? Sin prisa, pero sin dormirte.</h2>
-        <p>Escríbeme y quedamos en Santa Cruz, o lo vemos por WhatsApp. Te lo enseño funcionando antes de que pagues nada. Te contesto yo, Marcos.</p>
+        <p>Escríbeme. Te contesto yo, Marcos, y te lo enseño antes de que pagues nada.</p>
         <div class="acciones">
           <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a>
           <a class="btn btn-secundario" data-telefono href="tel:+34642032375"><span data-telefono-visible>+34 642 032 375</span></a>
           <a class="btn btn-secundario" href="https://barbabot-tenerife.deed.page/" target="_blank" rel="noopener noreferrer">Abrir la demo</a>
         </div>
-        <p>También <a href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a> y <a href="https://x.com/ElBarbaBot" target="_blank" rel="noopener noreferrer">@ElBarbaBot</a>.</p>
+        
       </div>
     </section>
   </main>
@@ -702,10 +650,8 @@
       <p><a data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a> · <a href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a> · <a href="https://x.com/ElBarbaBot">@ElBarbaBot</a></p>
       <ul class="pie-nav">
         <li><a href="index.html">Inicio</a></li>
-        <li><a href="#oficina">La oficina</a></li>
+        <li><a href="#telefono">Pruébalo</a></li>
         <li><a href="#precio">Precio</a></li>
-        <li><a href="#detras">Quién soy</a></li>
-        <li><a href="probar/">Pruébalo</a></li>
         <li><a href="contacto.html">Contacto</a></li>
         <li><a href="aviso-legal.html">Aviso legal</a></li>
         <li><a href="privacidad.html">Privacidad</a></li>
@@ -713,14 +659,14 @@
     </div>
   </footer>
   <script src="js/config.js?v=4"></script>
-  <script src="js/sitio.js?v=4"></script>
-  <script src="js/tierra.js?v=4"></script>
+  <script src="js/sitio.js?v=7"></script>
+  <script src="js/tierra.js?v=7"></script>
   <script src="js/canario.js?v=4"></script>
   <script src="js/hero.js?v=4"></script>
   <script src="js/qr.js?v=4" defer></script>
   <script src="js/extras.js?v=1" defer></script>
   <script type="importmap">{"imports":{"three":"./js/vendor/three.module.min.js"}}</script>
   <script type="module" src="js/arranque.js?v=1"></script>
-  <script src="js/secciones.js?v=4" defer></script>
+  <script src="js/secciones.js?v=5" defer></script>
 </body>
 </html>

@@ -24,7 +24,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="css/estilos.css?v=4">
+  <link rel="stylesheet" href="css/estilos.css?v=8">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -38,11 +38,9 @@
         <span class="hamburguesa" aria-hidden="true"></span>
       </label>
       <nav class="nav" aria-label="Principal">
-        <a href="index.html">Inicio</a>
+        <a href="index.html#telefono">Pruébalo</a>
         <a href="index.html#oficina">La oficina</a>
         <a href="index.html#precio">Precio</a>
-        <a href="index.html#detras">Quién soy</a>
-        <a href="probar/">Pruébalo</a>
         <a href="contacto.html">Contacto</a>
       </nav>
     </div>
@@ -53,62 +51,27 @@
       <div class="envoltorio">
         <p class="kicker">Demo gratis</p>
         <h1>Te lo enseño sin compromiso.</h1>
-        <p class="entradilla">Prueba ahora mismo el chat de la portada, sin esperar a nadie: ves cómo el asistente contesta y deja la cita pedida, pendiente de que el negocio la confirme. Y si quieres verlo con tu negocio, escríbeme por WhatsApp: te escribo yo y te lo enseño. No pagas nada por verlo. 300 € de montaje y 30 € al mes solo si luego lo quieres, sin permanencia.</p>
+        <p class="entradilla">Pruébalo ahora en el chat, o escríbeme y te lo enseño yo con tu negocio. Ver la demo es gratis.</p>
         <div class="acciones">
           <a class="btn btn-principal" href="index.html#telefono">Probar el chat ahora</a>
           <a class="btn btn-secundario" data-whatsapp data-wa-texto="Hola Marcos, vengo de la web y quiero ver la demo del asistente para mi negocio de …" href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20vengo%20de%20la%20web%20y%20quiero%20ver%20la%20demo%20del%20asistente%20para%20mi%20negocio%20de%20%E2%80%A6">Hablar conmigo por WhatsApp</a>
-          <a class="btn btn-secundario" href="https://barbabot-tenerife.deed.page/" target="_blank" rel="noopener noreferrer">Abrir la demo en línea</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="seccion banda" aria-labelledby="que-vas-a-ver">
-      <div class="envoltorio">
-        <h2 id="que-vas-a-ver">Qué vas a ver</h2>
-        <p class="intro">En la demo te muestro, con calma:</p>
-        <ul class="lista">
-          <li>Cómo contesta el asistente a un cliente por escrito</li>
-          <li>Cómo deja cogida una cita o una reserva</li>
-          <li>Qué pasa si el mensaje llega cuando el negocio está cerrado</li>
-        </ul>
-        <p class="intro" style="margin-top:1rem">No hay cifra inventada. Lo ves funcionar y decides. Si quieres una simulación ahora mismo, en la <a href="index.html">portada</a> hay una conversación a las 23:47 en ocho idiomas: español, inglés, alemán, francés, italiano, neerlandés, sueco y noruego. Si pides otro, lo añadimos.</p>
-      </div>
-    </section>
-
-    <section class="seccion" aria-labelledby="como-se-pide">
-      <div class="envoltorio">
-        <h2 id="como-se-pide">Cómo se pide</h2>
-        <div class="pasos">
-          <article class="paso">
-            <h3>Me escribes</h3>
-            <p>Con el formulario de abajo o a <a href="mailto:marcos.botorb@gmail.com">marcos.botorb@gmail.com</a>.</p>
-          </article>
-          <article class="paso">
-            <h3>Quedamos</h3>
-            <p>Me cuentas tu negocio y te enseño la demo.</p>
-          </article>
-          <article class="paso">
-            <h3>Tú decides</h3>
-            <p>Si te encaja, hablamos del montaje. Si no, no pasa nada.</p>
-          </article>
         </div>
       </div>
     </section>
 
     <section class="seccion banda" aria-labelledby="precio-demo">
       <div class="envoltorio">
-        <h2 id="precio-demo">Precio, para que no haya sorpresas</h2>
-        <p class="intro">Ver la demo es gratis.</p>
-        <p class="precio">300 € de montaje <span>Si luego lo quieres en tu negocio: 30 € al mes</span></p>
+        <h2 id="precio-demo">Precio</h2>
+        <p class="precio">300 € de montaje <span>30 € al mes, sin permanencia</span></p>
       </div>
     </section>
 
     <section class="seccion" id="pedir-demo" aria-labelledby="form-demo">
       <div class="envoltorio">
         <h2 id="form-demo">¿Lo vemos con tu negocio?</h2>
-        <p>La demo no te llega sola ni automática. Te escribo yo, Marcos, por WhatsApp y te la enseño. Mientras, puedes <a href="index.html#telefono">probar el chat ahora</a>.</p>
+        <p>La demo no es automática: te escribo yo, Marcos, por WhatsApp.</p>
         <p><a class="btn btn-principal" data-whatsapp data-wa-texto="Hola Marcos, vengo de la web y quiero ver la demo del asistente para mi negocio de …" href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20vengo%20de%20la%20web%20y%20quiero%20ver%20la%20demo%20del%20asistente%20para%20mi%20negocio%20de%20%E2%80%A6">Escríbeme por WhatsApp y te la enseño</a></p>
-        <form class="formulario" data-correo="demo" data-envio="formsubmit" data-asunto="Pedir la demo gratis">
+        <form class="formulario" data-correo="demo" data-envio="whatsapp" data-asunto="Pedir la demo gratis">
           <div class="campo">
             <label for="demo-nombre">Nombre</label>
             <input id="demo-nombre" name="nombre" type="text" autocomplete="name" required>
@@ -132,7 +95,7 @@
           <p class="capa-datos">Responsable: Marcos Rodríguez. Finalidad: responder tu petición de demo. Base legal: tu consentimiento. Derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad, en marcos.botorb@gmail.com.</p>
           <button class="btn btn-principal" type="submit">Enviarme tus datos</button>
           <p class="nota" data-envio-msg hidden></p>
-          <p class="nota">Este formulario no envía ninguna demo. Si llega, te contesto yo por WhatsApp o correo y quedamos para enseñártela.</p>
+          <p class="nota">Al pulsar se abre WhatsApp con tus datos escritos. Tú le das a enviar. La demo no es automática: te la enseño yo.</p>
         </form>
       </div>
     </section>
@@ -144,10 +107,10 @@
       </div>
     </section>
   </main>
-  <script src="js/correo.js?v=5"></script>
+  <script src="js/correo.js?v=7"></script>
   <script src="js/config.js?v=4"></script>
-  <script src="js/sitio.js?v=4"></script>
-  <script src="js/tierra.js?v=4"></script>
+  <script src="js/sitio.js?v=7"></script>
+  <script src="js/tierra.js?v=7"></script>
   <footer class="pie">
     <div class="envoltorio">
       <p class="pie-marca">Marcos Rodríguez</p>
@@ -157,10 +120,8 @@
       <p><a data-telefono href="tel:+34642032375">+34 642 032 375</a></p>
       <ul class="pie-nav">
         <li><a href="index.html">Inicio</a></li>
-        <li><a href="index.html#oficina">La oficina</a></li>
+        <li><a href="index.html#telefono">Pruébalo</a></li>
         <li><a href="index.html#precio">Precio</a></li>
-        <li><a href="index.html#detras">Quién soy</a></li>
-        <li><a href="probar/">Pruébalo</a></li>
         <li><a href="contacto.html">Contacto</a></li>
         <li><a href="aviso-legal.html">Aviso legal</a></li>
         <li><a href="privacidad.html">Privacidad</a></li>

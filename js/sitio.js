@@ -6,6 +6,45 @@
   var wa = S.WHATSAPP ? "https://wa.me/" + String(S.WHATSAPP).replace(/\D/g, "") + "?text=" + encodeURIComponent(texto) : "";
   var tel = S.TELEFONO_TEL || "";
 
+  /* Envío de formularios sin servidores de terceros: abre WhatsApp de Marcos con los datos escritos
+     y deja un enlace de respaldo por correo. Es síncrono: no hay red, así que nunca se queda colgado. */
+  window.ENVIO = {
+    enlaces: function (texto, asunto) {
+      var num = String(S.WHATSAPP || "").replace(/\D/g, "");
+      return {
+        wa: num ? "https://wa.me/" + num + "?text=" + encodeURIComponent(texto) : "",
+        correo: "mailto:" + (S.EMAIL || "") + "?subject=" + encodeURIComponent(asunto || "Mensaje desde la web") + "&body=" + encodeURIComponent(texto)
+      };
+    },
+    enviar: function (aviso, texto, asunto, final) {
+      var l = this.enlaces(texto, asunto);
+      if (aviso) {
+        aviso.hidden = false;
+        aviso.className = "nota aviso-ok";
+        aviso.textContent = "Se abre WhatsApp con tus datos ya escritos. Tú le das a enviar allí: hasta entonces no le ha llegado nada a Marcos. " + (final || "");
+        var caja = document.createElement("span");
+        caja.className = "envio-respaldo";
+        if (l.wa) {
+          var a1 = document.createElement("a");
+          a1.className = "btn btn-principal"; a1.target = "_blank"; a1.rel = "noopener"; a1.href = l.wa;
+          a1.textContent = "Abrir WhatsApp";
+          caja.appendChild(document.createTextNode(" ")); caja.appendChild(a1);
+        }
+        var a2 = document.createElement("a");
+        a2.href = l.correo; a2.textContent = "o mándalo por correo";
+        caja.appendChild(document.createTextNode(" ")); caja.appendChild(a2);
+        var viejo = aviso.parentNode && aviso.parentNode.querySelector("[data-envio-respaldo]");
+        if (viejo) viejo.remove();
+        caja.setAttribute("data-envio-respaldo", "");
+        aviso.appendChild(caja);
+      }
+      if (l.wa) {
+        try { var w = window.open(l.wa, "_blank"); if (w) w.opener = null; } catch (e) { /* queda el enlace */ }
+      }
+      return l;
+    }
+  };
+
   if (S.NIF) {
     document.querySelectorAll("[data-nif]").forEach(function (nodo) {
       nodo.textContent = S.NIF;

@@ -85,27 +85,8 @@
         alta.reportValidity();
         return;
       }
-      var destino = (window.SITIO && SITIO.EMAIL) || "marcos.botorb@gmail.com";
-      msg.hidden = false;
-      msg.className = "aviso-ok";
-      msg.textContent = "Enviando…";
-      fetch("https://formsubmit.co/ajax/" + encodeURIComponent(destino), {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          _subject: "Horas perdidas: estimación",
-          _captcha: "false",
-          _template: "table",
-          email: alta.email.value.trim(),
-          resumen: caja.dataset.resumen || ""
-        })
-      }).then(function (res) {
-        msg.textContent = res.ok
-          ? "Listo, recibido. Si quieres, escríbeme también por WhatsApp."
-          : "No ha salido el aviso automático. Escríbeme a " + destino + ".";
-      }).catch(function () {
-        msg.textContent = "No ha salido el aviso automático. Escríbeme a " + destino + ".";
-      });
+      var textoH = "Hola Marcos, vengo de la web (horas perdidas). Mi correo: " + alta.email.value.trim() + ". " + (caja.dataset.resumen || "");
+      if (window.ENVIO) window.ENVIO.enviar(msg, textoH, "Horas perdidas: estimación", "");
     });
   }
 

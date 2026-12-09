@@ -1032,45 +1032,15 @@
       var resumen = calc && calc.ok
         ? calc.sectorNombre + " en " + calc.donde + ". Estimación " + fmtE(calc.euros) + " al mes con tasa " + calc.tasa + "% y valor " + calc.valor + " €. Mensajes/día " + calc.mensajesDia + "."
         : "Sin cálculo.";
-      var destino = (window.SITIO && window.SITIO.EMAIL) || "marcos.botorb@gmail.com";
-      msg.hidden = false;
-      msg.className = "aviso-ok";
-      msg.textContent = "Enviando…";
-      fetch("https://formsubmit.co/ajax/" + encodeURIComponent(destino), {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          _subject: "Radar IA Canario: nueva solicitud",
-          _template: "table",
-          _captcha: "false",
-          _replyto: email,
-          nombre: nombre,
-          negocio: negocio,
-          email: email,
-          telefono: telefono,
-          resumen: resumen
-        })
-      }).then(function (respuesta) {
-        return respuesta.json().then(function (cuerpo) {
-          return { ok: respuesta.ok, cuerpo: cuerpo };
-        });
-      }).then(function (resultadoEnvio) {
-        abrirPlan(nombre, negocio, calc);
-        var correo = "mailto:" + destino + "?subject=" + encodeURIComponent("Radar IA Canario") + "&body=" + encodeURIComponent("Nombre: " + nombre + "\nNegocio: " + negocio + "\nCorreo: " + email + "\nTeléfono: " + telefono + "\n" + resumen);
-        if (resultadoEnvio.ok && String(resultadoEnvio.cuerpo && resultadoEnvio.cuerpo.success).toLowerCase() === "true") {
-          msg.textContent = "Listo. Marcos recibe tus datos y aquí tienes el plan completo y el PDF.";
-        } else {
-          msg.textContent = "El aviso automático no ha salido (la primera vez FormSubmit pide a Marcos que confirme un correo). El plan ya está visible. Si quieres, abre el correo de respaldo.";
-        }
-        var enlace = document.createElement("a");
-        enlace.href = correo;
-        enlace.textContent = "Abrir el correo de respaldo";
-        msg.appendChild(document.createTextNode(" "));
-        msg.appendChild(enlace);
-      }).catch(function () {
-        abrirPlan(nombre, negocio, calc);
-        msg.textContent = "No hemos podido enviar el aviso automático. El plan completo ya está aquí. Escríbenos a " + destino + " si quieres que te llegue una copia.";
-      });
+      var textoWA = "Hola Marcos, vengo de la web (Radar IA Canario). Me llamo " + nombre + ". Mi negocio es " + negocio + ". Contacto: " + email + ", " + telefono + ". " + resumen;
+      abrirPlan(nombre, negocio, calc);
+      if (window.ENVIO) {
+        window.ENVIO.enviar(msg, textoWA, "Radar IA Canario: nueva solicitud", "El plan ya lo tienes aquí abajo.");
+      } else {
+        msg.hidden = false;
+        msg.className = "aviso-ok";
+        msg.textContent = "El plan ya está aquí abajo. Para avisar a Marcos, escríbele por WhatsApp.";
+      }
     });
 
     function abrirPlan(nombre, negocio, calc) {
