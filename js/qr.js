@@ -78,7 +78,6 @@
     cargar().then(function () {
       var url = base() + "/#telefono";
       dibujar(mesa, url);
-      dibujar(document.getElementById("qr-muestra-pega"), url);
     }).catch(function () {});
   }
 
@@ -167,4 +166,24 @@
   generador();
   whatsapp();
   plato();
+
+  function selector() {
+    var botones = document.querySelectorAll(".qr-opcion");
+    var caja = document.getElementById("qr-muestra");
+    if (!botones.length || !caja) return;
+    var TEXTOS = {
+      mesa: ["Cartel de mesa", "Escanea y habla con el asistente. La carta, si la pides, sale de este mismo QR."],
+      escaparate: ["Pegatina de escaparate", "Pegada en el escaparate, funciona también de noche, con el negocio cerrado."]
+    };
+    botones.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var tipo = b.getAttribute("data-qr-tipo");
+        botones.forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+        caja.setAttribute("data-tipo", tipo);
+        document.getElementById("qr-muestra-titulo").textContent = TEXTOS[tipo][0];
+        document.getElementById("qr-muestra-texto").textContent = TEXTOS[tipo][1];
+      });
+    });
+  }
+  selector();
 })();

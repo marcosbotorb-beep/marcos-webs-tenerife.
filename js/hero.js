@@ -8,49 +8,49 @@
         ["cliente", "Hola, ¿tenéis hueco mañana en La Laguna para una revisión?"],
         ["bot", "Hola. La consulta está cerrada ahora, pero puedo dejarte la cita. ¿Mañana por la mañana o por la tarde?"],
         ["cliente", "Por la mañana. Me llamo Laura Martín."],
-        ["bot", "Queda mañana a las 10:00, Laura Martín. Te mando la confirmación por aquí. Si necesitas cambiarla, responde a este mensaje."]
+        ["bot", "Te dejo pedida la cita de mañana a las 10:00, Laura Martín. Queda pendiente de que la consulta la confirme."]
       ],
       en: [
         ["cliente", "Hi, do you have a slot tomorrow for a check-up?"],
         ["bot", "Hi. The clinic is closed now, but I can book it. Tomorrow morning or afternoon?"],
         ["cliente", "Morning, please. The name is Laura Martín."],
-        ["bot", "Booked: tomorrow at 10:00, Laura Martín. I’ll confirm here. Reply to this message if you need to change it."]
+        ["bot", "I’ve requested tomorrow at 10:00 for you, Laura Martín. It’s pending until the clinic confirms it."]
       ],
       de: [
         ["cliente", "Guten Abend. Haben Sie morgen einen Termin für eine Kontrolle?"],
         ["bot", "Guten Abend. Die Praxis ist jetzt geschlossen, aber ich kann den Termin eintragen. Morgen Vormittag oder Nachmittag?"],
         ["cliente", "Vormittag. Name: Laura Martín."],
-        ["bot", "Eingetragen: morgen um 10:00 Uhr, Laura Martín. Die Bestätigung kommt hier. Zum Ändern antworten Sie einfach."]
+        ["bot", "Ich habe morgen um 10:00 Uhr für Sie angefragt, Laura Martín. Der Termin ist offen, bis die Praxis ihn bestätigt."]
       ],
       fr: [
         ["cliente", "Bonsoir, vous avez un créneau demain pour un contrôle ?"],
         ["bot", "Bonsoir. Le cabinet est fermé, mais je peux noter le rendez-vous. Demain matin ou demain après-midi ?"],
         ["cliente", "Le matin. Je m'appelle Laura Martín."],
-        ["bot", "C'est noté : demain à 10 h, Laura Martín. La confirmation arrive ici. Pour changer l'heure, répondez à ce message."]
+        ["bot", "Je vous ai noté pour demain à 10 h, Laura Martín. C'est en attente jusqu'à ce que le cabinet le confirme."]
       ],
       it: [
         ["cliente", "Buonasera, avete posto domani per un controllo?"],
         ["bot", "Buonasera. Lo studio è chiuso, ma posso fissare l'appuntamento. Domani mattina o pomeriggio?"],
         ["cliente", "Mattina. Mi chiamo Laura Martín."],
-        ["bot", "Segnato: domani alle 10:00, Laura Martín. La conferma arriva qui. Per spostarla, rispondi a questo messaggio."]
+        ["bot", "Ti ho richiesto domani alle 10:00, Laura Martín. È in attesa finché lo studio non lo conferma."]
       ],
       nl: [
         ["cliente", "Goedenavond, hebben jullie morgen plek voor een controle?"],
         ["bot", "Goedenavond. De praktijk is nu dicht, maar ik kan de afspraak vastleggen. Morgenochtend of morgenmiddag?"],
         ["cliente", "Ochtend. Ik heet Laura Martín."],
-        ["bot", "Genoteerd: morgen om 10:00, Laura Martín. De bevestiging komt hier. Wil je wijzigen, antwoord dan op dit bericht."]
+        ["bot", "Ik heb morgen om 10:00 voor je aangevraagd, Laura Martín. Het staat open tot de praktijk het bevestigt."]
       ],
       sv: [
         ["cliente", "God kväll, har ni en tid imorgon för en kontroll?"],
         ["bot", "God kväll. Mottagningen har stängt, men jag kan boka tiden. Imorgon förmiddag eller eftermiddag?"],
         ["cliente", "Förmiddag. Jag heter Laura Martín."],
-        ["bot", "Bokat: imorgon klockan 10:00, Laura Martín. Bekräftelsen kommer här. Svara på meddelandet om du behöver ändra."]
+        ["bot", "Bokat: imorgon klockan 10:00, Laura Martín. Tiden är begärd och väntar på att mottagningen bekräftar den."]
       ],
       nb: [
         ["cliente", "God kveld, har dere tid i morgen til en kontroll?"],
         ["bot", "God kveld. Klinikken er stengt nå, men jeg kan sette opp timen. I morgen formiddag eller ettermiddag?"],
         ["cliente", "Formiddag. Jeg heter Laura Martín."],
-        ["bot", "Notert: i morgen klokken 10:00, Laura Martín. Bekreftelsen kommer her. Svar på meldingen hvis du må endre."]
+        ["bot", "Notert: i morgen klokken 10:00, Laura Martín. Timen er forespurt og venter på at klinikken bekrefter den."]
       ]
     },
     restaurante: {
@@ -212,49 +212,49 @@
         ["cliente", "Hola, aterrizamos el viernes a las 22:10. ¿El apartamento de Costa Adeje está libre de viernes a lunes?"],
         ["bot", "Hola. Ahora no estoy en recepción, pero puedo anotarlo. ¿Viernes a lunes, llegada sobre las 22:10, para cuántas personas?"],
         ["cliente", "Dos adultos. A nombre de Helen Berger."],
-        ["bot", "Anotado: viernes a lunes, 2 adultos, Helen Berger, llegada tarde. Mañana te confirmo la llave y cómo entrar. El check-in de noche queda pedido."]
+        ["bot", "Anotado: viernes a lunes, 2 adultos, Helen Berger, llegada tarde. La llegada queda pedida, pendiente de que el alojamiento la confirme."]
       ],
       en: [
         ["cliente", "Hi, we land Friday at 22:10. Is the flat free Friday to Monday?"],
         ["bot", "Hi. Reception is closed, but I can note it. Friday to Monday, landing about 22:10. How many guests?"],
         ["cliente", "Two adults. Name: Helen Berger."],
-        ["bot", "Noted: Friday to Monday, 2 adults, Helen Berger, late arrival. Tomorrow I’ll confirm the key and how to get in."]
+        ["bot", "Noted: Friday to Monday, 2 adults, Helen Berger, late arrival. The arrival request is pending until the host confirms it."]
       ],
       de: [
         ["cliente", "Hallo, wir landen Freitag um 22:10. Ist die Wohnung von Freitag bis Montag frei?"],
         ["bot", "Hallo. Die Rezeption ist zu, aber ich notiere es. Freitag bis Montag, Ankunft gegen 22:10. Wie viele Personen?"],
         ["cliente", "Zwei Erwachsene. Name: Helen Berger."],
-        ["bot", "Notiert: Freitag bis Montag, 2 Erwachsene, Helen Berger, späte Ankunft. Morgen bestätige ich den Schlüssel."]
+        ["bot", "Notiert: Freitag bis Montag, 2 Erwachsene, Helen Berger, späte Ankunft. Die Ankunft ist angefragt, bis die Unterkunft sie bestätigt."]
       ],
       fr: [
         ["cliente", "Bonsoir, nous atterrissons vendredi à 22 h 10. L'appartement est-il libre de vendredi à lundi ?"],
         ["bot", "Bonsoir. Je ne suis pas à l'accueil, mais je peux le noter. Vendredi à lundi, arrivée vers 22 h 10. Pour combien de personnes ?"],
         ["cliente", "Deux adultes. Au nom de Helen Berger."],
-        ["bot", "Noté : vendredi à lundi, 2 adultes, Helen Berger, arrivée tardive. Demain je confirme la clé et l'entrée."]
+        ["bot", "Noté : vendredi à lundi, 2 adultes, Helen Berger, arrivée tardive. La demande d'arrivée reste en attente jusqu'à ce que l'hôte la confirme."]
       ],
       it: [
         ["cliente", "Buonasera, atterriamo venerdì alle 22:10. L'appartamento è libero da venerdì a lunedì?"],
         ["bot", "Buonasera. Non sono in reception, ma posso annotarlo. Da venerdì a lunedì, arrivo verso le 22:10. Per quante persone?"],
         ["cliente", "Due adulti. A nome di Helen Berger."],
-        ["bot", "Segnato: da venerdì a lunedì, 2 adulti, Helen Berger, arrivo tardi. Domani confermo la chiave e come entrare."]
+        ["bot", "Segnato: da venerdì a lunedì, 2 adulti, Helen Berger, arrivo tardi. L'arrivo è richiesto, in attesa che la struttura lo confermi."]
       ],
       nl: [
         ["cliente", "Goedenavond, we landen vrijdag om 22:10. Is het appartement vrij van vrijdag tot maandag?"],
         ["bot", "Goedenavond. Ik ben niet bij de receptie, maar ik kan het noteren. Vrijdag tot maandag, aankomst rond 22:10. Voor hoeveel personen?"],
         ["cliente", "Twee volwassenen. Op naam van Helen Berger."],
-        ["bot", "Genoteerd: vrijdag tot maandag, 2 volwassenen, Helen Berger, late aankomst. Morgen bevestig ik de sleutel en hoe je binnenkomt."]
+        ["bot", "Genoteerd: vrijdag tot maandag, 2 volwassenen, Helen Berger, late aankomst. De aankomst is aangevraagd, in afwachting van bevestiging door de accommodatie."]
       ],
       sv: [
         ["cliente", "God kväll, vi landar på fredag klockan 22:10. Är lägenheten ledig från fredag till måndag?"],
         ["bot", "God kväll. Jag är inte i receptionen, men jag kan anteckna det. Fredag till måndag, ankomst runt 22:10. Hur många personer?"],
         ["cliente", "Två vuxna. I namnet Helen Berger."],
-        ["bot", "Noterat: fredag till måndag, 2 vuxna, Helen Berger, sen ankomst. Imorgon bekräftar jag nyckeln och hur ni kommer in."]
+        ["bot", "Noterat: fredag till måndag, 2 vuxna, Helen Berger, sen ankomst. Ankomsten är begärd och väntar på att boendet bekräftar den."]
       ],
       nb: [
         ["cliente", "God kveld, vi lander fredag klokken 22:10. Er leiligheten ledig fra fredag til mandag?"],
         ["bot", "God kveld. Jeg er ikke i resepsjonen, men jeg kan notere det. Fredag til mandag, ankomst rundt 22:10. Hvor mange personer?"],
         ["cliente", "To voksne. I navnet Helen Berger."],
-        ["bot", "Notert: fredag til mandag, 2 voksne, Helen Berger, sen ankomst. I morgen bekrefter jeg nøkkelen og hvordan dere kommer inn."]
+        ["bot", "Notert: fredag til mandag, 2 voksne, Helen Berger, sen ankomst. Ankomsten er forespurt og venter på at overnattingsstedet bekrefter den."]
       ]
     },
     taller: {
@@ -263,25 +263,25 @@
         ["cliente", "Acabamos de aterrizar en el aeropuerto del Sur. ¿Tienen un coche para mañana a las 9?"],
         ["bot", "Hola. El mostrador ya cerró, pero te lo anoto. ¿Mañana a las 9:00, coche pequeño, a nombre de quién?"],
         ["cliente", "Mario. Dos adultos, una semana."],
-        ["bot", "Anotado: mañana 9:00, aeropuerto del Sur, Mario, una semana. Te confirmo el coche por aquí."]
+        ["bot", "Anotado: mañana 9:00, aeropuerto del Sur, Mario, una semana. Queda pedido, pendiente de que el rent a car lo confirme."]
       ],
       en: [
         ["cliente", "We’ve just landed at the South Airport. Do you have a car for tomorrow at 9?"],
         ["bot", "Hi. The desk is closed, but I can note it. Tomorrow at 9:00, a small car. What name?"],
         ["cliente", "Mario. Two adults, one week."],
-        ["bot", "Noted: tomorrow 9:00, South Airport, Mario, one week. I’ll confirm the car here."]
+        ["bot", "Noted: tomorrow 9:00, South Airport, Mario, one week. The request is pending until the rental company confirms it."]
       ],
       de: [
         ["cliente", "Wir sind gerade am Südfughafen gelandet. Haben Sie morgen um 9 ein Auto?"],
         ["bot", "Guten Abend. Der Schalter hat zu, aber ich notiere es. Morgen 9:00 Uhr, kleiner Wagen. Auf welchen Namen?"],
         ["cliente", "Mario. Zwei Erwachsene, eine Woche."],
-        ["bot", "Notiert: morgen 9:00 Uhr, Südfughafen, Mario, eine Woche. Die Bestätigung kommt hier."]
+        ["bot", "Notiert: morgen 9:00 Uhr, Südfughafen, Mario, eine Woche. Die Anfrage ist offen, bis die Autovermietung sie bestätigt."]
       ],
       fr: [
         ["cliente", "On vient d'atterrir à l'aéroport Sud. Vous avez une voiture demain à 9 h ?"],
         ["bot", "Bonsoir. Le comptoir est fermé, mais je le note. Demain à 9 h, petite voiture. À quel nom ?"],
         ["cliente", "Mario. Deux adultes, une semaine."],
-        ["bot", "Noté : demain 9 h, aéroport Sud, Mario, une semaine. Je confirme la voiture ici."]
+        ["bot", "Noté : demain 9 h, aéroport Sud, Mario, une semaine. La demande reste en attente jusqu'à ce que le loueur la confirme."]
       ],
       it: [
         ["cliente", "Siamo appena atterrati all'aeroporto Sud. Avete un'auto domani alle 9?"],
@@ -293,19 +293,19 @@
         ["cliente", "We zijn net geland op de zuidelijke luchthaven. Hebben jullie morgen om 9 een auto?"],
         ["bot", "Goedenavond. De balie is dicht, maar ik noteer het. Morgen om 9:00, een kleine auto. Op welke naam?"],
         ["cliente", "Mario. Twee volwassenen, een week."],
-        ["bot", "Genoteerd: morgen 9:00, zuidelijke luchthaven, Mario, een week. Ik bevestig de auto hier."]
+        ["bot", "Genoteerd: morgen 9:00, zuidelijke luchthaven, Mario, een week. De aanvraag staat open tot het verhuurbedrijf hem bevestigt."]
       ],
       sv: [
         ["cliente", "Vi har just landat på södra flygplatsen. Har ni en bil imorgon klockan 9?"],
         ["bot", "God kväll. Disken har stängt, men jag antecknar det. Imorgon klockan 9:00, en liten bil. I vilket namn?"],
         ["cliente", "Mario. Två vuxna, en vecka."],
-        ["bot", "Noterat: imorgon 9:00, södra flygplatsen, Mario, en vecka. Jag bekräftar bilen här."]
+        ["bot", "Noterat: imorgon 9:00, södra flygplatsen, Mario, en vecka. Förfrågan väntar på att biluthyrningen bekräftar den."]
       ],
       nb: [
         ["cliente", "Vi landet nettopp på sørflyplassen. Har dere en bil i morgen klokken 9?"],
         ["bot", "God kveld. Skranken er stengt, men jeg noterer det. I morgen klokken 9:00, en liten bil. I hvilket navn?"],
         ["cliente", "Mario. To voksne, en uke."],
-        ["bot", "Notert: i morgen 9:00, sørflyplassen, Mario, en uke. Jeg bekrefter bilen her."]
+        ["bot", "Notert: i morgen 9:00, sørflyplassen, Mario, en uke. Forespørselen venter på at bilutleien bekrefter den."]
       ]
     }
   };
@@ -315,7 +315,7 @@
       ["cliente", "Mi niño, ¿ustedes tienen hueco mañana en La Laguna para una revisión?"],
       ["bot", "Ahorita la consulta está cerrada, pero se la dejo apuntada. ¿Mañana por la mañana o por la tarde?"],
       ["cliente", "Por la mañana. Me llamo Laura Martín."],
-      ["bot", "Queda mañana a las 10:00, Laura. Les mando la confirmación por aquí. Si necesitan cambiarla, respondan a este mensaje."]
+      ["bot", "Les dejo pedida la cita de mañana a las 10:00, Laura. Queda pendiente de que la consulta la confirme."]
     ],
     restaurante: [
       ["cliente", "Chacho, ¿ustedes tienen mesa mañana en el guachinche para cuatro, sobre las nueve?"],
@@ -339,13 +339,13 @@
       ["cliente", "Aterrizamos el viernes a las 22:10. ¿Ustedes tienen el apartamento de Costa Adeje libre de viernes a lunes?"],
       ["bot", "Ahorita no estoy en recepción, pero se lo anoto. ¿Viernes a lunes, llegada sobre las 22:10, para cuántos?"],
       ["cliente", "Dos adultos. A nombre de Helen Berger."],
-      ["bot", "Anotado: viernes a lunes, 2 adultos, Helen, llegada tarde. Mañana les confirmo la llave y cómo entrar."]
+      ["bot", "Anotado: viernes a lunes, 2 adultos, Helen, llegada tarde. La llegada queda pedida, pendiente de que el alojamiento la confirme."]
     ],
     taller: [
       ["cliente", "Chacho, acabamos de aterrizar en el Sur. ¿Ustedes tienen un coche mañana a las 9?"],
       ["bot", "El mostrador ya cerró, mi niño, pero se lo anoto. ¿Mañana a las 9:00, coche pequeño, a nombre de quién?"],
       ["cliente", "Mario. Dos adultos, una semana."],
-      ["bot", "Anotado: mañana 9:00, aeropuerto del Sur, Mario, una semana. Les confirmo el coche por aquí."]
+      ["bot", "Anotado: mañana 9:00, aeropuerto del Sur, Mario, una semana. Queda pedido, pendiente de que el rent a car lo confirme."]
     ]
   };
 
@@ -482,35 +482,85 @@
   }
 
   var repetir = document.getElementById("chat-repite");
-  if (repetir) repetir.addEventListener("click", empezar);
+  if (repetir) repetir.addEventListener("click", function () { empezar(); });
 
-  window.addEventListener("canario", function () { empezar(); });
+  window.addEventListener("canario", function () { if (!demoViva) empezar(); });
 
+  /* ---------- Demo interactiva: cita por WhatsApp, siempre pendiente de confirmar ---------- */
   var prueba = document.getElementById("chat-prueba");
+  var rapidas = document.getElementById("chat-rapidas");
+  var paso = 0, datos = {};
+  var RAPIDAS = [
+    ["¿Tienes hueco mañana a las 10?", "¿Cuánto cuesta?", "¿Contestas en alemán?"],
+    ["Mañana", "Pasado mañana", "El viernes"],
+    ["10:00", "12:30", "17:00"],
+    ["Me llamo Ana", "Soy Pedro"],
+    ["Pedir otra cita"]
+  ];
+  function canario() { return idioma === "es" && window.Canario && Canario.activo(); }
+  function pintarRapidas() {
+    if (!rapidas) return;
+    rapidas.innerHTML = "";
+    RAPIDAS[paso].forEach(function (t) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "chip-btn chip-rapido"; b.textContent = t;
+      b.addEventListener("click", function () { enviar(t); });
+      rapidas.appendChild(b);
+    });
+  }
+  function responder(texto) {
+    var t = texto.toLowerCase();
+    if (paso === 4) { paso = 0; datos = {}; }
+    if (paso === 0) {
+      if (/cu[aá]nto|precio|cuesta|tarifa/.test(t)) return canario() ? "Eso lo manda el negocio, mi niño: yo no me invento precios. Te dejo el recado y te lo confirman. ¿Quieres pedir cita?" : "Los precios los pone el negocio y yo no me los invento. Te dejo el recado y te lo confirman. ¿Quieres pedir cita?";
+      if (/alem[aá]n|ingl[eé]s|franc[eé]s|idioma|deutsch|english/.test(t)) return "Sí, contesto en el idioma en que me escribas. ¿Quieres que te deje una cita pedida?";
+      paso = 1;
+      return canario() ? "Buenas. Ahora está cerrado, pero te dejo la cita pedida. ¿Qué día te viene bien?" : "Hola. El negocio está cerrado ahora, pero te dejo la cita pedida. ¿Qué día te viene bien?";
+    }
+    if (paso === 1) { datos.dia = texto.replace(/[.!?]+$/, ""); paso = 2; return "Apuntado: " + datos.dia.toLowerCase() + ". ¿A qué hora?"; }
+    if (paso === 2) { datos.hora = texto.replace(/[.!?]+$/, ""); paso = 3; return "Perfecto. ¿A nombre de quién la dejo?"; }
+    if (paso === 3) {
+      datos.nombre = texto.replace(/^(me llamo|soy|mi nombre es)\s+/i, "").replace(/[.!?]+$/, "");
+      paso = 4;
+      return "Te dejo pedida la cita: " + datos.dia.toLowerCase() + ", " + datos.hora + ", a nombre de " + datos.nombre + ". Queda pendiente de que el negocio la confirme." + (canario() ? " Ahorita mismo se lo digo." : "") + " Esto es una demo.";
+    }
+    return "Esto es una demo. Pulsa «Pedir otra cita» para empezar de nuevo.";
+  }
+  var demoViva = false;
+  function enviar(texto) {
+    texto = (texto || "").trim();
+    if (!texto) return;
+    pausado = true;
+    if (botonPausa) botonPausa.textContent = "Seguir";
+    limpiarTiempo(); quitarEscribiendo();
+    if (!demoViva) { demoViva = true; log.textContent = ""; paso = 0; datos = {}; }
+    if (window.Canario && Canario.detectar(texto)) Canario.activar();
+    pintar(["cliente", texto]);
+    var resp = responder(texto);
+    var puntos = document.createElement("div");
+    puntos.className = "escribiendo"; puntos.setAttribute("aria-hidden", "true"); puntos.innerHTML = "<i></i><i></i><i></i>";
+    if (!reducir) log.appendChild(puntos);
+    pintarRapidas();
+    if (rapidas) rapidas.classList.add("espera");
+    setTimeout(function () {
+      quitarEscribiendo();
+      pintar(["bot", resp]);
+      if (rapidas) rapidas.classList.remove("espera");
+      log.scrollTop = log.scrollHeight;
+    }, reducir ? 0 : 650);
+  }
   if (prueba) {
     prueba.addEventListener("submit", function (ev) {
       ev.preventDefault();
       var campo = document.getElementById("chat-texto");
       var texto = (campo.value || "").trim();
-      if (!texto) return;
       campo.value = "";
-      pausado = true;
-      if (botonPausa) botonPausa.textContent = "Seguir";
-      limpiarTiempo();
-      if (window.Canario && Canario.detectar(texto)) Canario.activar();
-      pintar(["cliente", texto]);
-      var enCanario = idioma === "es" && window.Canario && Canario.activo();
-      var barraquito = /barraquito/i.test(texto);
-      var respuesta = barraquito
-        ? (enCanario
-          ? "¡Fuerte cosa! Un barraquito: leche condensada, licor, café y espumita. Se lo dejo dicho, pero es un guiño, no un pedido."
-          : "¡Fuerte cosa! Un barraquito: leche condensada, licor, café y espuma. Es un guiño, no un pedido de verdad.")
-        : (enCanario
-          ? "Ahorita se lo dejo apuntado, mi niño. Díganme el día y el nombre y les guardo el hueco. Esto es una prueba."
-          : "Te lo dejo apuntado. Dime el día y el nombre y te guardo el hueco. Esto es una prueba.");
-      pintar(["bot", respuesta]);
+      enviar(texto);
     });
   }
+  pintarRapidas();
+  var empezarOrig = empezar;
+  empezar = function () { demoViva = false; paso = 0; datos = {}; pintarRapidas(); empezarOrig(); };
 
   empezar();
 })();

@@ -4,6 +4,7 @@
   var reducir = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function horaIsla() {
+    var fh = /[?&]hora=(\d{1,2})/.exec(location.search); if (fh) return +fh[1];
     try {
       return Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Atlantic/Canary", hour: "numeric", hourCycle: "h23" }).format(new Date()));
     } catch (e) {
