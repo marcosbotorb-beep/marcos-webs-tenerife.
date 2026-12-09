@@ -4,7 +4,7 @@ if (ob) {
   let cargado = false;
   const cargar = () => {
     if (cargado) return; cargado = true;
-    import("./oficina3d.js?v=6").catch(() => {
+    import("./oficina3d.js?v=7").catch(() => {
       const c = document.getElementById("ob-cargando");
       if (c) c.textContent = "La escena 3D no ha podido cargar en este navegador.";
     });

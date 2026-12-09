@@ -141,7 +141,7 @@ function texTele(titulo, valor) {
 function texRotulo(nombre, n) {
   return lienzoTex(512, 128, (g) => {
     g.fillStyle = "#1f2937"; g.font = "800 64px Inter,system-ui,sans-serif"; g.fillText(nombre, 8, 70);
-    const w = g.measureText(nombre).width; g.fillStyle = "#64748b"; g.font = "600 30px Inter,system-ui,sans-serif"; g.fillText("Planta " + n, w + 30, 98);
+    const w = g.measureText(nombre).width; g.fillStyle = "#334155"; g.font = "600 30px Inter,system-ui,sans-serif"; g.fillText("Planta " + n, w + 30, 98);
   });
 }
 const BURBUJAS = {};

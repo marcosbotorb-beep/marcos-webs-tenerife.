@@ -2654,3 +2654,109 @@ html, body { overflow-x: clip; }
 .aviso-envio { font-size: 1rem; line-height: 1.4; }
 .aviso-envio strong { display: block; font-size: 1.08rem; }
 .envio-respaldo .btn-abrir-wa { display: inline-flex; font-size: 1.1rem; padding: .85rem 1.4rem; }
+
+/* ===== Legibilidad e impacto en móvil (revisión de contraste con píxeles) ===== */
+/* 1. El revelado al hacer scroll ya no deja texto invisible u opaco */
+.por-revelar, .por-revelar.revelado { opacity: 1; transform: none; }
+.noche-linea li, .noche-linea li.visto { opacity: 1; transform: none; }
+
+/* 2. Modo noche: textos oscuros sobre fondo oscuro -> claros */
+body[data-cielo="noche"] .intro,
+body[data-cielo="noche"] .nota,
+body[data-cielo="noche"] .voz-cierre,
+body[data-cielo="noche"] .capa-datos,
+body[data-cielo="noche"] .campo .ayuda,
+body[data-cielo="noche"] .ayuda,
+body[data-cielo="noche"] .dato strong,
+body[data-cielo="noche"] .saludo-canario,
+body[data-cielo="noche"] .saludo-canario * { color: #f1ece2; }
+body[data-cielo="noche"] .voz-cierre { color: #ffd9b3; }
+
+/* 3. Tarjetas claras dentro del modo noche: texto oscuro (FAQ, chat de ejemplo, precio) */
+body[data-cielo="noche"] details:not(.ob-plegable),
+body[data-cielo="noche"] details:not(.ob-plegable) p,
+body[data-cielo="noche"] details:not(.ob-plegable) summary,
+body[data-cielo="noche"] .chat-lectura p,
+body[data-cielo="noche"] .precio-card:not(.destacada),
+body[data-cielo="noche"] .precio-card:not(.destacada) p { color: #1c140f; }
+body[data-cielo="noche"] details a,
+body[data-cielo="noche"] .chat-lectura a { color: #0b4f4c; }
+body[data-cielo="noche"] .precio-card:not(.destacada) .kicker { color: #9a3412; }
+body[data-cielo="noche"] .precio-card.destacada .kicker { color: #ffcf9e; }
+body[data-cielo="noche"] .precio-card.destacada,
+body[data-cielo="noche"] .precio-card.destacada p { color: #f4efe6; }
+
+/* 4. Enlaces dentro de secciones oscuras: no pisar el color de los botones */
+body[data-cielo="noche"] .seccion a.btn-principal,
+body[data-cielo="noche"] .banda a.btn-principal { color: #fff; }
+body[data-cielo="noche"] .seccion a.btn-secundario,
+body[data-cielo="noche"] .banda a.btn-secundario { color: #fbf7f0; }
+body[data-cielo="noche"] .seccion a:not(.btn),
+body[data-cielo="noche"] .banda a:not(.btn) { color: #ffc9a8; }
+
+/* 5. Botón principal de WhatsApp llamativo: naranja de marca, texto blanco, más grande */
+.btn-principal { background: #c2410c; border-color: #c2410c; color: #fff; font-weight: 700; }
+.btn-principal:hover { background: #9a3412; border-color: #9a3412; color: #fff; }
+.seccion-oscura .btn-principal { background: #ea580c; border-color: #ea580c; color: #fff; }
+.hero .btn-principal { background: #ea580c; border-color: #ea580c; color: #fff; }
+body[data-cielo="noche"] .seccion-oscura a.btn-principal,
+body[data-cielo="noche"] .hero a.btn-principal { color: #fff; }
+.acciones .btn { min-height: 3rem; padding: .9rem 1.35rem; font-size: 1.05rem; }
+
+/* 6. Tamaños mínimos y jerarquía */
+body { font-size: 1rem; }
+.nota, .capa-datos, .ayuda { font-size: .95rem; }
+.kicker { font-size: .84rem; }
+.etiqueta-demo, .pastilla-cerrado { font-size: .75rem; }
+.telefono .burbuja small, .mini-chat .burbuja small, .chat-lectura small { font-size: .78rem; }
+.mini-chat .burbuja small, .mini-chat .burbuja.bot small { opacity: 1; }
+.mini-chat .burbuja.bot small { color: #eafaf6; }
+.mini-chat .burbuja.cliente small { color: #374151; }
+.chip-btn { font-size: .84rem; }
+h1 { font-weight: 800; letter-spacing: -.015em; }
+h2 { font-weight: 700; }
+@media (max-width: 600px) {
+  .hero-venta h1 { font-size: clamp(2.15rem, 9.2vw, 2.7rem); line-height: 1.08; }
+  h2 { font-size: clamp(1.6rem, 7vw, 2rem); }
+}
+
+/* 7. Rótulos grises de la oficina 3D -> claros */
+.ob-directo, .ob-txt small, .ob-fila-tit, .ob-fila-tit small, .ob-plegable summary b,
+.ob-vacio, .ob-actividad time, .ob-actividad span, .ob-limite-num small, .ob-limite li b { color: #cbd5e1; }
+
+/* 8. Oficina: los plegables «Esperan mi OK / Hecho / Rutinas» son oscuros -> texto claro (lo pisaba la regla 3) */
+.ob-plegable, .ob-plegable summary, .ob-plegable summary span,
+body[data-cielo="noche"] .ob-plegable, body[data-cielo="noche"] .ob-plegable summary,
+body[data-cielo="noche"] .ob-plegable summary span, body[data-cielo="noche"] .ob-plegable li { color: #f1ece2; }
+.ob-plegable summary::after { border-color: #cbd5e1; }
+/* 10. Botón principal también en el radar: naranja oscuro para que el blanco llegue a 4,5:1 */
+.radar-banda .btn-principal { background: #c2410c; border-color: #c2410c; color: #fff; }
+
+/* 11. Precio suelto sobre banda oscura (demo): tinta oscura -> claro. Dentro de tarjetas claras no cambia. */
+body[data-cielo="noche"] .banda .precio:not(.tarjeta .precio),
+body[data-cielo="noche"] .banda .precio:not(.tarjeta .precio) span { color: #f4efe6; }
+
+/* 12. Tarjetas claras (servicios): la nota y el botón secundario quedaban claros sobre claro -> oscuros */
+body[data-cielo="noche"] .tarjeta .nota { color: #3b302a; }
+body[data-cielo="noche"] .tarjeta a.btn-secundario { color: #0b4f4c; border-color: #0b4f4c; }
+
+/* 13. Formularios claros (contacto, demo, radar): los textos legales y notas quedaban claros sobre claro -> oscuros */
+body[data-cielo="noche"] .formulario .capa-datos,
+body[data-cielo="noche"] .formulario .nota,
+body[data-cielo="noche"] .formulario .ayuda { color: #3b302a; }
+body[data-cielo="noche"] .formulario .nota a,
+body[data-cielo="noche"] .formulario .capa-datos a { color: #9a3412; }
+
+/* 14. Botón principal en todas partes con el naranja oscuro (#c2410c): blanco encima 5,2:1 (antes 3,6:1 en hero y secciones oscuras) */
+.hero .btn-principal, .seccion-oscura .btn-principal, .cierre .btn-principal { background: #c2410c; border-color: #c2410c; color: #fff; }
+.hero .btn-principal:hover, .seccion-oscura .btn-principal:hover { background: #9a3412; border-color: #9a3412; }
+
+/* 15. Móvil: el WhatsApp flotante tapaba titulares (oficina, Quién soy, cierre, pie).
+   El WhatsApp de la cabecera está siempre visible arriba, así que en móvil se quita el flotante. */
+@media (max-width: 700px) {
+  .wa-flotante { display: none; }
+  body.con-wa { padding-bottom: 0; }
+}
+
+/* 16. Oficina: el botón «Ver» del aviso de aprobación era blanco sobre blanco -> texto oscuro */
+.ob-ver, .ob .ob-ver { color: #111827 !important; }
