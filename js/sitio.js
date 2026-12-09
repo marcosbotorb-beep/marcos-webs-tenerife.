@@ -20,27 +20,35 @@
       var l = this.enlaces(texto, asunto);
       if (aviso) {
         aviso.hidden = false;
-        aviso.className = "nota aviso-ok";
-        aviso.textContent = "Se abre WhatsApp con tus datos ya escritos. Tú le das a enviar allí: hasta entonces no le ha llegado nada a Marcos. " + (final || "");
+        aviso.className = "nota aviso-ok aviso-envio";
+        aviso.textContent = "";
+        var fuerte = document.createElement("strong");
+        fuerte.textContent = "Se abre WhatsApp: pulsa ENVIAR allí para que me llegue.";
+        aviso.appendChild(fuerte);
+        var resto = document.createElement("span");
+        resto.className = "aviso-envio-resto";
+        resto.textContent = " Hasta que pulses ENVIAR en WhatsApp, no me ha llegado nada." + (final ? " " + final : "");
+        aviso.appendChild(resto);
         var caja = document.createElement("span");
         caja.className = "envio-respaldo";
+        caja.setAttribute("data-envio-respaldo", "");
         if (l.wa) {
           var a1 = document.createElement("a");
-          a1.className = "btn btn-principal"; a1.target = "_blank"; a1.rel = "noopener"; a1.href = l.wa;
+          a1.className = "btn btn-principal btn-abrir-wa";
+          a1.href = l.wa;
           a1.textContent = "Abrir WhatsApp";
-          caja.appendChild(document.createTextNode(" ")); caja.appendChild(a1);
+          caja.appendChild(a1);
         }
         var a2 = document.createElement("a");
         a2.href = l.correo; a2.textContent = "o mándalo por correo";
-        caja.appendChild(document.createTextNode(" ")); caja.appendChild(a2);
+        caja.appendChild(a2);
         var viejo = aviso.parentNode && aviso.parentNode.querySelector("[data-envio-respaldo]");
         if (viejo) viejo.remove();
-        caja.setAttribute("data-envio-respaldo", "");
         aviso.appendChild(caja);
+        try { aviso.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) { /* nada */ }
       }
-      if (l.wa) {
-        try { var w = window.open(l.wa, "_blank"); if (w) w.opener = null; } catch (e) { /* queda el enlace */ }
-      }
+      /* Sin window.open (Safari iOS lo bloquea) y sin salir de la página: el envío lo hace la persona
+         pulsando el enlace real «Abrir WhatsApp» de abajo, así siempre ve el aviso. */
       return l;
     }
   };

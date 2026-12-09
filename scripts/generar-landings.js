@@ -224,7 +224,7 @@ function render(p) {
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../css/estilos.css?v=8">
+  <link rel="stylesheet" href="../css/estilos.css?v=9">
   <script type="application/ld+json">${ld}</script>
 </head>
 <body>
@@ -266,7 +266,7 @@ function render(p) {
   </main>
   ${pie("../", textoWA(p), wa)}
   <script src="../js/config.js?v=4"></script>
-  <script src="../js/sitio.js?v=7"></script>
+  <script src="../js/sitio.js?v=8"></script>
   <script src="../js/tierra.js?v=7" defer></script>
 </body>
 </html>`;

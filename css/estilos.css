@@ -2642,3 +2642,15 @@ body[data-cielo="noche"] .saludo-canario, body[data-cielo="noche"] .saludo-canar
 .envio-respaldo { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: .5rem 0 0; }
 .envio-respaldo a:not(.btn) { font-weight: 600; text-decoration: underline; }
 .frase-venta { font-size: clamp(1.1rem, 2.6vw, 1.4rem); font-weight: 600; line-height: 1.35; max-width: 40rem; margin: .2rem 0 .8rem; color: inherit; border-left: 4px solid #f59e0b; padding-left: .8rem; }
+
+/* ===== Arreglo iPhone: sin desborde horizontal y aviso de envío claro ===== */
+html, body { overflow-x: clip; }
+.rejilla-hero > * { min-width: 0; max-width: 100%; }
+@media (max-width: 979px) {
+  .telefono-controles, .telefono-sectores { flex-wrap: wrap; overflow-x: visible; padding-right: .7rem; -webkit-mask-image: none; mask-image: none; }
+  .telefono-controles .chip-btn, .telefono-sectores .chip-btn { flex: 0 1 auto; }
+}
+.interruptor-canario-mini { max-width: calc(100% - 1.2rem); box-sizing: border-box; }
+.aviso-envio { font-size: 1rem; line-height: 1.4; }
+.aviso-envio strong { display: block; font-size: 1.08rem; }
+.envio-respaldo .btn-abrir-wa { display: inline-flex; font-size: 1.1rem; padding: .85rem 1.4rem; }
