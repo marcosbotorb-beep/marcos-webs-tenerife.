@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="google-site-verification" content="d0Uwo0x4ByOygHBXGbzC3Yh1-quD5nXNQ9x-s6QCgdE" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Probar el asistente | Marcos Rodríguez</title>
+  <meta name="description" content="Escribe al asistente de ejemplo: pide una cita o una reserva. Es una demo en el navegador, no se guarda nada.">
+  <link rel="canonical" href="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./probar/">
+  <meta property="og:title" content="Probar el asistente">
+  <meta property="og:description" content="Demo en el navegador. No se guarda nada.">
+  <meta property="og:image" content="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./img/og.png">
+  <meta property="og:url" content="https://marcosbotorb-beep.github.io/marcos-webs-tenerife./probar/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="stylesheet" href="../css/estilos.css?v=21">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="envoltorio cabecera-interna">
+      <a class="marca" href="../index.html"><img class="marca-logo" src="../img/logo-teide.svg" width="44" height="44" alt=""><span class="marca-texto">BarbaBot</span></a>
+      <a class="btn btn-principal btn-pequeno cta-corto" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">WhatsApp</a>
+      <input class="nav-check" type="checkbox" id="nav-check">
+      <label class="nav-interruptor" for="nav-check"><span class="sr-only">Abrir el menú</span><span class="hamburguesa" aria-hidden="true"></span></label>
+      <nav class="nav" aria-label="Principal">
+        <a href="../index.html#telefono">Pruébalo</a>
+        <a href="../index.html#oficina">La oficina</a>
+        <a href="../index.html#precio">Precio</a>
+        <a href="../contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="seccion">
+      <div class="envoltorio">
+        <p class="kicker">Demo</p>
+        <h1>Escríbele tú. Prueba a pedir una cita.</h1>
+        <p class="intro">Es una simulación en tu navegador. No se envía ni se guarda nada.</p>
+        <div class="telefono-sectores" role="group" aria-label="Oficio de la demo">
+          <button type="button" class="chip-btn" data-sector-probar="restaurante">Restaurante</button>
+          <button type="button" class="chip-btn" data-sector-probar="peluqueria">Peluquería</button>
+          <button type="button" class="chip-btn" data-sector-probar="clinica">Consulta</button>
+          <button type="button" class="chip-btn" data-sector-probar="apartamento">Apartamento</button>
+          <button type="button" class="chip-btn" data-sector-probar="taller">Taller</button>
+          <button type="button" class="interruptor-canario interruptor-canario-mini" data-canario-toggle aria-checked="false"><span class="interruptor-canario-texto">Modo canario</span><span class="interruptor-pista" aria-hidden="true"><span class="interruptor-bola"></span></span></button>
+        </div>
+        <p class="modo-canario" data-canario-badge hidden><svg class="bandera-mini" viewBox="0 0 18 12" aria-hidden="true"><rect width="6" height="12" fill="#fff"/><rect x="6" width="6" height="12" fill="#0768A9"/><rect x="12" width="6" height="12" fill="#FFCC00"/></svg> Modo canario activado</p>
+        <div class="telefono" id="probar-tel">
+          <div class="telefono-pantalla">
+            <div class="telefono-cab con-avatar">
+              <span class="avatar-marco"><img class="avatar-bot" src="../img/logo-teide.svg" width="40" height="40" alt=""></span>
+              <div><strong id="probar-negocio">Asistente</strong><span>Demo · fuera de horario</span></div>
+            </div>
+            <div class="telefono-log" id="probar-log"></div>
+            <p id="probar-aviso" class="nota" hidden>Demo: no se ha guardado nada.</p>
+            <div class="telefono-sectores" id="probar-botones"></div>
+            <form class="chat-prueba" id="probar-form">
+              <label class="sr-only" for="probar-texto">Mensaje</label>
+              <input id="probar-texto" type="text" maxlength="200" autocomplete="off" placeholder="Prueba: mesa para 4 a las 9">
+              <button type="submit">Enviar</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pie"><div class="envoltorio"><p><a href="../index.html">Inicio</a> · <a href="../aviso-legal.html">Aviso legal</a> · <a href="../privacidad.html">Privacidad</a></p></div></footer>
+  <script src="../js/config.js?v=4"></script>
+  <script src="../js/canario.js?v=4"></script>
+  <script src="../js/motor.js?v=4"></script>
+  <script src="../js/sitio.js?v=8"></script>
+  <script src="../js/probar.js?v=4"></script>
+</body>
+</html>
