@@ -272,6 +272,30 @@
 
     
     
+
+    <section class="seccion" id="piloto" aria-labelledby="piloto-titulo">
+      <div class="envoltorio">
+        <p class="kicker">Primer negocio piloto en Tenerife — gratis</p>
+        <h2 id="piloto-titulo">¿Eres peluquería o barbería? Te lo monto gratis.</h2>
+        <p class="intro">Busco una peluquería o barbería en Tenerife para montar el asistente gratis, a cambio de contar cómo le ha ido. Si funciona, lo cuentas tú. Si no funciona, lo quitamos.</p>
+        <p>No hay testimonios todavía. Este hueco es para el primer piloto real, con su nombre y su negocio, con su permiso. No se inventan testimonios.</p>
+        <div class="acciones">
+          <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20quiero%20ser%20el%20negocio%20piloto%20del%20asistente">Quiero ser el piloto</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="demo-real" aria-labelledby="demo-real-titulo">
+      <div class="envoltorio">
+        <p class="kicker">Pruébalo de verdad</p>
+        <h2 id="demo-real-titulo">Pruébalo en tu WhatsApp, de verdad</h2>
+        <p class="intro">Escríbeme por WhatsApp y te enseño el asistente funcionando, con tu negocio, no con un ejemplo. 5 minutos, sin compromiso.</p>
+        <div class="acciones">
+          <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20quiero%20ver%20la%20demo%20del%20asistente%20con%20mi%20negocio">Escribir a Marcos por WhatsApp — 642 032 375</a>
+        </div>
+      </div>
+    </section>
+
     <section class="banda-canario" aria-label="Modo canario">
       <div class="envoltorio banda-canario-inner">
         <button type="button" class="interruptor-canario" data-canario-toggle aria-checked="false">
@@ -566,7 +590,12 @@
     <section class="seccion" id="precio" aria-labelledby="precio-titulo">
       <div class="envoltorio">
         <h2 id="precio-titulo">Precio claro</h2>
-        <p class="intro">Lo ves funcionando antes de pagar. El resto te lo cuento cuando hablemos.</p>
+        <p class="intro">Lo ves funcionando antes de pagar. Precios con IGIC incluido. Pago por Bizum o transferencia, después de ver la demo funcionando. Montaje en 7 días desde que dices sí; demo en tu WhatsApp en 2 días.</p>
+        <p class="intro"><strong>Prueba 1 mes gratis:</strong> demo en 2 días, montaje en 7 días, y el montaje de 300 € solo se paga si después del mes gratis quieres seguir. La cuota de 30 €/mes empieza después de ese mes gratis.</p>
+        <ul class="lista">
+          <li><strong>La cuota mensual incluye:</strong> respuestas del asistente en WhatsApp, hasta 4 cambios de horarios, precios y textos al mes, y soporte por WhatsApp con Marcos, lun–vie 9:00–18:00.</li>
+          <li><strong>Sin permanencia:</strong> avisas antes de fin de mes y se apaga, sin penalización.</li>
+        </ul>
         <div class="precios">
           <article class="precio-card destacada">
             <p class="kicker">Montaje</p>
@@ -577,6 +606,11 @@
             <p class="kicker">Cada mes</p>
             <p class="precio">30 €</p>
             <p>Sin permanencia. Lo dejas cuando quieras.</p>
+          </article>
+          <article class="precio-card">
+            <p class="kicker">Web del negocio, si la quieres</p>
+            <p class="precio">300 €</p>
+            <p>Una vez, + 30 €/mes, sin permanencia. IGIC incluido.</p>
             <a class="btn btn-principal" data-whatsapp href="https://wa.me/34642032375?text=Hola%20Marcos%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente">Escríbeme por WhatsApp</a>
           </article>
         </div>
@@ -628,6 +662,56 @@
 
     
     
+
+    <section class="seccion" id="contacto-form" aria-labelledby="contacto-form-titulo">
+      <div class="envoltorio">
+        <h2 id="contacto-form-titulo">Cuéntame qué te pasa de noche</h2>
+        <p class="intro">Te contesto yo, Marcos, no un bot. Los datos solo se usan para contestarte.</p>
+        <form class="formulario" action="mailto:marcos.botorb@gmail.com" method="post" enctype="text/plain">
+          <div class="campo">
+            <label for="idx-nombre">Nombre</label>
+            <input id="idx-nombre" name="nombre" type="text" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="idx-negocio">Nombre del negocio</label>
+            <input id="idx-negocio" name="negocio" type="text" autocomplete="organization" required>
+          </div>
+          <div class="campo">
+            <label for="idx-oficio">Oficio</label>
+            <select id="idx-oficio" name="oficio" required>
+              <option value="">Elige una opción</option>
+              <option>Clínica</option>
+              <option>Restaurante</option>
+              <option>Óptica</option>
+              <option>Peluquería</option>
+              <option>Apartamento</option>
+              <option>Rent a car</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="idx-municipio">Municipio</label>
+            <input id="idx-municipio" name="municipio" type="text" autocomplete="address-level2" required>
+          </div>
+          <div class="campo">
+            <label for="idx-whatsapp">WhatsApp</label>
+            <input id="idx-whatsapp" name="whatsapp" type="tel" autocomplete="tel" required>
+          </div>
+          <div class="campo">
+            <label for="idx-noche">¿Qué te pasa de noche? <span class="opcional">(opcional)</span></label>
+            <textarea id="idx-noche" name="que_te_pasa_de_noche"></textarea>
+          </div>
+          <label class="check">
+            <input type="checkbox" name="privacidad" value="si" required>
+            <span>He leído y acepto la <a href="privacidad.html">política de privacidad</a></span>
+          </label>
+          <p class="capa-datos">Responsable: Marcos Rodríguez. Finalidad: responder tu consulta. Base legal: tu consentimiento. Derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad, en marcos.botorb@gmail.com.</p>
+          <button class="btn btn-principal" type="submit">Enviarme tus datos</button>
+          <p class="nota">Al pulsar se abre tu programa de correo con tus datos escritos. Tú le das a enviar.</p>
+        </form>
+      </div>
+    </section>
+
     <section class="seccion seccion-oscura cierre" aria-labelledby="cierre">
       <div class="envoltorio">
         <h2 id="cierre">¿Lo vemos en tu negocio? Sin prisa, pero sin dormirte.</h2>
@@ -671,3 +755,4 @@
   <script src="js/secciones.js?v=5" defer></script>
 </body>
 </html>
+
